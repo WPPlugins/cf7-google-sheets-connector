@@ -21,9 +21,9 @@ class Gs_Connector_Utility {
     }
     
     /**
-    * Get the singleton instance of the Lacrm_Connector_Utility class
+    * Get the singleton instance of the Gs_Connector_Utility class
     *
-    * @return singleton instance of Lacrm_Connector_Utility
+    * @return singleton instance of Gs_Connector_Utility
     */
    public static function instance() {
 
@@ -71,13 +71,19 @@ class Gs_Connector_Utility {
          case 'update-nag':
             $admin_notice = '<div id="message" class="update-nag">';
             break;
+         case 'review' :
+            $admin_notice = '<div id="message" class="updated notice gs-adds is-dismissible">';
+            break;
+         case 'upgrade':
+            $admin_notice = '<div id="message" class="error notice gs-upgrade is-dismissible">';
+            break;
          default:
             $message = __( 'There\'s something wrong with your code...', 'gsconnector' );
             $admin_notice = "<div id=\"message\" class=\"error\">\n";
             break;
       }
 
-      $admin_notice .= "    <p>" . __( $message, 'gsconnector' ) . "</p>\n";
+      $admin_notice .= "    <p>" . $message . "</p>\n";
       $admin_notice .= "</div>\n";
       return $admin_notice;
    }
@@ -111,10 +117,10 @@ class Gs_Connector_Utility {
 		try{
 			$log = fopen( GS_CONNECTOR_PATH . "logs/log.txt", 'a');
 			if ( is_array( $error ) ) {
-            fwrite($log, print_r(date('H:i:s')." \t PHP ".phpversion(), TRUE));
+            fwrite($log, print_r(date_i18n( 'j F Y H:i:s', current_time( 'timestamp' ) )." \t PHP ".phpversion(), TRUE));
             fwrite( $log, print_r($error, TRUE));   
          } else {
-			$result = fwrite($log, print_r(date('H:i:s')." \t PHP ".phpversion()." \t $error \r\n", TRUE));
+			$result = fwrite($log, print_r(date_i18n( 'j F Y H:i:s', current_time( 'timestamp' ) )." \t PHP ".phpversion()." \t $error \r\n", TRUE));
          }
 			fclose( $log );
 		} catch (Exception $e) {
