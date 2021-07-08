@@ -6,6 +6,6 @@ $vendorDir = dirname(dirname(__FILE__));
 $baseDir = dirname($vendorDir);
 
 return array(
-    'Google_Service_Exception' => $baseDir . '/src/Google/Service/Exception.php',
-    'Google_Service_Resource' => $baseDir . '/src/Google/Service/Resource.php',
+    'Composer\\InstalledVersions' => $vendorDir . '/composer/InstalledVersions.php',
+    'Google_Task_Composer' => $baseDir . '/src/aliases.php',
 );

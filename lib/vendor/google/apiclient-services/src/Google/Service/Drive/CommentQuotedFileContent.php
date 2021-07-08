@@ -26,7 +26,6 @@ class Google_Service_Drive_CommentQuotedFileContent extends Google_Model
   }
   public function getMimeType()
   {
-    
     return $this->mimeType;
   }
   public function setValue($value)

@@ -4,13 +4,15 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit91ca29c4ec10ca5036046c6edbce4ea4cf7gscf
+class ComposerStaticInitb929b84ef997d4e3ca98e30b41fd7848
 {
     public static $files = array (
-        'c964ee0ededf28c96ebd9db5099ef910' => __DIR__ . '/..' . '/guzzlehttp/promises/src/functions_include.php',
+        '7b11c4dc42b3b3023073cb14e519683c' => __DIR__ . '/..' . '/ralouphie/getallheaders/src/getallheaders.php',
         'a0edc8309cc5e1d60e3047b5df6b7052' => __DIR__ . '/..' . '/guzzlehttp/psr7/src/functions_include.php',
+        'c964ee0ededf28c96ebd9db5099ef910' => __DIR__ . '/..' . '/guzzlehttp/promises/src/functions_include.php',
         '37a3dc5111fe8f707ab4c132ef1dbc62' => __DIR__ . '/..' . '/guzzlehttp/guzzle/src/functions_include.php',
         'decc78cc4436b1292c6c0d151b19445c' => __DIR__ . '/..' . '/phpseclib/phpseclib/phpseclib/bootstrap.php',
+        'a8d3953fd9959404dd22d3dfcd0a79f0' => __DIR__ . '/../..' . '/src/aliases.php',
     );
 
     public static $prefixLengthsPsr4 = array (
@@ -22,6 +24,7 @@ class ComposerStaticInit91ca29c4ec10ca5036046c6edbce4ea4cf7gscf
         array (
             'Psr\\Log\\' => 8,
             'Psr\\Http\\Message\\' => 17,
+            'Psr\\Http\\Client\\' => 16,
             'Psr\\Cache\\' => 10,
         ),
         'M' => 
@@ -34,6 +37,7 @@ class ComposerStaticInit91ca29c4ec10ca5036046c6edbce4ea4cf7gscf
             'GuzzleHttp\\Promise\\' => 19,
             'GuzzleHttp\\' => 11,
             'Google\\Auth\\' => 12,
+            'Google\\' => 7,
         ),
         'F' => 
         array (
@@ -53,6 +57,10 @@ class ComposerStaticInit91ca29c4ec10ca5036046c6edbce4ea4cf7gscf
         'Psr\\Http\\Message\\' => 
         array (
             0 => __DIR__ . '/..' . '/psr/http-message/src',
+        ),
+        'Psr\\Http\\Client\\' => 
+        array (
+            0 => __DIR__ . '/..' . '/psr/http-client/src',
         ),
         'Psr\\Cache\\' => 
         array (
@@ -78,6 +86,10 @@ class ComposerStaticInit91ca29c4ec10ca5036046c6edbce4ea4cf7gscf
         array (
             0 => __DIR__ . '/..' . '/google/auth/src',
         ),
+        'Google\\' => 
+        array (
+            0 => __DIR__ . '/../..' . '/src',
+        ),
         'Firebase\\JWT\\' => 
         array (
             0 => __DIR__ . '/..' . '/firebase/php-jwt/src',
@@ -91,25 +103,21 @@ class ComposerStaticInit91ca29c4ec10ca5036046c6edbce4ea4cf7gscf
             array (
                 0 => __DIR__ . '/..' . '/google/apiclient-services/src',
             ),
-            'Google_' => 
-            array (
-                0 => __DIR__ . '/../..' . '/src',
-            ),
         ),
     );
 
     public static $classMap = array (
-        'Google_Service_Exception' => __DIR__ . '/../..' . '/src/Google/Service/Exception.php',
-        'Google_Service_Resource' => __DIR__ . '/../..' . '/src/Google/Service/Resource.php',
+        'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
+        'Google_Task_Composer' => __DIR__ . '/../..' . '/src/aliases.php',
     );
 
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit91ca29c4ec10ca5036046c6edbce4ea4cf7gscf::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit91ca29c4ec10ca5036046c6edbce4ea4cf7gscf::$prefixDirsPsr4;
-            $loader->prefixesPsr0 = ComposerStaticInit91ca29c4ec10ca5036046c6edbce4ea4cf7gscf::$prefixesPsr0;
-            $loader->classMap = ComposerStaticInit91ca29c4ec10ca5036046c6edbce4ea4cf7gscf::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInitb929b84ef997d4e3ca98e30b41fd7848::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInitb929b84ef997d4e3ca98e30b41fd7848::$prefixDirsPsr4;
+            $loader->prefixesPsr0 = ComposerStaticInitb929b84ef997d4e3ca98e30b41fd7848::$prefixesPsr0;
+            $loader->classMap = ComposerStaticInitb929b84ef997d4e3ca98e30b41fd7848::$classMap;
 
         }, null, ClassLoader::class);
     }

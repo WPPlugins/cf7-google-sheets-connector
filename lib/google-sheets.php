@@ -1,11 +1,11 @@
 <?php
 
-if (!defined('ABSPATH'))
+if ( !defined( 'ABSPATH' ) )
    exit;
 
-include_once ( plugin_dir_path(__FILE__) . 'vendor/autoload.php' );
+include_once ( plugin_dir_path( __FILE__ ) . 'vendor/autoload.php' );
 
-class cf7gsc_googlesheet {
+class CF7GSC_googlesheet {
 
    private $token;
    private $spreadsheet;
@@ -21,63 +21,63 @@ class cf7gsc_googlesheet {
       
    }
 
-   public static function setInstance(Google_Client $instance = null) {
+   public static function setInstance( Google_Client $instance = null ) {
       self::$instance = $instance;
    }
 
    public static function getInstance() {
-      if (is_null(self::$instance)) {
-         throw new LogicException("Invalid Client");
+      if ( is_null( self::$instance ) ) {
+         throw new LogicException( "Invalid Client" );
       }
 
       return self::$instance;
    }
 
    //constructed on call
-   public static function preauth($access_code) {
+   public static function preauth( $access_code ) {
       $client = new Google_Client();
-      $client->setClientId(cf7gsc_googlesheet::clientId);
-      $client->setClientSecret(cf7gsc_googlesheet::clientSecret);
-      $client->setRedirectUri(cf7gsc_googlesheet::redirect);
-      $client->setScopes(Google_Service_Sheets::SPREADSHEETS);
-      $client->setScopes(Google_Service_Drive::DRIVE_METADATA_READONLY);
-      $client->setAccessType('offline');
-      $client->fetchAccessTokenWithAuthCode($access_code);
+      $client->setClientId( CF7GSC_googlesheet::clientId );
+      $client->setClientSecret( CF7GSC_googlesheet::clientSecret );
+      $client->setRedirectUri( CF7GSC_googlesheet::redirect );
+      $client->setScopes( Google_Service_Sheets::SPREADSHEETS );
+      $client->setScopes( Google_Service_Drive::DRIVE_METADATA_READONLY );
+      $client->setAccessType( 'offline' );
+      $client->fetchAccessTokenWithAuthCode( $access_code );
       $tokenData = $client->getAccessToken();
 
-      cf7gsc_googlesheet::updateToken($tokenData);
+      CF7GSC_googlesheet::updateToken( $tokenData );
    }
 
-   public static function updateToken($tokenData) {
-      $tokenData['expire'] = time() + intval($tokenData['expires_in']);
+   public static function updateToken( $tokenData ) {
+      $tokenData['expire'] = time() + intval( $tokenData['expires_in'] );
       try {
-         $tokenJson = json_encode($tokenData);
-         update_option('gs_token', $tokenJson);
-      } catch (Exception $e) {
-         Gs_Connector_Utility::gs_debug_log("Token write fail! - " . $e->getMessage());
+         $tokenJson = json_encode( $tokenData );
+         update_option( 'gs_token', $tokenJson );
+      } catch ( Exception $e ) {
+         Gs_Connector_Utility::gs_debug_log( "Token write fail! - " . $e->getMessage() );
       }
    }
 
    public function auth() {
-      $tokenData = json_decode(get_option('gs_token'), true);
-      if (!isset($tokenData['refresh_token']) || empty($tokenData['refresh_token'])) {
-         throw new LogicException("Auth, Invalid OAuth2 access token");
+      $tokenData = json_decode( get_option( 'gs_token' ), true );
+      if ( !isset( $tokenData['refresh_token'] ) || empty( $tokenData['refresh_token'] ) ) {
+         throw new LogicException( "Auth, Invalid OAuth2 access token" );
          exit();
       }
 
       try {
          $client = new Google_Client();
-         $client->setClientId(cf7gsc_googlesheet::clientId);
-         $client->setClientSecret(cf7gsc_googlesheet::clientSecret);
-         $client->setScopes(Google_Service_Sheets::SPREADSHEETS);
-         $client->setScopes(Google_Service_Drive::DRIVE_METADATA_READONLY);
-         $client->refreshToken($tokenData['refresh_token']);
-         $client->setAccessType('offline');
-         cf7gsc_googlesheet::updateToken($tokenData);
+         $client->setClientId( CF7GSC_googlesheet::clientId );
+         $client->setClientSecret( CF7GSC_googlesheet::clientSecret );
+         $client->setScopes( Google_Service_Sheets::SPREADSHEETS );
+         $client->setScopes( Google_Service_Drive::DRIVE_METADATA_READONLY );
+         $client->refreshToken( $tokenData['refresh_token'] );
+         $client->setAccessType( 'offline' );
+         CF7GSC_googlesheet::updateToken( $tokenData );
 
-         self::setInstance($client);
-      } catch (Exception $e) {
-         throw new LogicException("Auth, Error fetching OAuth2 access token, message: " . $e->getMessage());
+         self::setInstance( $client );
+      } catch ( Exception $e ) {
+         throw new LogicException( "Auth, Error fetching OAuth2 access token, message: " . $e->getMessage() );
          exit();
       }
    }
@@ -88,22 +88,22 @@ class cf7gsc_googlesheet {
       $results = $this->get_spreadsheets();
 
       echo '<pre>';
-      print_r($results);
+      print_r( $results );
       echo '</pre>';
-      $spreadsheets = $this->get_worktabs('1mRuDMnZveDFQrmzHM9s5YkPA4F_dZkHJ1Gh81BvYB2k');
+      $spreadsheets = $this->get_worktabs( '1mRuDMnZveDFQrmzHM9s5YkPA4F_dZkHJ1Gh81BvYB2k' );
       echo '<pre>';
-      print_r($spreadsheets);
+      print_r( $spreadsheets );
       echo '</pre>';
-      $this->setSpreadsheetId('1mRuDMnZveDFQrmzHM9s5YkPA4F_dZkHJ1Gh81BvYB2k');
-      $this->setWorkTabId('Foglio1');
+      $this->setSpreadsheetId( '1mRuDMnZveDFQrmzHM9s5YkPA4F_dZkHJ1Gh81BvYB2k' );
+      $this->setWorkTabId( 'Foglio1' );
       $worksheetTab = $this->list_rows();
       echo '<pre>';
-      print_r($worksheetTab);
+      print_r( $worksheetTab );
       echo '</pre>';
    }
 
    //preg_match is a key of error handle in this case
-   public function setSpreadsheetId($id) {
+   public function setSpreadsheetId( $id ) {
       $this->spreadsheet = $id;
    }
 
@@ -112,7 +112,7 @@ class cf7gsc_googlesheet {
       return $this->spreadsheet;
    }
 
-   public function setWorkTabId($id) {
+   public function setWorkTabId( $id ) {
       $this->worksheet = $id;
    }
 
@@ -121,46 +121,30 @@ class cf7gsc_googlesheet {
    }
 
    public function add_row( $data ) {
-      try {         
+      try {
          $client = self::getInstance();
-         $service = new Google_Service_Sheets($client);
-         $spreadsheetId = $this->getSpreadsheetId(); 
-         $work_sheets = $service->spreadsheets->get($spreadsheetId);
+         $service = new Google_Service_Sheets( $client );
+         $spreadsheetId = $this->getSpreadsheetId();
+         $work_sheets = $service->spreadsheets->get( $spreadsheetId );
 
-         if ( ! empty( $work_sheets ) && ! empty( $data ) ) {
-            foreach ($work_sheets as $sheet) {
+         if ( !empty( $work_sheets ) && !empty( $data ) ) {
+            foreach ( $work_sheets as $sheet ) {
                $properties = $sheet->getProperties();
-
                $sheet_id = $properties->getSheetId();
 
                $worksheet_id = $this->getWorkTabId();
 
-               if ($sheet_id == $worksheet_id) {
+               if ( $sheet_id == $worksheet_id ) {
                   $worksheet_id = $properties->getTitle();
-
-
-                  $worksheetCell = $service->spreadsheets_values->get($spreadsheetId, $worksheet_id . "!1:1");
+                  $worksheetCell = $service->spreadsheets_values->get( $spreadsheetId, $worksheet_id . "!1:1" );
                   $insert_data = array();
-                  if (isset($worksheetCell->values[0])) {
-                     $insert_data_index = 0;
-
-                     foreach ($worksheetCell->values[0] as $k => $name) {
-
-                        if ($insert_data_index == 0) {
-                           if (isset($data[$name]) && $data[$name] != '') {
-
-                        $insert_data[] = $data[$name];
-                           } else {
-                              $insert_data[] = '';
-                           }
+                  if ( isset( $worksheetCell->values[0] ) ) {
+                     foreach ( $worksheetCell->values[0] as $k => $name ) {
+                        if ( isset( $data[$name] ) && $data[$name] != '' ) {
+                           $insert_data[] = $data[$name];
                         } else {
-                           if (isset($data[$name]) && $data[$name] != '') {
-                              $insert_data[] = $data[$name];
-                           } else {
-                              $insert_data[] = '';
-                           }
+                           $insert_data[] = '';
                         }
-                        $insert_data_index++;
                      }
                   }
                   $range_new = $worksheet_id;
@@ -169,72 +153,206 @@ class cf7gsc_googlesheet {
                   $valueRange = new Google_Service_Sheets_ValueRange();
 
                   // set values of inserted data
-                  $valueRange->setValues(["values" => $insert_data]);
+                  $valueRange->setValues( ["values" => $insert_data ] );
                   
                   // Add two values
                   // Then you need to add configuration
-                  $conf = ["valueInputOption" => "USER_ENTERED", "insertDataOption" => "INSERT_ROWS"];
+                  $conf = ["valueInputOption" => "USER_ENTERED"];
 
                   // append the spreadsheet(add new row in the sheet)
-                  $result = $service->spreadsheets_values->append($spreadsheetId, $range_new, $valueRange, $conf);
+                  $result = $service->spreadsheets_values->append( $spreadsheetId, $range_new, $valueRange, $conf );
                }
             }
          }
-      } catch (Exception $e) {
+      } catch ( Exception $e ) {
          return null;
          exit();
       }
    }
+
+   public function add_multiple_row( $data ) {
+      try {
+         $client = self::getInstance();
+         $service = new Google_Service_Sheets( $client );
+         $spreadsheetId = $this->getSpreadsheetId();
+         $work_sheets = $service->spreadsheets->get( $spreadsheetId );
+
+         if ( !empty( $work_sheets ) && !empty( $data ) ) {
+            foreach ( $work_sheets as $sheet ) {
+               $properties = $sheet->getProperties();
+               $sheet_id = $properties->getSheetId();
+
+               $worksheet_id = $this->getWorkTabId();
+
+               if ( $sheet_id == $worksheet_id ) {
+                  $worksheet_id = $properties->getTitle();
+                  $worksheetCell = $service->spreadsheets_values->get( $spreadsheetId, $worksheet_id . "!1:1" );
+                  $insert_data = array();
+                  $final_data = array();
+                  if ( isset( $worksheetCell->values[0] ) ) {
+                     foreach ( $data as $key => $value ) {
+                        foreach ( $worksheetCell->values[0] as $k => $name ) {
+                           if ( isset( $value[$name] ) && $value[$name] != '' ) {
+                              $insert_data[] = $value[$name];
+                           } else {
+                              $insert_data[] = '';
+                           }
+                        }
+                        $final_data[] = $insert_data;
+                        unset( $insert_data );
+                     }
+                  }
+
+                  $range_new = $worksheet_id;
+
+                  $sheet_values = $final_data;
+
+                  if ( !empty( $sheet_values ) ) {
+                     $requestBody = new Google_Service_Sheets_ValueRange( [
+                        'values' => $sheet_values
+                             ] );
+
+                     $params = [
+                        'valueInputOption' => 'USER_ENTERED'
+                     ];
+                     $response = $service->spreadsheets_values->append( $spreadsheetId, $range_new, $requestBody, $params );
+                  }
+               }
+            }
+         }
+      } catch ( Exception $e ) {
+         return null;
+         exit();
+      }
+   }
+
    //get all the spreadsheets
    public function get_spreadsheets() {
       $all_sheets = array();
       try {
          $client = self::getInstance();
 
-         $service = new Google_Service_Drive($client);
+         $service = new Google_Service_Drive( $client );
 
          $optParams = array(
             'q' => "mimeType='application/vnd.google-apps.spreadsheet'"
          );
-         $results = $service->files->listFiles($optParams);
-        foreach ($results->files as $spreadsheet) {
-            if (isset($spreadsheet['kind']) && $spreadsheet['kind'] == 'drive#file') {
+         $results = $service->files->listFiles( $optParams );
+         foreach ( $results->files as $spreadsheet ) {
+            if ( isset( $spreadsheet['kind'] ) && $spreadsheet['kind'] == 'drive#file' ) {
                $all_sheets[] = array(
                   'id' => $spreadsheet['id'],
                   'title' => $spreadsheet['name'],
                );
             }
          }
-      } catch (Exception $e) {
+      } catch ( Exception $e ) {
          return null;
          exit();
       }
       return $all_sheets;
    }
-   
+
    //get worksheets title
-   public function get_worktabs($spreadsheet_id) {
-
-
+   public function get_worktabs( $spreadsheet_id ) {
       $work_tabs_list = array();
       try {
          $client = self::getInstance();
-         $service = new Google_Service_Sheets($client);
-         $work_sheets = $service->spreadsheets->get($spreadsheet_id);
+         $service = new Google_Service_Sheets( $client );
+         $work_sheets = $service->spreadsheets->get( $spreadsheet_id );
 
 
-         foreach ($work_sheets as $sheet) {
+         foreach ( $work_sheets as $sheet ) {
             $properties = $sheet->getProperties();
             $work_tabs_list[] = array(
                'id' => $properties->getSheetId(),
                'title' => $properties->getTitle(),
             );
          }
-      } catch (Exception $e) {
+      } catch ( Exception $e ) {
          return null;
          exit();
       }
 
       return $work_tabs_list;
    }
+
+   /**
+    * Function - Adding custom column header to the sheet
+    * @param string $sheet_name
+    * @param string $tab_name
+    * @param array $gs_map_tags 
+    * @since 1.0
+    */
+   public function add_header( $sheetname, $tabname, $final_header_array, $old_header ) {
+      $client = self::getInstance();
+      $service = new Google_Service_Sheets( $client );
+      $spreadsheetId = $this->getSpreadsheetId();
+      $work_sheets = $service->spreadsheets->get( $spreadsheetId );
+
+      $field_tag_array[] = '';
+      if ( !empty( $work_sheets ) ) {
+         foreach ( $work_sheets as $sheet ) {
+
+            $properties = $sheet->getProperties();
+            $sheet_id = $properties->getSheetId();
+            $worksheet_id = $this->getWorkTabId();
+            if ( $sheet_id == $worksheet_id ) {
+               $worksheet_title = $properties->getTitle();
+               $field_tag = isset( $_POST['gf-custom-ck'] ) ? $_POST['gf-custom-ck'] : array();
+               $field_tag_key = isset( $_POST['gf-custom-header-key'] ) ? $_POST['gf-custom-header-key'] : "";
+               $field_tag_placeholder = isset( $_POST['gf-custom-header-placeholder'] ) ? $_POST['gf-custom-header-placeholder'] : "";
+               $field_tag_column = isset( $_POST['gf-custom-header'] ) ? $_POST['gf-custom-header'] : "";
+               if ( !empty( $field_tag ) ) {
+                  foreach ( $field_tag as $key => $value ) {
+                     $gf_key = $field_tag_key[$key];
+                     $gf_val = (!empty( $field_tag_column[$key] ) ) ? $field_tag_column[$key] : $field_tag_placeholder[$key];
+                     if ( $gf_val !== "" ) {
+                        $field_tag_array[$gf_key] = $gf_val;
+                        $gravityform_tags[] = $gf_val;
+                     }
+                  }
+               }
+               $range = $worksheet_title . '!1:1';
+
+               $values = array( array_values( array_filter( $field_tag_array ) ) );
+
+
+               $count_old_header = count( $old_header );
+               $count_new_header = count( $final_header_array );
+               $data_values = array();
+
+// If old header count is greater than new header count than empty the header
+               if ( $count_old_header !== 0 && $count_old_header > $count_new_header ) {
+                  for ( $i = 0; $i <= $count_old_header; $i++ ) {
+                     $column_name = isset( $final_header_array[$i] ) ? $final_header_array[$i] : "";
+                     if ( $column_name !== "" ) {
+                        $data_values[] = $column_name;
+                     } else {
+                        $data_values[] = "";
+                     }
+                  }
+               } else {
+
+                  foreach ( $final_header_array as $column_name ) {
+                     $data_values[] = $column_name;
+                  }
+               }
+
+               $values = array( $data_values );
+
+
+               $requestBody = new Google_Service_Sheets_ValueRange( [
+                  'values' => $values
+               ] );
+
+               $params = [
+                  'valueInputOption' => 'RAW'
+               ];
+               $response = $service->spreadsheets_values->update( $spreadsheetId, $range, $requestBody, $params );
+            }
+         }
+      }
+   }
+
 }
