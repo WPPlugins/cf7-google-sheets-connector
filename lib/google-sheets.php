@@ -147,6 +147,21 @@ class CF7GSC_googlesheet {
                         }
                      }
                   }
+				  
+				  /*RASHID*/
+					$tab_name = $worksheet_id;
+					$full_range = $tab_name."!A1:Z";
+					$response   = $service->spreadsheets_values->get( $spreadsheetId, $full_range );
+					$get_values = $response->getValues();
+					
+					if( $get_values) {
+						$row  = count( $get_values ) + 1;
+					}
+					else {
+						$row = 1;
+					}
+					$range = $tab_name."!A".$row.":Z"; 
+				  
                   $range_new = $worksheet_id;
 
                   // Create the value range Object
@@ -160,7 +175,7 @@ class CF7GSC_googlesheet {
                   $conf = ["valueInputOption" => "USER_ENTERED"];
 
                   // append the spreadsheet(add new row in the sheet)
-                  $result = $service->spreadsheets_values->append( $spreadsheetId, $range_new, $valueRange, $conf );
+                  $result = $service->spreadsheets_values->append( $spreadsheetId, $range, $valueRange, $conf );
                }
             }
          }
@@ -354,5 +369,54 @@ class CF7GSC_googlesheet {
          }
       }
    }
-
+	
+	
+	
+	public function gsheet_print_google_account_email() {		
+		$google_account = get_option("cf7gf_email_account");
+		
+		if( $google_account ) {
+			return $google_account;
+		}
+		else {
+			
+			$google_sheet = new CF7GSC_googlesheet();
+			$google_sheet->auth();				 
+			$email = $google_sheet->gsheet_get_google_account_email();
+			
+			return $email;
+		}		
+	}
+	
+	public function gsheet_get_google_account_email() {		
+		$google_account = $this->gsheet_get_google_account();	
+		
+		if( $google_account ) {
+			return $google_account->email;
+		}
+		else {
+			return "";
+		}
+	}
+	
+	public function gsheet_get_google_account() {		
+	
+		try {
+			$client = $this->getInstance();
+			
+			if( ! $client ) {
+				return false;
+			}
+			
+			$service = new Google_Service_Oauth2($client);
+			$user = $service->userinfo->get();			
+		}
+		catch (Exception $e) {
+			Gs_Connector_Utility::gs_debug_log( __METHOD__ . " Error in fetching user info: \n " . $e->getMessage() );
+			return false;
+		}
+		
+		return $user;
+	}
+	
 }

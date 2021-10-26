@@ -3,17 +3,17 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: CF7 Google Sheet Connector 4.5\n"
+"Project-Id-Version: CF7 Google Sheet Connector 4.7\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cf7-google-sheets-"
 "connector\n"
-"POT-Creation-Date: 2020-12-16 16:45+0530\n"
+"POT-Creation-Date: 2021-07-08 10:06+0530\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "PO-Revision-Date: 2016-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: Westerndeal\n"
-"X-Generator: Poedit 2.4.2\n"
+"Language-Team: helpdesk@gsheetconnector.com\n"
+"X-Generator: Poedit 2.4.3\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: __;_e;esc_html\n"
 "X-Poedit-SearchPath-0: .\n"
@@ -60,47 +60,52 @@ msgstr ""
 msgid "Save"
 msgstr ""
 
-#: google-sheet-connector.php:239
+#: google-sheet-connector.php:245
+#, php-format
+msgid "Connected email account: %s"
+msgstr ""
+
+#: google-sheet-connector.php:250
 msgid "Debug Log"
 msgstr ""
 
-#: google-sheet-connector.php:254
+#: google-sheet-connector.php:265
 msgid ""
 "Did Contact Form 7 - Google Sheet Connector help you out ? Please leave a 5-"
 "star review. Thank you!"
 msgstr ""
 
-#: google-sheet-connector.php:258
+#: google-sheet-connector.php:269
 msgid "Need a helping hand ?"
 msgstr ""
 
-#: google-sheet-connector.php:259
+#: google-sheet-connector.php:270
 msgid "Please ask for help on "
 msgstr ""
 
-#: google-sheet-connector.php:259
+#: google-sheet-connector.php:270
 msgid "Support Forum"
 msgstr ""
 
-#: google-sheet-connector.php:259
+#: google-sheet-connector.php:270
 msgid " and "
 msgstr ""
 
-#: google-sheet-connector.php:259
+#: google-sheet-connector.php:270
 msgid "Email. "
 msgstr ""
 
-#: google-sheet-connector.php:259
+#: google-sheet-connector.php:270
 msgid ""
 "Do provide us detailed information about the issue along with wordpress "
 "version. "
 msgstr ""
 
-#: google-sheet-connector.php:377
+#: google-sheet-connector.php:388
 msgid "Settings"
 msgstr ""
 
-#: google-sheet-connector.php:382
+#: google-sheet-connector.php:393
 msgid "Google Sheet Connector"
 msgstr ""
 
