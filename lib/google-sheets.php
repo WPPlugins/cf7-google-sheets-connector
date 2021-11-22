@@ -49,7 +49,8 @@ class CF7GSC_googlesheet {
    }
 
    public static function updateToken( $tokenData ) {
-      $tokenData['expire'] = time() + intval( $tokenData['expires_in'] );
+      $expires_in = isset( $tokenData['expires_in'] ) ? intval( $tokenData['expires_in'] ) : 0;
+      $tokenData['expire'] = time() + $expires_in;
       try {
          $tokenJson = json_encode( $tokenData );
          update_option( 'gs_token', $tokenJson );
@@ -347,9 +348,8 @@ class CF7GSC_googlesheet {
 
                $values = array( array_values( array_filter( $field_tag_array ) ) );
 
-
-               $count_old_header = count( $old_header );
-               $count_new_header = count( $final_header_array );
+               $count_old_header = (!empty($old_header)) ? (count($old_header)) : 0;
+               $count_new_header = (!empty($final_header_array)) ? (count($final_header_array)) : 0;
                $data_values = array();
 
 // If old header count is greater than new header count than empty the header
@@ -388,19 +388,22 @@ class CF7GSC_googlesheet {
 	
 	
 	public function gsheet_print_google_account_email() {		
-		$google_account = get_option("cf7gf_email_account");
-		
-		if( $google_account ) {
-			return $google_account;
-		}
-		else {
-			
-			$google_sheet = new CF7GSC_googlesheet();
-			$google_sheet->auth();				 
-			$email = $google_sheet->gsheet_get_google_account_email();
-			
-			return $email;
-		}		
+		try{
+         $google_account = get_option("cf7gf_email_account");
+         if( $google_account ) {
+            return $google_account;
+         }
+         else {
+            
+            $google_sheet = new CF7GSC_googlesheet();
+            $google_sheet->auth();				 
+            $email = $google_sheet->gsheet_get_google_account_email();
+            
+            return $email;
+         }
+      }catch(Exception $e){
+         return false;
+      }   		
 	}
 	
 	public function gsheet_get_google_account_email() {		

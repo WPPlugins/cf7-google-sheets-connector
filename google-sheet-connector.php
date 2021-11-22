@@ -3,7 +3,7 @@
   Plugin Name: CF7 Google Sheet Connector
   Plugin URI: https://wordpress.org/plugins/cf7-google-sheets-connector/
   Description: Send your Contact Form 7 data to your Google Sheets spreadsheet.
-  Version: 4.8
+  Version: 4.9
   Author: GSheetConnector
   Author URI: https://www.gsheetconnector.com/
   Text Domain: gsconnector
@@ -14,8 +14,8 @@ if ( !defined( 'ABSPATH' ) ) {
 }
 
 // Declare some global constants
-define( 'GS_CONNECTOR_VERSION', '4.8' );
-define( 'GS_CONNECTOR_DB_VERSION', '4.8' );
+define( 'GS_CONNECTOR_VERSION', '4.9' );
+define( 'GS_CONNECTOR_DB_VERSION', '4.9' );
 define( 'GS_CONNECTOR_ROOT', dirname( __FILE__ ) );
 define( 'GS_CONNECTOR_URL', plugins_url( '/', __FILE__ ) );
 define( 'GS_CONNECTOR_BASE_FILE', basename( dirname( __FILE__ ) ) . '/google-sheet-connector.php' );
@@ -243,7 +243,10 @@ class Gs_Connector_Free_Init {
 						
 						if( $email_account ) { ?>
 							<p class="connected-account"><?php printf( __( 'Connected email account: %s', 'gsheetconnector-gravityforms' ), $email_account ); ?><p>
-						<?php } 
+						<?php }else{?>
+                      <p style="color:red" ><?php echo esc_html(__('Something wrong ! Your Auth Code may be wrong or expired. Please deactivate and do Re-Authentication again. ', 'gsconnector')); ?></p>
+                    <?php 
+                   } 
 					}?>
 
                   <p>

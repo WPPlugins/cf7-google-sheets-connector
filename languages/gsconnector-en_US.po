@@ -5,8 +5,8 @@ msgstr ""
 "Project-Id-Version: CF7 Google Sheet Connector 4.7\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cf7-google-sheets-"
 "connector\n"
-"POT-Creation-Date: 2021-10-21 18:41+0530\n"
-"PO-Revision-Date: 2021-10-21 18:41+0530\n"
+"POT-Creation-Date: 2021-11-01 19:02+0530\n"
+"PO-Revision-Date: 2021-11-01 19:09+0530\n"
 "Last-Translator: \n"
 "Language-Team: helpdesk@gsheetconnector.com\n"
 "Language: en\n"
@@ -66,51 +66,57 @@ msgstr ""
 msgid "Connected email account: %s"
 msgstr ""
 
-#: google-sheet-connector.php:250
+#: google-sheet-connector.php:247
+msgid ""
+"Something wrong ! Your Auth Code may be wrong or expired. Please deactivate "
+"and do Re-Authentication again. "
+msgstr ""
+
+#: google-sheet-connector.php:253
 msgid "Debug Log"
 msgstr ""
 
-#: google-sheet-connector.php:265
+#: google-sheet-connector.php:268
 msgid ""
 "Did Contact Form 7 - Google Sheet Connector help you out ? Please leave a 5-"
 "star review. Thank you!"
 msgstr ""
 
-#: google-sheet-connector.php:269
+#: google-sheet-connector.php:272
 msgid "Need a helping hand ?"
 msgstr ""
 
-#: google-sheet-connector.php:270
+#: google-sheet-connector.php:273
 msgid "Please ask for help on "
 msgstr ""
 
-#: google-sheet-connector.php:270
+#: google-sheet-connector.php:273
 msgid "Support Forum"
 msgstr ""
 
-#: google-sheet-connector.php:270
+#: google-sheet-connector.php:273
 msgid " and "
 msgstr ""
 
-#: google-sheet-connector.php:270
+#: google-sheet-connector.php:273
 msgid "Email. "
 msgstr ""
 
-#: google-sheet-connector.php:270
+#: google-sheet-connector.php:273
 msgid ""
 "Do provide us detailed information about the issue along with wordpress "
 "version. "
 msgstr ""
 
-#: google-sheet-connector.php:390
+#: google-sheet-connector.php:393
 msgid "Settings"
 msgstr ""
 
-#: google-sheet-connector.php:391
+#: google-sheet-connector.php:394
 msgid "Upgrade to PRO"
 msgstr ""
 
-#: google-sheet-connector.php:397
+#: google-sheet-connector.php:400
 msgid "CF7 Google Sheet Connector"
 msgstr ""
 

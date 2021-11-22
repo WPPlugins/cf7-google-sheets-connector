@@ -5,7 +5,7 @@ Author URL: https://www.gsheetconnector.com/
 Tags: cf7, contact form 7, Contact Form 7 Integrations, contact forms, Google Sheets, Google Sheets Integrations, Google, Sheets
 Requires at least: 3.6
 Tested up to: 5.8.1
-Stable tag: 4.8
+Stable tag: 4.9
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -96,6 +96,11 @@ Please double-check those items and hopefully getting them right will fix the is
 * Now you can paste this code back on the `Admin Panel > Contact form 7 > Google Sheets` screen. 
 
 == Changelog ==
+
+= 4.9 =
+* Fixed issue with incorrect or expired auth code
+* Fixed deactivation issue while adding incorrect and expired auth code.
+* Fixed displaying of error while setting Contact Form initially.
 
 = 4.8 =
 * Fixed vulnerability issues.
