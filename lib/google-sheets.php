@@ -172,6 +172,7 @@ class CF7GSC_googlesheet {
                   
                   // Add two values
                   // Then you need to add configuration
+                  //$conf = ["valueInputOption" => "USER_ENTERED"];
                   $conf = ["valueInputOption" => "USER_ENTERED"];
 
                   // append the spreadsheet(add new row in the sheet)
@@ -218,7 +219,21 @@ class CF7GSC_googlesheet {
                      }
                   }
 
-                  $range_new = $worksheet_id;
+                  //$range_new = $worksheet_id;
+                  
+                  /*RASHID*/
+					$tab_name = $worksheet_id;
+					$full_range = $tab_name."!A1:Z";
+					$response   = $service->spreadsheets_values->get( $spreadsheetId, $full_range );
+					$get_values = $response->getValues();
+					
+					if( $get_values) {
+						$row  = count( $get_values ) + 1;
+					}
+					else {
+						$row = 1;
+					}
+					$range = $tab_name."!A".$row.":Z";
 
                   $sheet_values = $final_data;
 
@@ -230,7 +245,7 @@ class CF7GSC_googlesheet {
                      $params = [
                         'valueInputOption' => 'USER_ENTERED'
                      ];
-                     $response = $service->spreadsheets_values->append( $spreadsheetId, $range_new, $requestBody, $params );
+                     $response = $service->spreadsheets_values->append( $spreadsheetId, $range, $requestBody, $params );
                   }
                }
             }
@@ -240,7 +255,7 @@ class CF7GSC_googlesheet {
          exit();
       }
    }
-
+   
    //get all the spreadsheets
    public function get_spreadsheets() {
       $all_sheets = array();
@@ -362,7 +377,7 @@ class CF7GSC_googlesheet {
                ] );
 
                $params = [
-                  'valueInputOption' => 'RAW'
+                  'valueInputOption' => 'USER_ENTERED'
                ];
                $response = $service->spreadsheets_values->update( $spreadsheetId, $range, $requestBody, $params );
             }
