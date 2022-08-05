@@ -2,11 +2,11 @@
 # This file is distributed under the same license as the CF7 Google Sheet Connector package.
 msgid ""
 msgstr ""
-"Project-Id-Version: CF7 Google Sheet Connector 4.9.1\n"
+"Project-Id-Version: CF7 Google Sheet Connector 4.9.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cf7-google-sheets-"
 "connector\n"
-"POT-Creation-Date: 2021-11-22 15:57+0530\n"
-"PO-Revision-Date: 2021-11-22 15:57+0530\n"
+"POT-Creation-Date: 2022-02-25 17:08+0530\n"
+"PO-Revision-Date: 2022-02-25 17:08+0530\n"
 "Last-Translator: \n"
 "Language-Team: helpdesk@gsheetconnector.com\n"
 "Language: en\n"
@@ -120,66 +120,66 @@ msgstr ""
 msgid "CF7 Google Sheet Connector"
 msgstr ""
 
-#: includes/class-gs-service.php:274
+#: includes/class-gs-service.php:275
 msgid "Google Sheet Settings"
 msgstr ""
 
-#: includes/class-gs-service.php:274
+#: includes/class-gs-service.php:275
 msgid ""
 "( Fetch your sheets automatically using PRO <a href=\"https://www."
 "gsheetconnector.com/cf7-google-sheet-connector-pro?gsheetconnector-ref=17\" "
 "target=\"__blank\">Upgrade to PRO</a> )"
 msgstr ""
 
-#: includes/class-gs-service.php:276
+#: includes/class-gs-service.php:277
 msgid "Google Sheet Name"
 msgstr ""
 
-#: includes/class-gs-service.php:281
+#: includes/class-gs-service.php:282
 msgid ""
 "Go to your google account and click on\"Google apps\" icon and than click "
 "\"Sheets\". Select the name of the appropriate sheet you want to link your "
 "contact form or create new sheet."
 msgstr ""
 
-#: includes/class-gs-service.php:284
+#: includes/class-gs-service.php:285
 msgid "Google Sheet ID"
 msgstr ""
 
-#: includes/class-gs-service.php:287
+#: includes/class-gs-service.php:288
 msgid "you can get sheet id from your sheet URL"
 msgstr ""
 
-#: includes/class-gs-service.php:290
+#: includes/class-gs-service.php:291
 msgid "Google Sheet Tab Name"
 msgstr ""
 
-#: includes/class-gs-service.php:293
+#: includes/class-gs-service.php:294
 msgid ""
 "Open your Google Sheet with which you want to link your contact form . You "
 "will notice a tab names at bottom of the screen. Copy the tab name where you "
 "want to have an entry of contact form."
 msgstr ""
 
-#: includes/class-gs-service.php:296
+#: includes/class-gs-service.php:297
 msgid "Google Tab ID"
 msgstr ""
 
-#: includes/class-gs-service.php:299
+#: includes/class-gs-service.php:300
 msgid "you can get tab id from your sheet URL"
 msgstr ""
 
-#: includes/class-gs-service.php:391
+#: includes/class-gs-service.php:392
 msgid "No mail tags available."
 msgstr ""
 
-#: includes/class-gs-service.php:432
+#: includes/class-gs-service.php:433
 msgid ""
 "Map special mail tags with custom header name and save automatically to "
 "google sheet. "
 msgstr ""
 
-#: includes/class-gs-service.php:499
+#: includes/class-gs-service.php:500
 msgid "No custom mail tags available."
 msgstr ""
 

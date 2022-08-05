@@ -240,7 +240,8 @@ class Gs_Connector_Service {
 		    if ( is_array( $value ) ) {
 			$data[ $key ] = sanitize_text_field( implode( ', ', $value ) );
 		    } else {
-			$data[ $key ] = sanitize_text_field( stripcslashes( $value ) );
+          //$data[$key] = sanitize_text_field(stripcslashes($value));//Old Code
+          $data[$key] = sanitize_textarea_field(stripcslashes($value));//Line Break in textarea issue resolved. 
 		    }
 		}
 	    }

@@ -4,8 +4,9 @@ Donate link: https://www.paypal.me/WesternDeal
 Author URL: https://www.gsheetconnector.com/
 Tags: cf7, contact form 7, Contact Form 7 Integrations, contact forms, Google Sheets, Google Sheets Integrations, Google, Sheets
 Requires at least: 3.6
-Tested up to: 5.8.2
-Stable tag: 4.9.1
+Tested up to: 6.0
+Stable tag: 4.9.2
+
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -13,51 +14,59 @@ Send your Contact Form 7 data directly to your Google Sheets spreadsheet.
 
 == Description ==
 
-[Homepage](https://www.gsheetconnector.com/) | [Documentation](https://www.gsheetconnector.com/docs) | [Support](https://www.gsheetconnector.com/support) | [Demo](https://cf7demo.gsheetconnector.com/) | [Premium Version](https://www.gsheetconnector.com/cf7-google-sheet-connector-pro?wp-repo)
-
-This plugin is a bridge between your [WordPress](https://wordpress.org/) [Contact Form 7](https://wordpress.org/plugins/contact-form-7/) forms and [Google Sheets](https://www.google.com/sheets/about/).
+CF7 Google Sheet Connector is an addon plugin, A bridge between your [WordPress](https://wordpress.org/) based [Contact Form 7](https://wordpress.org/plugins/contact-form-7/) forms and [Google Sheets](https://www.google.com/sheets/about/). ** 🚀 A Most Popular WordPress Plugin.**
 
 When a visitor submits his/her data on your website via a Contact Form 7 form, upon form submission, such data are also sent to Google Sheets.
 
-Get rid of making mistakes while adding the sheet settings or adding the headers ( Mail Tags ) to the sheet column. We have Launched the <a href="https://www.gsheetconnector.com/cf7-google-sheet-connector-pro?wp-repo" target="_blank">Googlesheet Connector PRO version</a> with more automated features.
+[Homepage](https://www.gsheetconnector.com/) | [Documentation](https://www.gsheetconnector.com/docs) | [Support](https://www.gsheetconnector.com/support) | [Demo](https://cf7demo.gsheetconnector.com/) | [Premium Version](https://www.gsheetconnector.com/cf7-google-sheet-connector-pro?wp-repo)
 
-= Still haven't purchased ? <a href="https://www.gsheetconnector.com/cf7-google-sheet-connector-pro?wp-repo" target="_blank">Get it Now</a> =
+= 📝 CF7 ➜ ✍️Google Sheet=
+Get rid of making mistakes while adding the sheet settings or adding the headers ( Mail Tags ) to the sheet column. We have Launched the [Googlesheet Connector PRO version](https://www.gsheetconnector.com/cf7-google-sheet-connector-pro?wp-repo) with more automated features.
 
-= Check Live Demo =
-Demo URL:&nbsp;<a href="https://cf7demo.gsheetconnector.com/" target="_blank">https://cf7demo.gsheetconnector.com/</a>
+= ✨[PRO Features](https://www.gsheetconnector.com/cf7-google-sheet-connector-pro?wp-repo)✨ =
+➜ Custom Google API Integration Settings
+➜ Allowing to Create a New Sheet from Plugin Settings
+➜ Custom Ordering Feature / Manage Fields to Display in Sheet using Enable-Disable / Edit the Fields/ Headers Name to display in Google Sheet.
+➜ Using all the [Special Mail Tags](https://contactform7.com/special-mail-tags/) Fields in Headers
+➜ Syncronize Existing Entries for WPForms PRO users
+➜ Freeze Header Settings
+➜ Header Color and Row Odd/Even Colors.
+Refer to the features and benefits page for more detailed information on the features of the [WPForms Google Sheet PRO Addon Plugin](https://www.gsheetconnector.com/cf7-google-sheet-connector-pro?wp-repo)
 
-Google Sheet URL to Check submitted Data<br><a href="https://docs.google.com/spreadsheets/d/1ooBdX0cgtk155ww9MmdMTw8kDavIy5J1m76VwSrcTSs/" target="_blank">https://docs.google.com/spreadsheets/d/1ooBdX0cgtk155ww9MmdMTw8kDavIy5J1m76VwSrcTSs/</a>
 
-= Version Update 4.0 =
-CF7 Google Sheet Connector version 4.0 would required you to re-authenticate with your Google Account again due to update of Google API V3 to V4.
+= ⚡️ Check Live Demo =
+[Demo URL: CF7 Google Sheet](https://cf7demo.gsheetconnector.com)
 
-To avoid any loss of data redo the Google Sheet settings of each Contact Forms again with required sheet and tab details.				
+[Google Sheet URL to Check submitted Data](https://docs.google.com/spreadsheets/d/1ooBdX0cgtk155ww9MmdMTw8kDavIy5J1m76VwSrcTSs/)
 
-= How to Use this Plugin =
+= ⚡️ How to Use this Plugin =
 
-*In Google Sheets*  
-* Log into your Google Account and visit Google Sheets.  
-* Create a new Sheet and name it.  
-* Rename the tab on which you want to capture the data. 
+* **Step: 1 - [In Google Sheets](https://sheets.google.com/)** 
+➜ Log into your Google Account and visit Google Sheets.  
+➜ Create a new Sheet and name it.  
+➜ Rename or keep default name of the tab on which you want to capture the data. 
+➜ Copy Sheet Name, Sheet ID, Tab Name and Tab ID (Refer Screenshots)
 
-*In WordPress Admin*  
-* Create or Edit the Contact Form 7 form from which you want to capture the data. Set up the form as usual in the Form and Mail etc tabs. Thereafter, go to the new "Google Sheets" tab.  
-* On the "Google Sheets" tab, copy-paste the Google Sheets sheet name and tab name into respective positions, and hit "Save".
+* **Step: 2 - In WordPress Admin** 
+➜ Create or Edit the Contact Form 7 form from which you want to capture the data. Set up the form as usual in the Form and Mail etc tabs. Thereafter, go to the new "Google Sheets" tab.  
+➜ On the "Google Sheets" tab, copy-paste the Google Sheets sheet name and tab name into respective positions, and hit "Save".
 
-*In Google Sheets*  
-* In the Google sheets tab, provide column names in row 1. The first column should be "date". For each further column, copy paste mail tags from the Contact Form 7 form (e.g. "your-name", "your-email", "your-subject", "your-message", etc).  
-* Test your form submit and verify that the data shows up in your Google Sheet.
+* **Step: 3 - Arranging Columns in Sheet**
+➜ In the Google sheets tab, provide column names in row 1. The first column should be "date". For each further column, copy paste mail tags from the Contact Form 7 form (e.g. "your-name", "your-email", "your-subject", "your-message", etc).  
+➜ Test your form submit and verify that the data shows up in your Google Sheet.
 
-= Videos to help you get started with CF7 Google Sheets Connector =
+= 🔥 Videos to help you get started with CF7 Google Sheets Connector =
 
-How to Install, Authenticate and Integrate Contact Form with your Google Sheet.
+🚀How to Install, Authenticate and Integrate Contact Form with your Google Sheet.
 
 [youtube https://www.youtube.com/watch?v=E_dVAQHyBlw]
 
 
 = Important Notes = 
 
-* You must pay very careful attention to your naming. This plugin will have unpredictable results if names and spellings do not match between your Google Sheets and form settings.
+➜ You must pay very careful attention to your naming. This plugin will have unpredictable results if names and spellings do not match between your Google Sheets and form settings.
+
+👉 [Get CF7 GoogleSheetConnector PRO today](https://www.gsheetconnector.com/cf7-google-sheet-connector-pro?wp-repo)
 
 == Installation ==
 
@@ -96,6 +105,9 @@ Please double-check those items and hopefully getting them right will fix the is
 * Now you can paste this code back on the `Admin Panel > Contact form 7 > Google Sheets` screen. 
 
 == Changelog ==
+
+= 4.9.2 = (19-01-2022)
+* Fixed: \'Line Break\' on textarea issue resolved.
 
 = 4.9.1 =
 * Fixed: Undefined index issue.
