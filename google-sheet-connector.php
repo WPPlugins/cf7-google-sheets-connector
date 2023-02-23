@@ -3,7 +3,7 @@
   Plugin Name: CF7 Google Sheet Connector
   Plugin URI: https://wordpress.org/plugins/cf7-google-sheets-connector/
   Description: Send your Contact Form 7 data to your Google Sheets spreadsheet.
-  Version: 4.9.2
+  Version: 5.0.0
   Author: GSheetConnector
   Author URI: https://www.gsheetconnector.com/
   Text Domain: gsconnector
@@ -14,8 +14,8 @@ if ( !defined( 'ABSPATH' ) ) {
 }
 
 // Declare some global constants
-define( 'GS_CONNECTOR_VERSION', '4.9.2' );
-define( 'GS_CONNECTOR_DB_VERSION', '4.9.2' );
+define( 'GS_CONNECTOR_VERSION', '5.0.0' );
+define( 'GS_CONNECTOR_DB_VERSION', '5.0.0' );
 define( 'GS_CONNECTOR_ROOT', dirname( __FILE__ ) );
 define( 'GS_CONNECTOR_URL', plugins_url( '/', __FILE__ ) );
 define( 'GS_CONNECTOR_BASE_FILE', basename( dirname( __FILE__ ) ) . '/google-sheet-connector.php' );
@@ -23,6 +23,10 @@ define( 'GS_CONNECTOR_BASE_NAME', plugin_basename( __FILE__ ) );
 define( 'GS_CONNECTOR_PATH', plugin_dir_path( __FILE__ ) ); //use for include files to other files
 define( 'GS_CONNECTOR_PRODUCT_NAME', 'Google Sheet Connector' );
 define( 'GS_CONNECTOR_CURRENT_THEME', get_stylesheet_directory() );
+define('GS_CONNECTOR_AUTH_URL', 'https://oauth.gsheetconnector.com/index.php');
+define('GS_CONNECTOR_AUTH_REDIRECT_URI', admin_url( 'admin.php?page=wpcf7-google-sheet-config' ) );
+define('GS_CONNECTOR_AUTH_PLUGIN_NAME', 'cf7gsheetconnector');
+
 load_plugin_textdomain( 'gsconnector', false, basename( dirname( __FILE__ ) ) . '/languages' );
 
 /*
@@ -206,7 +210,15 @@ class Gs_Connector_Free_Init {
     * @since 1.0
     */
    public function google_sheet_config() {
-      ?>         	  
+       if (isset($_GET['code'])) {
+            $cf7gsc_code = sanitize_text_field($_GET['code']);
+            update_option('is_new_client_secret_cf7gscfree', 1);
+            $header = admin_url('admin.php?page=wpcf7-google-sheet-config');
+        } else {
+            $cf7gsc_code = "";
+            $header = "";
+        }
+?>         	  
       <div class="wrap gs-form"> 
          <h1><?php echo esc_html( __( 'Contact Form 7 - Google Sheet Integration', 'gsconnector' ) ); ?></h1>
          <div class="gs-parts">
@@ -222,9 +234,13 @@ class Gs_Connector_Free_Init {
                <input type="button" name="deactivate-log" id="deactivate-log" value="<?php _e('Deactivate', 'gsconnector'); ?>" class="button button-primary" />
                <span class="tooltip"> <img src="<?php echo GS_CONNECTOR_URL; ?>assets/img/help.png" class="help-icon"> <span class="tooltiptext tooltip-right">On deactivation, all your data saved with authentication will be removed and you need to reauthenticate with your google account.</span></span>
                <span class="loading-sign-deactive">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-            <?php } else { ?>
-               <input type="text" name="gs-code" id="gs-code" value="" placeholder="<?php echo esc_html(__('Enter Code', 'gsconnector')); ?>"/>
-                    <a href="https://accounts.google.com/o/oauth2/auth?access_type=offline&approval_prompt=force&client_id=1075324102277-drjc21uouvq2d0l7hlgv3bmm67er90mc.apps.googleusercontent.com&redirect_uri=urn%3Aietf%3Awg%3Aoauth%3A2.0%3Aoob&response_type=code&scope=https%3A%2F%2Fspreadsheets.google.com%2Ffeeds%2F+https://www.googleapis.com/auth/userinfo.email+https://www.googleapis.com/auth/drive.metadata.readonly" target="_blank" class="button">Get Code</a>
+            <?php } else {
+                
+                $cf7gsc_auth_url =  GS_CONNECTOR_AUTH_URL."?client_admin_url=" . GS_CONNECTOR_AUTH_REDIRECT_URI . "&plugin=" . GS_CONNECTOR_AUTH_PLUGIN_NAME;
+                
+                ?>
+               <input type="text" name="gs-code" id="gs-code" value="<?php echo $cf7gsc_code; ?>" placeholder="<?php echo esc_html(__('Enter Code', 'gsconnector')); ?>"/>
+                    <a href="<?php echo $cf7gsc_auth_url; ?>" target="_blank" class="button">Get Code</a>
                      <?php } ?>
                   </p>
  <?php if (empty(get_option('gs_token'))) { ?>
@@ -259,6 +275,7 @@ class Gs_Connector_Free_Init {
                   <span id="deactivate-message"></span>
                   <!-- set nonce -->
                   <input type="hidden" name="gs-ajax-nonce" id="gs-ajax-nonce" value="<?php echo wp_create_nonce( 'gs-ajax-nonce' ); ?>" />
+                  <input type="hidden" name="redirect_auth" id="redirect_auth" value="<?php echo (isset($header)) ?$header:''; ?>">
 
                </div>
             </div>

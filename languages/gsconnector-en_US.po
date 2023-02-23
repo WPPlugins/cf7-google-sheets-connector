@@ -2,11 +2,11 @@
 # This file is distributed under the same license as the CF7 Google Sheet Connector package.
 msgid ""
 msgstr ""
-"Project-Id-Version: CF7 Google Sheet Connector 4.9.2\n"
+"Project-Id-Version: CF7 Google Sheet Connector\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cf7-google-sheets-"
 "connector\n"
-"POT-Creation-Date: 2022-02-25 17:08+0530\n"
-"PO-Revision-Date: 2022-02-25 17:08+0530\n"
+"POT-Creation-Date: 2022-08-05 16:10+0530\n"
+"PO-Revision-Date: 2022-08-05 16:11+0530\n"
 "Last-Translator: \n"
 "Language-Team: helpdesk@gsheetconnector.com\n"
 "Language: en\n"
@@ -20,103 +20,103 @@ msgstr ""
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-SearchPathExcluded-0: assets/js\n"
 
-#: google-sheet-connector.php:177
+#: google-sheet-connector.php:181
 msgid ""
 "Google Sheet Connector Add-on requires Contact Form 7 plugin to be installed "
 "and activated."
 msgstr ""
 
-#: google-sheet-connector.php:189 google-sheet-connector.php:214
+#: google-sheet-connector.php:193 google-sheet-connector.php:226
 #: includes/class-gs-service.php:110
 msgid "Google Sheets"
 msgstr ""
 
-#: google-sheet-connector.php:211
+#: google-sheet-connector.php:223
 msgid "Contact Form 7 - Google Sheet Integration"
 msgstr ""
 
-#: google-sheet-connector.php:217
+#: google-sheet-connector.php:229
 msgid ""
 "Click \"Get code\" to retrieve your code from Google Drive to allow us to "
 "access your spreadsheets. And paste the code in the below textbox. "
 msgstr ""
 
-#: google-sheet-connector.php:219
+#: google-sheet-connector.php:231
 msgid "Google Access Code"
 msgstr ""
 
-#: google-sheet-connector.php:221
+#: google-sheet-connector.php:233
 msgid "Currently Active"
 msgstr ""
 
-#: google-sheet-connector.php:222
+#: google-sheet-connector.php:234
 msgid "Deactivate"
 msgstr ""
 
-#: google-sheet-connector.php:226
+#: google-sheet-connector.php:242
 msgid "Enter Code"
 msgstr ""
 
-#: google-sheet-connector.php:232
+#: google-sheet-connector.php:248
 msgid "Save"
 msgstr ""
 
-#: google-sheet-connector.php:245
+#: google-sheet-connector.php:261
 #, php-format
 msgid "Connected email account: %s"
 msgstr ""
 
-#: google-sheet-connector.php:247
+#: google-sheet-connector.php:263
 msgid ""
 "Something wrong ! Your Auth Code may be wrong or expired. Please deactivate "
 "and do Re-Authentication again. "
 msgstr ""
 
-#: google-sheet-connector.php:253
+#: google-sheet-connector.php:269
 msgid "Debug Log"
 msgstr ""
 
-#: google-sheet-connector.php:268
+#: google-sheet-connector.php:285
 msgid ""
 "Did Contact Form 7 - Google Sheet Connector help you out ? Please leave a 5-"
 "star review. Thank you!"
 msgstr ""
 
-#: google-sheet-connector.php:272
+#: google-sheet-connector.php:289
 msgid "Need a helping hand ?"
 msgstr ""
 
-#: google-sheet-connector.php:273
+#: google-sheet-connector.php:290
 msgid "Please ask for help on "
 msgstr ""
 
-#: google-sheet-connector.php:273
+#: google-sheet-connector.php:290
 msgid "Support Forum"
 msgstr ""
 
-#: google-sheet-connector.php:273
+#: google-sheet-connector.php:290
 msgid " and "
 msgstr ""
 
-#: google-sheet-connector.php:273
+#: google-sheet-connector.php:290
 msgid "Email. "
 msgstr ""
 
-#: google-sheet-connector.php:273
+#: google-sheet-connector.php:290
 msgid ""
 "Do provide us detailed information about the issue along with wordpress "
 "version. "
 msgstr ""
 
-#: google-sheet-connector.php:391
+#: google-sheet-connector.php:408
 msgid "Settings"
 msgstr ""
 
-#: google-sheet-connector.php:392
+#: google-sheet-connector.php:409
 msgid "Upgrade to PRO"
 msgstr ""
 
-#: google-sheet-connector.php:397
+#: google-sheet-connector.php:414
 msgid "CF7 Google Sheet Connector"
 msgstr ""
 
