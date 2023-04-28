@@ -76,6 +76,9 @@ class Gs_Connector_Service {
       check_ajax_referer('gs-ajax-nonce', 'security');
 
       if ( get_option('gs_token') !== '' ) {
+         $accesstoken = get_option( 'gs_token' );
+         $client = new CF7GSC_googlesheet();
+         $client->revokeToken_auto($accesstoken);
          delete_option('gs_token');
          delete_option('gs_access_code');
          delete_option('gs_verify');
@@ -105,7 +108,7 @@ class Gs_Connector_Service {
     * @since 1.0
     */
    public function cf7_gs_editor_panels( $panels ) {
-      if ( current_user_can( 'wpcf7_edit_contact_form' ) ) {
+      if ( current_user_can( 'wpcf7_edit_contact_forms' ) ) {
          $panels['google_sheets'] = array(
             'title' => __( 'Google Sheets', 'contact-form-7' ),
             'callback' => array( $this, 'cf7_editor_panel_google_sheet' )

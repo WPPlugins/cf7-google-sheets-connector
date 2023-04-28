@@ -1,11 +1,11 @@
 === CF7 Google Sheets Connector ===
-Contributors: westerndeal, abdullah17
+Contributors: westerndeal
 Donate link: https://www.paypal.me/WesternDeal
 Author URL: https://www.gsheetconnector.com/
 Tags: cf7, contact form 7, Contact Form 7 Integrations, contact forms, Google Sheets, Google Sheets Integrations, Google, Sheets
 Requires at least: 3.6
-Tested up to: 6.1.1
-Stable tag: 5.0.0
+Tested up to: 6.2
+Stable tag: 5.0.1
 
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -14,8 +14,7 @@ Send your Contact Form 7 data directly to your Google Sheets spreadsheet.
 
 == Description ==
 
-CF7 Google Sheet Connector is an addon plugin, A bridge between your [WordPress](https://wordpress.org/) based [Contact Form 7](https://wordpress.org/plugins/contact-form-7/) forms and [Google Sheets](https://www.google.com/sheets/about/). 
-**🚀 A Most Popular WordPress Plugin.**
+CF7 Google Sheet Connector is an addon plugin, A bridge between your [WordPress](https://wordpress.org/) based [Contact Form 7](https://wordpress.org/plugins/contact-form-7/) forms and [Google Sheets](https://www.google.com/sheets/about/). ** 🚀 A Most Popular WordPress Plugin.**
 
 When a visitor submits his/her data on your website via a Contact Form 7 form, upon form submission, such data are also sent to Google Sheets.
 
@@ -106,6 +105,11 @@ Please double-check those items and hopefully getting them right will fix the is
 * Now you can paste this code back on the `Admin Panel > Contact form 7 > Google Sheets` screen. 
 
 == Changelog ==
+
+= 5.0.1 = (23-02-2023)
+* Added : Remove access permission from google account while deactivating authentication.
+* Fixed : Make it compatible with plugin Smart Grid-Layout Design for Contact Form 7.
+
 
 = 5.0.0 = (05-08-2022)
 * Updated: API Library to latest version 2.12.6 and Guzzle Library to version 7.4.3

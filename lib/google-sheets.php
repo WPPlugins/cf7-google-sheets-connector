@@ -443,4 +443,17 @@ class CF7GSC_googlesheet {
         return $user;
     }
 
+    public static function revokeToken_auto($access_code){
+      $newClientSecret = get_option('is_new_client_secret_cf7gscfree');
+      $clientId = ($newClientSecret == 1) ? CF7GSC_googlesheet::clientId_web : CF7GSC_googlesheet::clientId_desk;
+      $clientSecret = ($newClientSecret == 1) ? CF7GSC_googlesheet::clientSecret_web : CF7GSC_googlesheet::clientSecret_desk;
+
+      $client = new Google_Client();
+      $client->setClientId( $clientId );
+      $client->setClientSecret( $clientSecret );
+      $tokendecode = json_decode($access_code);
+      $token = $tokendecode->access_token;
+      $client->revokeToken( $token );
+    }
+
 }
