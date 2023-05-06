@@ -5,7 +5,7 @@ Author URL: https://www.gsheetconnector.com/
 Tags: cf7, contact form 7, Contact Form 7 Integrations, contact forms, Google Sheets, Google Sheets Integrations, Google, Sheets
 Requires at least: 3.6
 Tested up to: 6.2
-Stable tag: 5.0.1
+Stable tag: 5.0.2
 
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -105,6 +105,9 @@ Please double-check those items and hopefully getting them right will fix the is
 * Now you can paste this code back on the `Admin Panel > Contact form 7 > Google Sheets` screen. 
 
 == Changelog ==
+
+= 5.0.2 = (27-04-2023)
+* Fixed : Vulnerabilities issues. 
 
 = 5.0.1 = (23-02-2023)
 * Added : Remove access permission from google account while deactivating authentication.

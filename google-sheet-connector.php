@@ -3,7 +3,7 @@
   Plugin Name: CF7 Google Sheet Connector
   Plugin URI: https://wordpress.org/plugins/cf7-google-sheets-connector/
   Description: Send your Contact Form 7 data to your Google Sheets spreadsheet.
-  Version: 5.0.1
+  Version: 5.0.2
   Author: GSheetConnector
   Author URI: https://www.gsheetconnector.com/
   Text Domain: gsconnector
@@ -14,8 +14,8 @@ if (!defined('ABSPATH')) {
 }
 
 // Declare some global constants
-define('GS_CONNECTOR_VERSION', '5.0.1');
-define('GS_CONNECTOR_DB_VERSION', '5.0.1');
+define('GS_CONNECTOR_VERSION', '5.0.2');
+define('GS_CONNECTOR_DB_VERSION', '5.0.2');
 define('GS_CONNECTOR_ROOT', dirname(__FILE__));
 define('GS_CONNECTOR_URL', plugins_url('/', __FILE__));
 define('GS_CONNECTOR_BASE_FILE', basename(dirname(__FILE__)) . '/google-sheet-connector.php');
@@ -210,48 +210,67 @@ class Gs_Connector_Free_Init {
      * @since 1.0
      */
     public function google_sheet_config() {
-        if (isset($_GET['code'])) {
-            $cf7gsc_code = sanitize_text_field($_GET['code']);
-            update_option('is_new_client_secret_cf7gscfree', 1);
-            $header = admin_url('admin.php?page=wpcf7-google-sheet-config');
-        } else {
-            $cf7gsc_code = "";
-            $header = "";
-        }
-        ?>         	  
-        <div class="wrap gs-form"> 
-            <h1><?php echo esc_html(__('Contact Form 7 - Google Sheet Integration', 'gsconnector')); ?></h1>
-            <div class="gs-parts">
-                <div class="gs-card" id="googlesheet">
-                    <h2 class="title"><?php echo esc_html(__('Google Sheets', 'gsconnector')); ?></h2>
+        // if (isset($_GET['code'])) {
+        //     $cf7gsc_code = sanitize_text_field($_GET['code']);
+        //     update_option('is_new_client_secret_cf7gscfree', 1);
+        //     $header = admin_url('admin.php?page=wpcf7-google-sheet-config');
+        // } else {
+        //     $cf7gsc_code = "";
+        //     $header = "";
+        // }
 
-                    <div class="inside">
-                        <p class="gs-alert"> <?php echo esc_html(__('Click "Get code" to retrieve your code from Google Drive to allow us to access your spreadsheets. And paste the code in the below textbox. ', 'gsconnector')); ?></p>
-                        <p>
-                            <label><?php echo esc_html(__('Google Access Code', 'gsconnector')); ?></label>
-                            <?php if (!empty(get_option('gs_token')) && get_option('gs_token') !== "") { ?>
-                                <input type="text" name="gs-code" id="gs-code" value="" disabled placeholder="<?php echo esc_html(__('Currently Active', 'gsconnector')); ?>"/>
-                                <input type="button" name="deactivate-log" id="deactivate-log" value="<?php _e('Deactivate', 'gsconnector'); ?>" class="button button-primary" />
-                                <span class="tooltip"> <img src="<?php echo GS_CONNECTOR_URL; ?>assets/img/help.png" class="help-icon"> <span class="tooltiptext tooltip-right">On deactivation, all your data saved with authentication will be removed and you need to reauthenticate with your google account.</span></span>
-                                <span class="loading-sign-deactive">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-                            <?php
+        $cf7gsc_code = "";
+        $header = "";
+        if (isset($_GET['code'])) {
+            if (is_string($_GET['code'])) {
+                $cf7gsc_code = sanitize_text_field($_GET['code']);
+            }
+            update_option('is_new_client_secret_cf7gscfree', 1);
+            $header = esc_url_raw(admin_url('admin.php?page=wpcf7-google-sheet-config'));
+        }
+        
+        ?>
+<div class="wrap gs-form">
+    <h1><?php echo esc_html(__('Contact Form 7 - Google Sheet Integration', 'gsconnector')); ?></h1>
+    <div class="gs-parts">
+        <div class="gs-card" id="googlesheet">
+            <h2 class="title"><?php echo esc_html(__('Google Sheets', 'gsconnector')); ?></h2>
+
+            <div class="inside">
+                <p class="gs-alert">
+                    <?php echo esc_html(__('Click "Get code" to retrieve your code from Google Drive to allow us to access your spreadsheets. And paste the code in the below textbox. ', 'gsconnector')); ?>
+                </p>
+                <p>
+                    <label><?php echo esc_html(__('Google Access Code', 'gsconnector')); ?></label>
+                    <?php if (!empty(get_option('gs_token')) && get_option('gs_token') !== "") { ?>
+                    <input type="text" name="gs-code" id="gs-code" value="" disabled
+                        placeholder="<?php echo esc_html(__('Currently Active', 'gsconnector')); ?>" />
+                    <input type="button" name="deactivate-log" id="deactivate-log"
+                        value="<?php _e('Deactivate', 'gsconnector'); ?>" class="button button-primary" />
+                    <span class="tooltip"> <img src="<?php echo GS_CONNECTOR_URL; ?>assets/img/help.png"
+                            class="help-icon"> <span class="tooltiptext tooltip-right">On deactivation, all your data
+                            saved with authentication will be removed and you need to reauthenticate with your google
+                            account.</span></span>
+                    <span class="loading-sign-deactive">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                    <?php
                             } else {
 
                                 $cf7gsc_auth_url = GS_CONNECTOR_AUTH_URL . "?client_admin_url=" . GS_CONNECTOR_AUTH_REDIRECT_URI . "&plugin=" . GS_CONNECTOR_AUTH_PLUGIN_NAME;
                                 ?>
-                                <input type="text" name="gs-code" id="gs-code" value="<?php echo $cf7gsc_code; ?>" placeholder="<?php echo esc_html(__('Enter Code', 'gsconnector')); ?>"/>
-                                <a href="<?php echo $cf7gsc_auth_url; ?>" target="_blank" class="button">Get Code</a>
-                            <?php } ?>
-                        </p>
-                        <?php if (empty(get_option('gs_token'))) { ?>
-                            <p> 
-                                <input type="button" name="save-gs-code" id="save-gs-code" value="<?php _e('Save', 'gsconnector'); ?>"
-                                       class="button button-primary" />
-                                   <?php } ?>
-                            <span class="loading-sign">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-                        </p>
+                    <input type="text" name="gs-code" id="gs-code" value="<?php echo esc_attr($cf7gsc_code); ?>"
+                        placeholder="<?php echo esc_html(__('Enter Code', 'gsconnector')); ?>" />
+                    <a href="<?php echo $cf7gsc_auth_url; ?>" target="_blank" class="button">Get Code</a>
+                    <?php } ?>
+                </p>
+                <?php if (empty(get_option('gs_token'))) { ?>
+                <p>
+                    <input type="button" name="save-gs-code" id="save-gs-code"
+                        value="<?php _e('Save', 'gsconnector'); ?>" class="button button-primary" />
+                    <?php } ?>
+                    <span class="loading-sign">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                </p>
 
-                        <?php
+                <?php
                         $token = get_option('gs_token');
                         if (!empty($token) && $token !== "") {
                             $google_sheet = new CF7GSC_googlesheet();
@@ -259,44 +278,64 @@ class Gs_Connector_Free_Init {
 
                             if ($email_account) {
                                 ?>
-                                <p class="connected-account"><?php printf(__('Connected email account: %s', 'gsheetconnector-gravityforms'), $email_account); ?><p>
-                            <?php } else { ?>
-                                <p style="color:red" ><?php echo esc_html(__('Something wrong ! Your Auth Code may be wrong or expired. Please deactivate and do Re-Authentication again. ', 'gsconnector')); ?></p>
-                                <?php
+                <p class="connected-account">
+                    <?php printf(__('Connected email account: %s', 'gsheetconnector-gravityforms'), $email_account); ?>
+                <p>
+                    <?php } else { ?>
+                <p style="color:red">
+                    <?php echo esc_html(__('Something wrong ! Your Auth Code may be wrong or expired. Please deactivate and do Re-Authentication again. ', 'gsconnector')); ?>
+                </p>
+                <?php
                             }
                         }
                         ?>
 
-                        <p>
-                            <label><?php echo esc_html(__('Debug Log', 'gsconnector')); ?></label>
-                            <label><a href= "<?php echo plugins_url('/logs/log.txt', __FILE__); ?>" target="_blank" class="debug-view" >View</a></label>
-                            <label><a class="debug-clear" >Clear</a></label>
-                            <span class="clear-loading-sign">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-                        </p>
-                        <p id="gs-validation-message"></p>
-                        <span id="deactivate-message"></span>
-                        <!-- set nonce -->
-                        <input type="hidden" name="gs-ajax-nonce" id="gs-ajax-nonce" value="<?php echo wp_create_nonce('gs-ajax-nonce'); ?>" />
-                        <input type="hidden" name="redirect_auth" id="redirect_auth" value="<?php echo (isset($header)) ? $header : ''; ?>">
+                <p>
+                    <label><?php echo esc_html(__('Debug Log', 'gsconnector')); ?></label>
+                    <label><a href="<?php echo plugins_url('/logs/log.txt', __FILE__); ?>" target="_blank"
+                            class="debug-view">View</a></label>
+                    <label><a class="debug-clear">Clear</a></label>
+                    <span class="clear-loading-sign">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                </p>
+                <p id="gs-validation-message"></p>
+                <span id="deactivate-message"></span>
+                <!-- set nonce -->
+                <input type="hidden" name="gs-ajax-nonce" id="gs-ajax-nonce"
+                    value="<?php echo wp_create_nonce('gs-ajax-nonce'); ?>" />
+                <input type="hidden" name="redirect_auth" id="redirect_auth"
+                    value="<?php echo (isset($header)) ? $header : ''; ?>">
 
-                    </div>
-                </div>
-                <div class="gs-sidebar-block">
-                    <h2 class="title">Rate us</h2>
-                    <a target="_blank" href="https://wordpress.org/support/plugin/cf7-google-sheets-connector/reviews/#new-post"><div class="gs-stars"></div></a>
-                    <p><?php echo __("Did Contact Form 7 - Google Sheet Connector help you out ? Please leave a 5-star review. Thank you!", "gsconnector"); ?></p><br/>
-                    <a target="_blank" href="https://wordpress.org/support/plugin/cf7-google-sheets-connector/reviews/?filter=5" class="button button-primary gs-review-button" rel="noopener noreferrer">Write a review</a>
-                </div>
-                <div class="gs-support">
-                    <h2 class="title"><?php echo esc_html(__('Need a helping hand ?', 'gsconnector')); ?></h2>
-                    <p><h4><?php echo __("Please ask for help on ", "gsconnector"); ?><a href="https://wordpress.org/support/plugin/cf7-google-sheets-connector" target="_blank"><?php echo __("Support Forum", "gsconnector"); ?></a><?php echo __(" and ", "gsconnector"); ?><a href="mailto:helpdesk@gsheetconnector.com"><?php echo __("Email. ", "gsconnector"); ?></a><br/><br/><?php echo __("Do provide us detailed information about the issue along with wordpress version. ", "gsconnector"); ?></h4></p>
-                </div>
-            </div>
-            <div>
-                <a href="https://www.gsheetconnector.com/" target="_blank"><img src="<?php echo GS_CONNECTOR_URL . 'assets/img/google-connector_banner-pro-repo.jpg'; ?>" class="gs-banner-img"></a>
             </div>
         </div>
-        <?php
+        <div class="gs-sidebar-block">
+            <h2 class="title">Rate us</h2>
+            <a target="_blank"
+                href="https://wordpress.org/support/plugin/cf7-google-sheets-connector/reviews/#new-post">
+                <div class="gs-stars"></div>
+            </a>
+            <p><?php echo __("Did Contact Form 7 - Google Sheet Connector help you out ? Please leave a 5-star review. Thank you!", "gsconnector"); ?>
+            </p><br />
+            <a target="_blank" href="https://wordpress.org/support/plugin/cf7-google-sheets-connector/reviews/?filter=5"
+                class="button button-primary gs-review-button" rel="noopener noreferrer">Write a review</a>
+        </div>
+        <div class="gs-support">
+            <h2 class="title"><?php echo esc_html(__('Need a helping hand ?', 'gsconnector')); ?></h2>
+            <p>
+            <h4><?php echo __("Please ask for help on ", "gsconnector"); ?><a
+                    href="https://wordpress.org/support/plugin/cf7-google-sheets-connector"
+                    target="_blank"><?php echo __("Support Forum", "gsconnector"); ?></a><?php echo __(" and ", "gsconnector"); ?><a
+                    href="mailto:helpdesk@gsheetconnector.com"><?php echo __("Email. ", "gsconnector"); ?></a><br /><br /><?php echo __("Do provide us detailed information about the issue along with wordpress version. ", "gsconnector"); ?>
+            </h4>
+            </p>
+        </div>
+    </div>
+    <div>
+        <a href="https://www.gsheetconnector.com/" target="_blank"><img
+                src="<?php echo GS_CONNECTOR_URL . 'assets/img/google-connector_banner-pro-repo.jpg'; ?>"
+                class="gs-banner-img"></a>
+    </div>
+</div>
+<?php
     }
 
     public function load_css_and_js_files() {
