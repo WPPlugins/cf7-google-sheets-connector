@@ -49,7 +49,11 @@
 					</p>
 
 					<p>
-					  <a class="cf_pro_link_buy" href="https://www.gsheetconnector.com/cf7-google-sheet-connector-pro?gsheetconnector-ref=17" target="_blank" rel="noopener"><label><?php echo esc_html( __( 'Buy Now - $29.00', 'gsconnector' ) ); ?></label></a>
+					  <a class="cf_pro_link_buy" href="https://www.gsheetconnector.com/cf7-google-sheet-connector-pro?gsheetconnector-ref=17" target="_blank" rel="noopener">
+					  	<label>
+					  	<!-- <?php echo esc_html( __( 'Buy Now - $29.00', 'gsconnector' ) ); ?> -->
+					  		<?php echo esc_html( __( 'Buy Now', 'gsconnector' ) ); ?>
+					  	</label></a>
 					</p>
 				 </div>
 				

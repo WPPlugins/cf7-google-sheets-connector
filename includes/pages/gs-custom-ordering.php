@@ -48,7 +48,10 @@
             $placeholder = preg_replace('/[\\_]|\\s+/', '-', $v );
             ?>
                <tr>
-                  <td><input type="checkbox" checked="checked" disabled="disabled" name="gs-custom-ck[<?php echo $count; ?>]" value="1" <?php echo $checked; ?> ></td>
+                  <td>
+                     <!-- <input type="checkbox" checked="checked" disabled="disabled" name="gs-custom-ck[<?php echo $count; ?>]" value="1" <?php echo $checked; ?>> -->
+                       <label for="enable-sorting-option" class="button-woo-toggle-cf7" id="sorting-toggle"></label>
+                  </td>
                   <td><?php echo $v; ?> : </td>
                   <td>
                      <input type="text" name="gs-custom-header[<?php echo $count; ?>]" value="<?php echo $saved_val; ?>" placeholder="<?php echo $placeholder; ?>" disabled>

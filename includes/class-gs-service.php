@@ -378,7 +378,10 @@ class Gs_Connector_Service {
             $placeholder = preg_replace('/[\\_]|\\s+/', '-', $v );
             ?>
                <tr>
-                  <td><input type="checkbox" checked="checked" disabled="disabled" name="gs-custom-ck[<?php echo $count; ?>]" value="1" <?php echo $checked; ?> ></td>
+                  <td>
+                     <!-- <input type="checkbox" checked="checked" disabled="disabled" class="check-toggle-cf7" name="gs-custom-ck[<?php echo $count; ?>]" value="1" <?php echo $checked; ?> > -->
+                       <label for="enable-sorting-option" class="button-woo-toggle-cf7" id="sorting-toggle"></label>
+                  </td>
                   <td><?php echo $v; ?> : </td>
                   <td>
                      <input type="text" name="gs-custom-header[<?php echo $count; ?>]" value="<?php echo $saved_val; ?>" placeholder="<?php echo $placeholder; ?>" disabled>
@@ -445,7 +448,10 @@ class Gs_Connector_Service {
                            
                $placeholder = str_replace( '_', '-', $tag_name );
             echo '<tr>';
-               echo '<td><input type="checkbox" disabled="disabled" name="gs-st-ck['. $i . ']" value="1"></td>';
+               echo '<td>
+               <!--<input type="checkbox" disabled="disabled" name="gs-st-ck['. $i . ']" value="1">-->
+               <label for="enable-sorting-option" class="button-woo-toggle-cf7" id="sorting-toggle"></label>
+                            </td>';
                echo '<td class="special-tags">[_' . $tag_name . '] </td>';
                echo '<td class="gs-r-pad"><input type="text" class="name-field" name="gs-st-custom-header['. $i . ']" value="" disabled placeholder="'. $placeholder .'"> </td>';
                if ( $i % $num_of_cols == 1 ) {
