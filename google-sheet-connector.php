@@ -3,7 +3,7 @@
   Plugin Name: CF7 Google Sheet Connector
   Plugin URI: https://wordpress.org/plugins/cf7-google-sheets-connector/
   Description: Send your Contact Form 7 data to your Google Sheets spreadsheet.
-  Version: 5.0.2
+  Version: 5.0.3
   Author: GSheetConnector
   Author URI: https://www.gsheetconnector.com/
   Text Domain: gsconnector
@@ -14,8 +14,8 @@ if (!defined('ABSPATH')) {
 }
 
 // Declare some global constants
-define('GS_CONNECTOR_VERSION', '5.0.2');
-define('GS_CONNECTOR_DB_VERSION', '5.0.2');
+define('GS_CONNECTOR_VERSION', '5.0.3');
+define('GS_CONNECTOR_DB_VERSION', '5.0.3');
 define('GS_CONNECTOR_ROOT', dirname(__FILE__));
 define('GS_CONNECTOR_URL', plugins_url('/', __FILE__));
 define('GS_CONNECTOR_BASE_FILE', basename(dirname(__FILE__)) . '/google-sheet-connector.php');
@@ -330,7 +330,8 @@ class Gs_Connector_Free_Init {
         </div>
     </div>
     <div>
-        <a href="https://www.gsheetconnector.com/" target="_blank"><img
+        <a href="https://www.gsheetconnector.com/cf7-google-sheet-connector-pro?gsheetconnector-ref=17"
+            target="_blank"><img
                 src="<?php echo GS_CONNECTOR_URL . 'assets/img/google-connector_banner-pro-repo.jpg'; ?>"
                 class="gs-banner-img"></a>
     </div>
