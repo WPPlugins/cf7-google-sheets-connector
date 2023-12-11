@@ -3,7 +3,7 @@
   Plugin Name: CF7 Google Sheet Connector
   Plugin URI: https://wordpress.org/plugins/cf7-google-sheets-connector/
   Description: Send your Contact Form 7 data to your Google Sheets spreadsheet.
-  Version: 5.0.4
+  Version: 5.0.6
   Author: GSheetConnector
   Author URI: https://www.gsheetconnector.com/
   Text Domain: gsconnector
@@ -14,8 +14,8 @@ if (!defined('ABSPATH')) {
 }
 
 // Declare some global constants
-define('GS_CONNECTOR_VERSION', '5.0.4');
-define('GS_CONNECTOR_DB_VERSION', '5.0.4');
+define('GS_CONNECTOR_VERSION', '5.0.6');
+define('GS_CONNECTOR_DB_VERSION', '5.0.6');
 define('GS_CONNECTOR_ROOT', dirname(__FILE__));
 define('GS_CONNECTOR_URL', plugins_url('/', __FILE__));
 define('GS_CONNECTOR_BASE_FILE', basename(dirname(__FILE__)) . '/google-sheet-connector.php');
@@ -237,9 +237,31 @@ class Gs_Connector_Free_Init {
             <h2 class="title"><?php echo esc_html(__('Google Sheets', 'gsconnector')); ?></h2>
 
             <div class="inside">
-                <p class="gs-alert">
-                    <?php echo esc_html(__('Click "Get code" to retrieve your code from Google Drive to allow us to access your spreadsheets. And paste the code in the below textbox. ', 'gsconnector')); ?>
+                 <?php if(empty(get_option('gs_token'))) { ?>
+               <!--  <p class="gs-alert">
+                    <?php echo esc_html(__('Click on "Sign in with Google" button to retrieve your code from Google Drive to allow us to access your spreadsheets. ', 'gsconnector')); ?>
+                </p> -->
+                
+                <div class="cf7-gs-alert-kk" id="google-drive-msg">
+                <p class="cf7-gs-alert-heading">
+                    <?php echo esc_html__('Authenticate with your Google account, follow these steps:', 'gsconnector'); ?>
                 </p>
+                <ol class="cf7-gs-alert-steps">
+                    <li><?php echo esc_html__('Click on the "Sign In With Google" button.', 'gsconnector'); ?></li>
+                    <li><?php echo esc_html__('Grant permissions for the following:', 'gsconnector'); ?>
+                        <ul class="cf7-gs-alert-permissions">
+                            <li><?php echo esc_html__('Google Drive','gsconnector'); ?></li>
+                            <li><?php echo esc_html__('Google Sheets', 'gsconnector'); ?></li>
+                        </ul>
+                        <p class="cf7-gs-alert-note">
+                            <?php echo esc_html__('Ensure that you enable the checkbox for each of these services.', 'gsconnector'); ?>
+                        </p>
+                    </li>
+                    <li><?php echo esc_html__('This will allow the integration to access your Google Drive and Google Sheets.', 'gsconnector'); ?>
+                    </li>
+                </ol>
+            </div>
+                 <?php } ?>
                 <p>
                     <label><?php echo esc_html(__('Google Access Code', 'gsconnector')); ?></label>
                     <?php if (!empty(get_option('gs_token')) && get_option('gs_token') !== "") { ?>
@@ -258,25 +280,44 @@ class Gs_Connector_Free_Init {
                                 $cf7gsc_auth_url = GS_CONNECTOR_AUTH_URL . "?client_admin_url=" . GS_CONNECTOR_AUTH_REDIRECT_URI . "&plugin=" . GS_CONNECTOR_AUTH_PLUGIN_NAME;
                                 ?>
                     <input type="text" name="gs-code" id="gs-code" value="<?php echo esc_attr($cf7gsc_code); ?>"
-                        placeholder="<?php echo esc_html(__('Enter Code', 'gsconnector')); ?>" />
-                    <a href="<?php echo $cf7gsc_auth_url; ?>" target="_blank" class="button">Get Code</a>
+                        placeholder="<?php echo esc_html(__('Click on Sign in with Google button', 'gsconnector')); ?>" disabled/>
+                    <?php if ($cf7gsc_code=="") { ?>
+                    <a href="<?php echo $cf7gsc_auth_url; ?>" target="_blank" class="button-cf7pro"><img
+                        src="<?php echo GS_CONNECTOR_URL ?>/assets/img/btn_google_signin_dark_pressed_web.png" class="button_cf7formgsc"></a>
+                    <?php } ?>
                     <?php } ?>
                 </p>
-                <?php if (empty(get_option('gs_token'))) { ?>
+                 <?php if ($cf7gsc_code!="") { ?>
                 <p>
                     <input type="button" name="save-gs-code" id="save-gs-code"
                         value="<?php _e('Save', 'gsconnector'); ?>" class="button button-primary" />
                     <?php } ?>
                     <span class="loading-sign">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
                 </p>
-
-                <?php
+             <?php
+                //resolved - google sheet permission issues - START
+                if (!empty(get_option('gs_verify')) && (get_option('gs_verify') == "invalid-auth")) {
+                    ?>
+               <p style="color:#c80d0d; font-size: 14px; border: 1px solid;padding: 8px;">
+                <?php echo 'Something went wrong! It looks you have not given the permission of Google Drive and Google Sheets from your google account.Please Deactivate Auth and Re-Authenticate again with the permissions.'; ?></p>
+              <p style="color:#c80d0d;border: 1px solid;padding: 8px;"><img width="350px"
+                    src="<?php echo GS_CONNECTOR_URL; ?>assets/img/permission_screen.png"></p>
+            <p style="color:#c80d0d; font-size: 14px; border: 1px solid;padding: 8px;">
+                <?php echo esc_html(__('Also,', 'gsconnector')); ?><a href="https://myaccount.google.com/permissions"
+                    target="_blank"> <?php echo esc_html(__('Click Here ', 'gsconnector')); ?></a>
+                <?php echo esc_html(__('and if it displays "GSheetConnector for WP Contact Forms" under Third-party apps with account access then remove it.', 'gsconnector')); ?>
+            </p>
+            <?php
+            }
+            //resolved - google sheet permission issues - END
+            else{
+                // connected-email-account
                         $token = get_option('gs_token');
                         if (!empty($token) && $token !== "") {
                             $google_sheet = new CF7GSC_googlesheet();
                             $email_account = $google_sheet->gsheet_print_google_account_email();
 
-                            if ($email_account) {
+                        if ($email_account) {
                                 ?>
                 <p class="connected-account">
                     <?php printf(__('Connected email account: %s', 'gsheetconnector-gravityforms'), $email_account); ?>
@@ -288,17 +329,30 @@ class Gs_Connector_Free_Init {
                 <?php
                             }
                         }
+                    }
                         ?>
 
                 <p>
                     <label><?php echo esc_html(__('Debug Log', 'gsconnector')); ?></label>
-                    <label><a href="<?php echo plugins_url('/logs/log.txt', __FILE__); ?>" target="_blank"
-                            class="debug-view">View</a></label>
+                    <label>
+                        <!-- display error logs -->
+                        <button class="gsc-cf7free-logs">View</button>
+                        <!-- <a href="<?php echo plugins_url('/logs/log.txt', __FILE__); ?>" target="_blank"
+                            class="debug-view">View</a> -->
+                        </label>
+                      <!-- clear logs -->
                     <label><a class="debug-clear">Clear</a></label>
                     <span class="clear-loading-sign">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
                 </p>
                 <p id="gs-validation-message"></p>
                 <span id="deactivate-message"></span>
+                 <div id="cf7-gsc-cta" class="cf7-gsc-privacy-box">
+                  <div class="cf7-gsc-table">
+                    <div class="cf7-gsc-less-free">
+                        <p><i class="dashicons dashicons-lock"></i> We do not store any of the data from your Google account on our servers, everything is processed & stored on your server. We take your privacy extremely seriously and ensure it is never misused.</p> <a href="https://gsheetconnector.com/usage-tracking/" target="_blank" rel="noopener noreferrer">Learn more.</a>
+                    </div>
+                </div>
+            </div>
                 <!-- set nonce -->
                 <input type="hidden" name="gs-ajax-nonce" id="gs-ajax-nonce"
                     value="<?php echo wp_create_nonce('gs-ajax-nonce'); ?>" />
@@ -329,6 +383,29 @@ class Gs_Connector_Free_Init {
             </p>
         </div>
     </div>
+    <!-- display content error logs -->
+      <div class="system-error-cf7free-logs" style="display:none;">
+       <div class="display-cf7free-logs">
+            <?php
+            $existDebugFile = get_option('gs_debug_log_file');
+            // check if debug unique log file exist or not
+            if (!empty($existDebugFile) && file_exists($existDebugFile)) {
+              $displaycf7freeLogs =  nl2br(file_get_contents($existDebugFile));
+            if(!empty($displaycf7freeLogs)){
+             echo $displaycf7freeLogs;
+            }
+            else{
+                echo "No errors found.";
+             }
+        }
+       else{
+            // check if debug unique log file not exist
+            echo "No log file exists as no errors are generated";
+        }
+            
+             ?>
+        </div>
+      </div>
     <div>
         <a href="https://www.gsheetconnector.com/cf7-google-sheet-connector-pro?gsheetconnector-ref=17"
             target="_blank"><img
@@ -407,6 +484,13 @@ class Gs_Connector_Free_Init {
             'version' => GS_CONNECTOR_VERSION,
             'db_version' => GS_CONNECTOR_DB_VERSION
         );
+        // check if debug log file exists or not
+        $logFilePathToDelete = GS_CONNECTOR_PATH . "logs/log.txt";
+        // Check if the log file exists before attempting to delete
+        if (file_exists($logFilePathToDelete)) {
+            unlink($logFilePathToDelete);
+        }
+
         update_site_option('google_sheet_info', $google_sheet_info);
     }
 
@@ -461,7 +545,7 @@ class Gs_Connector_Free_Init {
     }
 
     public function add_gs_connector_summary_widget() {
-        wp_add_dashboard_widget('gs_dashboard', __('CF7 Google Sheet Connector', 'gsconnector') . "<img style='width:60px' src='" . GS_CONNECTOR_URL . "assets/img/CF7GSheet-Connector-logo.png'>", array($this, 'gs_connector_summary_dashboard'));
+        wp_add_dashboard_widget('gs_dashboard', __('Contact Form 7 - GSheetConnector', 'gsconnector') . "<img style='width:60px' src='" . GS_CONNECTOR_URL . "assets/img/CF7GSheet-Connector-logo.png'>", array($this, 'gs_connector_summary_dashboard'));
     }
 
     public function gs_connector_summary_dashboard() {
@@ -531,163 +615,7 @@ class Gs_Connector_Free_Init {
         }
     }
 
-    /**
-     * Build System Information String
-     * @global object $wpdb
-     * @return string
-     * @since 5.3
-     */
-    public function get_cf7gs_system_info() {
-        global $wpdb;
-        // Get theme info
-        $theme_data = wp_get_theme();
-        $theme = $theme_data->Name . ' ' . $theme_data->Version;
-        $parent_theme = $theme_data->Template;
-        if (!empty($parent_theme)) {
-            $parent_theme_data = wp_get_theme($parent_theme);
-            $parent_theme = $parent_theme_data->Name . ' ' . $parent_theme_data->Version;
-        }
-
-        $host = 'DBH: ' . DB_HOST . ', SRV: ' . $_SERVER['SERVER_NAME'];
-
-        $return = '### Begin System Info ###' . "\n\n";
-
-        // Start with the basics...
-        $return .= '-- Site Info' . "\n\n";
-        $return .= 'Site URL:                 ' . site_url() . "\n";
-        $return .= 'Home URL:             ' . home_url() . "\n";
-        $return .= 'Multisite:                ' . ( is_multisite() ? 'Yes' : 'No' ) . "\n";
-
-        // Can we determine the site's host?
-        if ($host) {
-            $return .= "\n" . '-- Hosting Provider' . "\n\n";
-            $return .= 'Host:                     ' . $host . "\n";
-        }
-
-        $locale = get_locale();
-
-        // WordPress configuration
-        $return .= "\n" . '-- WordPress Configuration' . "\n\n";
-        $return .= 'Version:                          ' . get_bloginfo('version') . "\n";
-        $return .= 'Language:                      ' . (!empty($locale) ? $locale : 'en_US' ) . "\n";
-        $return .= 'Permalink Structure:      ' . ( get_option('permalink_structure') ? get_option('permalink_structure') : 'Default' ) . "\n";
-        $return .= 'Active Theme:               ' . $theme . "\n";
-        if ($parent_theme !== $theme) {
-            $return .= 'Parent Theme:           ' . $parent_theme . "\n";
-        }
-        $return .= 'Show On Front:             ' . get_option('show_on_front') . "\n";
-
-        // Only show page specs if frontpage is set to 'page'
-        if (get_option('show_on_front') == 'page') {
-            $front_page_id = get_option('page_on_front');
-            $blog_page_id = get_option('page_for_posts');
-
-            $return .= 'Page On Front:              ' . ( $front_page_id != 0 ? get_the_title($front_page_id) . ' (#' . $front_page_id . ')' : 'Unset' ) . "\n";
-            $return .= 'Page For Posts:             ' . ( $blog_page_id != 0 ? get_the_title($blog_page_id) . ' (#' . $blog_page_id . ')' : 'Unset' ) . "\n";
-        }
-
-        $return .= 'ABSPATH:                      ' . ABSPATH . "\n";
-        $return .= 'WP_DEBUG:                   ' . ( defined('WP_DEBUG') ? WP_DEBUG ? 'Enabled' : 'Disabled' : 'Not set' ) . "\n";
-        $return .= 'Memory Limit:               ' . WP_MEMORY_LIMIT . "\n";
-        $return .= 'Registered Post Stati:    ' . implode(', ', get_post_stati()) . "\n";
-
-        // Get plugins that have an update
-        $updates = get_plugin_updates();
-
-        // Must-use plugins
-        // NOTE: MU plugins can't show updates!
-        $muplugins = get_mu_plugins();
-        if (count($muplugins) > 0) {
-            $return .= "\n" . '-- Must-Use Plugins' . "\n\n";
-
-            foreach ($muplugins as $plugin => $plugin_data) {
-                $return .= $plugin_data['Name'] . ': ' . $plugin_data['Version'] . "\n";
-            }
-        }
-
-        // WordPress active plugins
-        $return .= "\n" . '-- WordPress Active Plugins' . "\n\n";
-
-        $plugins = get_plugins();
-        $active_plugins = get_option('active_plugins', array());
-
-        foreach ($plugins as $plugin_path => $plugin) {
-            if (!in_array($plugin_path, $active_plugins))
-                continue;
-
-            $update = ( array_key_exists($plugin_path, $updates) ) ? ' ( needs update - ' . $updates[$plugin_path]->update->new_version . ' )' : '';
-            $return .= $plugin['Name'] . '  :  ' . $plugin['Version'] . $update . "\n";
-        }
-
-        // WordPress inactive plugins
-        $return .= "\n" . '-- WordPress Inactive Plugins' . "\n\n";
-
-        foreach ($plugins as $plugin_path => $plugin) {
-            if (in_array($plugin_path, $active_plugins))
-                continue;
-
-            $update = ( array_key_exists($plugin_path, $updates) ) ? ' (needs update - ' . $updates[$plugin_path]->update->new_version . ')' : '';
-            $return .= $plugin['Name'] . '  :  ' . $plugin['Version'] . $update . "\n";
-        }
-
-        if (is_multisite()) {
-            // WordPress Multisite active plugins
-            $return .= "\n" . '-- Network Active Plugins' . "\n\n";
-
-            $plugins = wp_get_active_network_plugins();
-            $active_plugins = get_site_option('active_sitewide_plugins', array());
-
-            foreach ($plugins as $plugin_path) {
-                $plugin_base = plugin_basename($plugin_path);
-
-                if (!array_key_exists($plugin_base, $active_plugins))
-                    continue;
-
-                $update = ( array_key_exists($plugin_path, $updates) ) ? ' (needs update - ' . $updates[$plugin_path]->update->new_version . ')' : '';
-                $plugin = get_plugin_data($plugin_path);
-                $return .= $plugin['Name'] . ': ' . $plugin['Version'] . $update . "\n";
-            }
-        }
-
-        // Server configuration (really just versioning)
-        $return .= "\n" . '-- Webserver Configuration' . "\n\n";
-        $return .= 'PHP Version:                 ' . PHP_VERSION . "\n";
-        $return .= 'MySQL Version:            ' . $wpdb->db_version() . "\n";
-        $return .= 'Webserver Info:           ' . $_SERVER['SERVER_SOFTWARE'] . "\n";
-
-        // PHP configs... now we're getting to the important stuff
-        $return .= "\n" . '-- PHP Configuration' . "\n\n";
-        $return .= 'Memory Limit:               ' . ini_get('memory_limit') . "\n";
-        $return .= 'Upload Max Size:           ' . ini_get('upload_max_filesize') . "\n";
-        $return .= 'Post Max Size:                ' . ini_get('post_max_size') . "\n";
-        $return .= 'Upload Max Filesize:      ' . ini_get('upload_max_filesize') . "\n";
-        $return .= 'Time Limit:                     ' . ini_get('max_execution_time') . "\n";
-        $return .= 'Max Input Vars:            ' . ini_get('max_input_vars') . "\n";
-        $return .= 'Display Errors:               ' . ( ini_get('display_errors') ? 'On (' . ini_get('display_errors') . ')' : 'N/A' ) . "\n";
-
-        // PHP extensions and such
-        $return .= "\n" . '-- PHP Extensions' . "\n\n";
-        $return .= 'cURL:                     ' . ( function_exists('curl_init') ? 'Supported' : 'Not Supported' ) . "\n";
-        $return .= 'fsockopen:            ' . ( function_exists('fsockopen') ? 'Supported' : 'Not Supported' ) . "\n";
-        $return .= 'SOAP Client:          ' . ( class_exists('SoapClient') ? 'Installed' : 'Not Installed' ) . "\n";
-        $return .= 'Suhosin:                ' . ( extension_loaded('suhosin') ? 'Installed' : 'Not Installed' ) . "\n";
-
-        // Session stuff
-        $return .= "\n" . '-- Session Configuration' . "\n\n";
-        $return .= 'Session:                  ' . ( isset($_SESSION) ? 'Enabled' : 'Disabled' ) . "\n";
-        // The rest of this is only relevant is session is enabled
-        if (isset($_SESSION)) {
-            $return .= 'Session Name:             ' . esc_html(ini_get('session.name')) . "\n";
-            $return .= 'Cookie Path:              ' . esc_html(ini_get('session.cookie_path')) . "\n";
-            $return .= 'Save Path:                ' . esc_html(ini_get('session.save_path')) . "\n";
-            $return .= 'Use Cookies:              ' . ( ini_get('session.use_cookies') ? 'On' : 'Off' ) . "\n";
-            $return .= 'Use Only Cookies:         ' . ( ini_get('session.use_only_cookies') ? 'On' : 'Off' ) . "\n";
-        }
-
-        $return .= "\n" . '### End System Info ###';
-
-        return $return;
-    }
+    
 
 }
 

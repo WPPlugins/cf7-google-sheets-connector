@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: CF7 Google Sheet Connector\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cf7-google-sheets-"
 "connector\n"
-"POT-Creation-Date: 2023-07-03 11:03+0530\n"
+"POT-Creation-Date: 2023-10-05 18:58+0530\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -26,7 +26,7 @@ msgid ""
 msgstr ""
 
 #: google-sheet-connector.php:193 google-sheet-connector.php:237
-#: includes/class-gs-service.php:113
+#: includes/class-gs-service.php:464
 msgid "Google Sheets"
 msgstr ""
 
@@ -34,151 +34,182 @@ msgstr ""
 msgid "Contact Form 7 - Google Sheet Integration"
 msgstr ""
 
-#: google-sheet-connector.php:241
+#: google-sheet-connector.php:242
 msgid ""
-"Click \"Get code\" to retrieve your code from Google Drive to allow us to "
-"access your spreadsheets. And paste the code in the below textbox. "
+"Click on \"Sign in with Google\" button to retrieve your code from Google "
+"Drive to allow us to access your spreadsheets. "
 msgstr ""
 
-#: google-sheet-connector.php:244
+#: google-sheet-connector.php:266
 msgid "Google Access Code"
 msgstr ""
 
-#: google-sheet-connector.php:247
+#: google-sheet-connector.php:269
 msgid "Currently Active"
 msgstr ""
 
-#: google-sheet-connector.php:249
+#: google-sheet-connector.php:271
 msgid "Deactivate"
 msgstr ""
 
-#: google-sheet-connector.php:261
-msgid "Enter Code"
+#: google-sheet-connector.php:283
+msgid "Click on Sign in with Google button"
 msgstr ""
 
-#: google-sheet-connector.php:268
+#: google-sheet-connector.php:293
 msgid "Save"
 msgstr ""
 
-#: google-sheet-connector.php:282
+#: google-sheet-connector.php:306
+msgid "Also,"
+msgstr ""
+
+#: google-sheet-connector.php:307
+msgid "Click Here "
+msgstr ""
+
+#: google-sheet-connector.php:308
+msgid ""
+"and if it displays \"GSheetConnector for WP Contact Forms\" under Third-"
+"party apps with account access then remove it."
+msgstr ""
+
+#: google-sheet-connector.php:323
 #, php-format
 msgid "Connected email account: %s"
 msgstr ""
 
-#: google-sheet-connector.php:286
+#: google-sheet-connector.php:327
 msgid ""
 "Something wrong ! Your Auth Code may be wrong or expired. Please deactivate "
 "and do Re-Authentication again. "
 msgstr ""
 
-#: google-sheet-connector.php:294
+#: google-sheet-connector.php:336
 msgid "Debug Log"
 msgstr ""
 
-#: google-sheet-connector.php:316
+#: google-sheet-connector.php:370
 msgid ""
 "Did Contact Form 7 - Google Sheet Connector help you out ? Please leave a 5-"
 "star review. Thank you!"
 msgstr ""
 
-#: google-sheet-connector.php:322
+#: google-sheet-connector.php:376
 msgid "Need a helping hand ?"
 msgstr ""
 
-#: google-sheet-connector.php:324
+#: google-sheet-connector.php:378
 msgid "Please ask for help on "
 msgstr ""
 
-#: google-sheet-connector.php:326
+#: google-sheet-connector.php:380
 msgid "Support Forum"
 msgstr ""
 
-#: google-sheet-connector.php:326
+#: google-sheet-connector.php:380
 msgid " and "
 msgstr ""
 
-#: google-sheet-connector.php:327
+#: google-sheet-connector.php:381
 msgid "Email. "
 msgstr ""
 
-#: google-sheet-connector.php:327
+#: google-sheet-connector.php:381
 msgid ""
 "Do provide us detailed information about the issue along with wordpress "
 "version. "
 msgstr ""
 
-#: google-sheet-connector.php:458
+#: google-sheet-connector.php:542
 msgid "Settings"
 msgstr ""
 
-#: google-sheet-connector.php:459
+#: google-sheet-connector.php:543
 msgid "Upgrade to PRO"
 msgstr ""
 
-#: google-sheet-connector.php:464
-msgid "CF7 Google Sheet Connector"
+#: google-sheet-connector.php:548
+msgid "Contact Form 7 - GSheetConnector"
 msgstr ""
 
-#: includes/class-gs-service.php:278
+#: includes/class-gs-service.php:254
+msgid "Writable"
+msgstr ""
+
+#: includes/class-gs-service.php:630
+msgid "invalid-auth"
+msgstr ""
+
+#: includes/class-gs-service.php:641
+msgid ""
+"<strong>Authentication Required:</strong>\n"
+"                  You must have to <a href=\"admin.php?page=wpcf7-google-"
+"sheet-config&tab=integration\" target=\"_blank\">Authenticate using your "
+"Google Account</a> along with Google Drive and Google Sheets Permissions in "
+"order to enable the settings for configuration."
+msgstr ""
+
+#: includes/class-gs-service.php:652
 msgid "Google Sheet Settings"
 msgstr ""
 
-#: includes/class-gs-service.php:278
+#: includes/class-gs-service.php:652
 msgid ""
 "( Fetch your sheets automatically using PRO <a href=\"https://www."
 "gsheetconnector.com/cf7-google-sheet-connector-pro?gsheetconnector-ref=17\" "
 "target=\"__blank\">Upgrade to PRO</a> )"
 msgstr ""
 
-#: includes/class-gs-service.php:280
+#: includes/class-gs-service.php:654
 msgid "Google Sheet Name"
 msgstr ""
 
-#: includes/class-gs-service.php:285
+#: includes/class-gs-service.php:659
 msgid ""
 "Go to your google account and click on\"Google apps\" icon and than click "
 "\"Sheets\". Select the name of the appropriate sheet you want to link your "
 "contact form or create new sheet."
 msgstr ""
 
-#: includes/class-gs-service.php:288
+#: includes/class-gs-service.php:662
 msgid "Google Sheet ID"
 msgstr ""
 
-#: includes/class-gs-service.php:291
+#: includes/class-gs-service.php:665
 msgid "you can get sheet id from your sheet URL"
 msgstr ""
 
-#: includes/class-gs-service.php:294
+#: includes/class-gs-service.php:668
 msgid "Google Sheet Tab Name"
 msgstr ""
 
-#: includes/class-gs-service.php:297
+#: includes/class-gs-service.php:671
 msgid ""
 "Open your Google Sheet with which you want to link your contact form . You "
 "will notice a tab names at bottom of the screen. Copy the tab name where you "
 "want to have an entry of contact form."
 msgstr ""
 
-#: includes/class-gs-service.php:300
+#: includes/class-gs-service.php:674
 msgid "Google Tab ID"
 msgstr ""
 
-#: includes/class-gs-service.php:303
+#: includes/class-gs-service.php:677
 msgid "you can get tab id from your sheet URL"
 msgstr ""
 
-#: includes/class-gs-service.php:398
+#: includes/class-gs-service.php:773
 msgid "No mail tags available."
 msgstr ""
 
-#: includes/class-gs-service.php:439
+#: includes/class-gs-service.php:814
 msgid ""
 "Map special mail tags with custom header name and save automatically to "
 "google sheet. "
 msgstr ""
 
-#: includes/class-gs-service.php:509
+#: includes/class-gs-service.php:884
 msgid "No custom mail tags available."
 msgstr ""
 
@@ -187,12 +218,11 @@ msgid "There's something wrong with your code..."
 msgstr ""
 
 #: includes/pages/cf7gs-dashboard-widget.php:20
-msgid "Contact forms connected with Google Sheet"
+msgid "Contact Forms (CF7) connected with Google Sheets"
 msgstr ""
 
-#: includes/pages/cf7gs-dashboard-widget.php:34
-#: includes/pages/cf7gs-dashboard-widget.php:39
-msgid "No contact forms are connected with google sheet."
+#: includes/pages/cf7gs-dashboard-widget.php:37
+msgid "No Contact Forms (CF7) is connected with Google Sheets"
 msgstr ""
 
 #: includes/pages/google-sheet-settings.php:19
@@ -391,12 +421,6 @@ msgstr ""
 msgid ""
 "Wrong Column name mapping ( Column names are the contact form mail-tags. It "
 "cannot have underscore or any special characters )"
-msgstr ""
-
-#: includes/pages/gs-integrate-info.php:9
-msgid ""
-"To copy the system info, click below then press Ctrl + C (PC) or Cmd + C "
-"(Mac)."
 msgstr ""
 
 #: includes/pages/gs-integrate-support.php:5

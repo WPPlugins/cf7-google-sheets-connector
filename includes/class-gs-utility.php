@@ -115,14 +115,52 @@ class Gs_Connector_Utility {
 
 		}
 		try{
-			$log = fopen( GS_CONNECTOR_PATH . "logs/log.txt", 'a');
-			if ( is_array( $error ) ) {
+         // check if debug log file exists or not
+        $logFilePathToDelete = GS_CONNECTOR_PATH . "logs/log.txt";
+        // Check if the log file exists before attempting to delete
+        if (file_exists($logFilePathToDelete)) {
+            unlink($logFilePathToDelete);
+        }
+         // check if debug unique log file exists or not
+         $existDebugFile = get_option('gs_debug_log_file');
+         if (!empty($existDebugFile) && file_exists($existDebugFile)) {
+         $log = fopen( $existDebugFile , 'a');
+         if ( is_array( $error ) ) {
             fwrite($log, print_r(date_i18n( 'j F Y H:i:s', current_time( 'timestamp' ) )." \t PHP ".phpversion(), TRUE));
             fwrite( $log, print_r($error, TRUE));   
          } else {
-			$result = fwrite($log, print_r(date_i18n( 'j F Y H:i:s', current_time( 'timestamp' ) )." \t PHP ".phpversion()." \t $error \r\n", TRUE));
+         $result = fwrite($log, print_r(date_i18n( 'j F Y H:i:s', current_time( 'timestamp' ) )." \t PHP ".phpversion()." \t $error \r\n", TRUE));
          }
-			fclose( $log );
+         fclose( $log );
+            }
+        else{
+        // if unique log file not exists then create new file code
+        // Your log content (you can customize this)
+        $unique_log_content = "Log created at " . date('Y-m-d H:i:s');
+        // Create the log file
+          $logfileName = 'log-' . uniqid() . '.txt';
+        // Define the file path
+          $logUniqueFile = GS_CONNECTOR_PATH . "logs/".$logfileName;
+       if (file_put_contents($logUniqueFile, $unique_log_content)) {
+         // save debug unique file in table
+         update_option('gs_debug_log_file', $logUniqueFile);
+        // Success message
+        // echo "Log file created successfully: " . $logUniqueFile;
+        $log = fopen( $logUniqueFile , 'a');
+         if ( is_array( $error ) ) {
+            fwrite($log, print_r(date_i18n( 'j F Y H:i:s', current_time( 'timestamp' ) )." \t PHP ".phpversion(), TRUE));
+            fwrite( $log, print_r($error, TRUE));   
+         } else {
+         $result = fwrite($log, print_r(date_i18n( 'j F Y H:i:s', current_time( 'timestamp' ) )." \t PHP ".phpversion()." \t $error \r\n", TRUE));
+         }
+         fclose( $log );
+
+       } else {
+        // Error message
+        echo "Error - Not able to create Log File.";
+          }
+        }
+        
 		} catch (Exception $e) {
 			
 		}

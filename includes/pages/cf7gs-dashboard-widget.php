@@ -17,7 +17,7 @@ $forms_list = $gs_connector_service->get_forms_connected_to_sheet();
 ?>
     <div class="main-content">
        <div>
-          <h3><?php echo __( "Contact forms connected with Google Sheet", "gsconnector" ); ?></h3>
+          <h3><?php echo __( "Contact Forms (CF7) connected with Google Sheets", "gsconnector" ); ?></h3>
           <ul class="contact-form-list">
 				<?php 
 				if( ! empty( $forms_list ) ){
@@ -30,13 +30,11 @@ $forms_list = $gs_connector_service->get_forms_connected_to_sheet();
                   <li style= "list-style:none;"><?php echo $value->post_title; ?></li>
                </a>
 				<?php 
-                  } else { ?>
-                  <li><span><?php echo __( "No contact forms are connected with google sheet.", "gsconnector" ); ?></span></li>
-            <?php 
-                  }
+                  } 
+                  
                }
             } else { ?>
-            <li><span><?php echo __( "No contact forms are connected with google sheet.", "gsconnector" ); ?></span></li>
+            <li><span><?php echo __( "No Contact Forms (CF7) is connected with Google Sheets", "gsconnector" ); ?></span></li>
             <?php
             }
             ?>

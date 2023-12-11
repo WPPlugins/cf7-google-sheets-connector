@@ -77,12 +77,65 @@ jQuery(document).ready(function () {
             security: jQuery('#gs-ajax-nonce').val()
         };
         jQuery.post(ajaxurl, data, function (response) {
+            var clear_msg = response.data;
             if (response.success) {
                 jQuery(".clear-loading-sign").removeClass("loading");
                 jQuery("#gs-validation-message").empty();
-                jQuery("<span class='gs-valid-message'>Logs are cleared.</span>").appendTo('#gs-validation-message');
+                jQuery("<span class='gs-valid-message'>"+clear_msg+"</span>").appendTo('#gs-validation-message');
+                setTimeout(function () {
+                        location.reload();
+                    }, 1000);
+
             }
         });
     });
+/**
+    * Clear debug for system status tab
+    */
+   jQuery(document).on('click', '.clear-content-logs-cf7', function () {
+
+      jQuery(".clear-loading-sign-logs-cf7").addClass("loading");
+      var data = {
+         action: 'cf7_clear_debug_log',
+         security: jQuery('#gs-ajax-nonce').val()
+      };
+      jQuery.post(ajaxurl, data, function ( response ) {
+         if (response == -1) {
+            return false; // Invalid nonce
+         }
+         
+         if (response.success) {
+            jQuery(".clear-loading-sign-logs-cf7").removeClass("loading");
+            jQuery('.clear-content-logs-msg-cf7').html('Logs are cleared.');
+            setTimeout(function () {
+                        location.reload();
+                    }, 1000);
+         }
+      });
+   });
+   /**
+     * Display Error logs
+     */
+    jQuery(document).on('click', '.closeView', function () {
+            jQuery('.closeView').text("View").removeClass('closeView');
+            jQuery('button').addClass('gsc-cf7free-logs');
+            jQuery('.system-error-cf7free-logs').toggle();
+    });
+     jQuery(document).on('click', '.gsc-cf7free-logs', function () {
+            jQuery('.gsc-cf7free-logs').text("Close").addClass('closeView');
+            jQuery('button').removeClass('gsc-cf7free-logs');
+            jQuery('.system-error-cf7free-logs').toggle();
+        
+    });
+    jQuery(document).ready(function($) {
+        // Hide .cf7-system-Error-logs initially
+        $('.system-error-cf7free-logs').hide();
+
+        // Toggle visibility when clicking .cf7-system-Error-logs element
+        $('.system-error-cf7free-logs').on('click', function() {
+            $(this).toggle();
+        });
+   });
+
 
 });

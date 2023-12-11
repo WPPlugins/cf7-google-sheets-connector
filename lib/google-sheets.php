@@ -61,6 +61,15 @@ class CF7GSC_googlesheet {
         $expires_in = isset($tokenData['expires_in']) ? intval($tokenData['expires_in']) : 0;
         $tokenData['expire'] = time() + $expires_in;
         try {
+              if (isset($tokenData['scope'])) {
+                $permission = explode(" ", $tokenData['scope']);
+                if ((in_array("https://www.googleapis.com/auth/drive.metadata.readonly", $permission)) && (in_array("https://www.googleapis.com/auth/spreadsheets", $permission))) {
+                    update_option('gs_verify', 'valid');
+                } else {
+                    // update_option('gs_verify', 'Something went wrong! It looks you have not given the permission of Google Drive and Google Sheets from your google account.Please Deactivate Auth and Re-Authenticate again with the permissions.');
+                    update_option('gs_verify','invalid-auth');
+                }
+            }
             $tokenJson = json_encode($tokenData);
             update_option('gs_token', $tokenJson);
         } catch (Exception $e) {

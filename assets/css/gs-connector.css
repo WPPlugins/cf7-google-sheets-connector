@@ -32,7 +32,7 @@ a.order-val {
    margin-left:5px;
 }
 #gs-code {
-   width: 15em;
+   width: 16em;
 }
 .gs-alert {
    color: #0085ba;
@@ -117,6 +117,7 @@ debug-clear {
    margin-left: 20px;
    margin-top: 20px;
    width:25%;
+   height: 25%;
 }
 .gs-sidebar-block h3 {
    display: inline-block;
@@ -466,4 +467,167 @@ a.cf7_gs_link{
 }
 .check-toggle-cf7:checked + .button-woo-toggle-cf7::after {
   left: 75%;
+}
+.button_cf7formgsc{
+    width: 150px;
+    margin-top: -5px;
+    position: absolute;
+    margin-left: 5px;
+}
+/*for user not sheets permissions display note style */
+.gs-display-note{
+    border: 1px solid #c3c4c7;
+    border-left-width: 4px;
+    border-left-color: #d63638;
+    margin: 5px 0 15px;
+    background: #fff;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+    padding: 12px 12px;
+}
+/*for display error Logs style start*/
+.display-cf7free-logs{
+    cursor: default;
+    font-family: monospace;
+    border: 1px solid #ccc;
+    padding: 10px;
+    background-color: #32344b;
+    width: 100%;
+    height: 400px;
+    border-color: #32344b;
+    color: azure;
+    overflow: auto;
+    padding: 2px 6px;
+    line-height: 1.42857143;
+    resize: vertical;
+}
+.gsc-cf7free-logs, .closeView{
+    background: #2271b1;
+    border-color: #2271b1;
+    color: #fff;
+    text-decoration: none;
+    text-shadow: none;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 13px;
+    min-height: 30px;
+    padding: 0 10px;
+    cursor: pointer;
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 3px;
+   }
+/*for displayLogs style end*/
+/*for Authenticate with your Google account follow steps style start*/
+.cf7-gs-alert-kk {
+    background-color: #ffffff;
+    border-radius: 5px;
+    border: 2px solid #6666c3; /* Add border with color */
+    padding-left: 10px;
+}
+
+.cf7-gs-alert-heading {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #242628;
+}
+
+.cf7-gs-alert-steps {
+    margin-top: 0;
+    margin-bottom: 20px;
+    padding-left: 0px;
+    list-style: none; /* Remove default list marker */
+}
+
+.cf7-gs-alert-steps li {
+    margin-bottom: 7px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    font-weight: 500;
+    color: #7f868d;
+    position: relative;
+    margin-left: -19px;
+}
+
+.cf7-gs-alert-steps li::before {
+    font-family: 'dashicons';
+    font-size: 16px;
+    line-height: 18px;
+    display: inline-block;
+    width: 18px;
+    margin-right: 8px;
+    content: '\f15e';
+    text-align: center;
+    vertical-align: -2px;
+    color: #fff;
+    border-radius: 50%;
+    background: #10AC84;
+}
+
+.cf7-gs-alert-permissions {
+    list-style-type: none; /* Remove the default list marker */
+    margin-top: 0;
+    margin-bottom: 10px;
+    padding-left: 20px;
+    margin-top: 5px;
+}
+
+.cf7-gs-alert-note {
+    font-style: italic;
+    color: #888;
+}
+/* Style the container */
+#cf7-gsc-cta {
+    background-color: rgba(16, 172, 132, 0.06);
+    border: 2px solid #10AC84;
+    padding: 1.5rem;
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column; /* Change to column layout to stack elements vertically */
+    align-items: center;
+    border-radius: 6px;
+/*    width: 80%;*/
+    margin-top: 10px;
+}
+
+/* Style the lock icon */
+#cf7-gsc-cta i.dashicons-lock {
+    font-size: 2rem;
+    line-height: 50px;
+    width: 50px;
+    height: 50px;
+    margin-right: 1.25rem;
+    color: #10AC84;
+    border-radius: 50px;
+    background: rgba(16,172,132,0.1);
+}
+
+/* Style the text */
+#cf7-gsc-cta p {
+    font-size: .9375rem;
+    margin: 0;
+    color: #5f8c80;
+    display: flex; /* Enable flex display for the text */
+    align-items: center; /* Vertically center-align text and icon */
+    width: 100%; /* Ensure the text takes up the full width of the container */
+}
+/*for Authenticate with your Google account follow steps style end*/
+.clear-content-logs-cf7{
+   display: inline-flex;
+    align-items: center;
+    margin: 0.5rem 0 1rem;
+    font-size: 14px;
+    line-height: 38px;
+    height: auto;
+    min-height: 30px;
+    padding: 0 20px;
+    color: #6b7278;
+    border: 1px solid #7f868d;
+    border-radius: 3px;
+    background: #f8f9fa;
+    box-shadow: none;
+    margin-left: -2px;
+}
+.clear-content-logs-msg-cf7 {
+   font-weight: bold;
+   color: green;
 }

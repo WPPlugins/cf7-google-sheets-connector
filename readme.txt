@@ -4,8 +4,8 @@ Donate link: https://www.paypal.me/WesternDeal
 Author URL: https://www.gsheetconnector.com/
 Tags: cf7, contact form 7, Contact Form 7 Integrations, contact forms, Google Sheets, Google Sheets Integrations, Google, Sheets
 Requires at least: 3.6
-Tested up to: 6.3.1
-Stable tag: 5.0.4
+Tested up to: 6.4.1
+Stable tag: 5.0.6
 
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -105,6 +105,16 @@ Please double-check those items and hopefully getting them right will fix the is
 * Now you can paste this code back on the `Admin Panel > Contact form 7 > Google Sheets` screen. 
 
 == Changelog ==
+
+= 5.0.6 = (05-10-2023)
+* Fixed : Resolved debugging view, open and close link systematically.
+* Added : For user without Google Drive and Google Sheets permissions displayed error message.
+
+= 5.0.5 = (03-10-2023)
+* Added: Get Code button has replaced with the Sign in with Google button.
+* Added: For user without Google Drive and Google Sheets permissions authentication shows alert with message.
+* Added: Redesigned System Status and Error Log for improved functionality and user experience.
+* Fixed : Vulnerabilities issues.
 
 = 5.0.4 = (24-06-2023)
 * Added: few more minor UI changes.

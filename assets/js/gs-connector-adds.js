@@ -1,4 +1,10 @@
 jQuery(document).ready(function () {
+
+ // if check gs-display-note class exists or not
+    if (jQuery(".gs-display-note")[0]){
+      jQuery(".submit").css("display", "none");
+    }
+
    jQuery('.set-adds-interval').click(function () {
       var data = {
          action: 'set_adds_interval',

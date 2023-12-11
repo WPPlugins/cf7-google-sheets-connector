@@ -30,17 +30,346 @@ class Gs_Connector_Service {
       
       add_action( 'wp_ajax_deactivate_gs_integation', array( $this, 'deactivate_gs_integation' ) );
 
+    // clear debug logs method using ajax for system status tab
+    add_action('wp_ajax_cf7_clear_debug_log', array($this, 'cf7_clear_debug_logs'));
+
       // Add new tab to contact form 7 editors panel
       add_filter( 'wpcf7_editor_panels', array( $this, 'cf7_gs_editor_panels' ) );
 
       add_action( 'wpcf7_after_save', array( $this, 'save_gs_settings' ) );
       add_action( 'wpcf7_before_send_mail', array( $this, 'save_uploaded_files_local' ) );
       add_action( 'wpcf7_mail_sent', array( $this, 'cf7_save_to_google_sheets' ) );
+
+
       //add_action( 'admin_notices', array( $this, 'display_upgrade_notice' ) );
       
       //add_action( 'wp_ajax_set_upgrade_notification_interval', array( $this, 'set_upgrade_notification_interval' ) );
       //add_action( 'wp_ajax_close_upgrade_notification_interval', array( $this, 'close_upgrade_notification_interval' ) );
    }
+
+
+/**
+     * Build System Information String
+     * @global object $wpdb
+     * @return string
+     * @since 5.3
+     */
+    public function get_cf7gs_system_info() {
+
+        global $wpdb;
+
+        // Get WordPress version
+        $wp_version = get_bloginfo('version');
+
+        // Get theme info
+        $theme_data = wp_get_theme();
+        $theme_name_version = $theme_data->get('Name') . ' ' . $theme_data->get('Version');
+        $parent_theme = $theme_data->get('Template');
+
+        if (!empty($parent_theme)) {
+            $parent_theme_data = wp_get_theme($parent_theme);
+            $parent_theme_name_version = $parent_theme_data->get('Name') . ' ' . $parent_theme_data->get('Version');
+        } else {
+            $parent_theme_name_version = 'N/A';
+        }
+
+        
+        // Check plugin version and subscription plan
+        $plugin_version = defined('GS_CONNECTOR_VERSION') ? GS_CONNECTOR_VERSION : 'N/A';
+        $subscription_plan = 'FREE';
+
+        // Check Google Account Authentication
+        // $api_token = get_option('gs_token');
+        // $google_sheet = new CF7GSC_googlesheet_PRO();
+        // $email_account = $google_sheet->gsheet_print_google_account_email();
+
+        $api_token_auto = get_option('gs_token');
+       
+
+        if (!empty($api_token_auto)) {
+            // The user is authenticated through the auto method
+            $google_sheet_auto = new CF7GSC_googlesheet();
+            
+            $email_account_auto = $google_sheet_auto->gsheet_print_google_account_email();
+            $connected_email = !empty($email_account_auto) ? esc_html($email_account_auto) : 'Not Auth';
+        }  else {
+            // Neither auto nor manual authentication is available
+            $connected_email = 'Not Auth';
+        }
+
+        
+        // Check Google Permission
+        $gs_verify_status = get_option('gs_verify');
+        $search_permission = ($gs_verify_status === 'valid') ? 'Given' : 'Not Given';
+
+    
+        // Create the system info HTML
+        $system_info = '<div class="system-statuswc">';
+        $system_info .= '<h4><button id="show-info-button" class="info-button">GSheetConnector<span class="dashicons dashicons-arrow-down"></span></h4>';
+        $system_info .= '<div id="info-container" class="info-content" style="display:none;">';
+        $system_info .= '<h3>GSheetConnector</h3>';
+        $system_info .= '<table>';
+        $system_info .= '<tr><td>Plugin Version</td><td>' . esc_html($plugin_version) . '</td></tr>';
+        $system_info .= '<tr><td>Plugin Subscription Plan</td><td>' . esc_html($subscription_plan) . '</td></tr>';
+        $system_info .= '<tr><td>Connected Email Account</td><td>' . $connected_email . '</td></tr>';
+        $system_info .= '<tr><td>Google Drive Permission</td><td>' . esc_html($search_permission) . '</td></tr>';
+        $system_info .= '<tr><td>Google Sheet Permission</td><td>' . esc_html($search_permission) . '</td></tr>';
+        $system_info .= '</table>';
+        $system_info .= '</div>';
+         // Add WordPress info
+        // Create a button for WordPress info
+        $system_info .= '<h2><button id="show-wordpress-info-button" class="info-button">WordPress Info<span class="dashicons dashicons-arrow-down"></span></h2>';
+        $system_info .= '<div id="wordpress-info-container" class="info-content" style="display:none;">';
+        $system_info .= '<h3>WordPress Info</h3>';
+        $system_info .= '<table>';
+        $system_info .= '<tr><td>Version</td><td>' . get_bloginfo('version') . '</td></tr>';
+        $system_info .= '<tr><td>Site Language</td><td>' . get_bloginfo('language') . '</td></tr>';
+        $system_info .= '<tr><td>Debug Mode</td><td>' . (WP_DEBUG ? 'Enabled' : 'Disabled') . '</td></tr>';
+        $system_info .= '<tr><td>Home URL</td><td>' . get_home_url() . '</td></tr>';
+        $system_info .= '<tr><td>Site URL</td><td>' . get_site_url() . '</td></tr>';
+        $system_info .= '<tr><td>Permalink structure</td><td>' . get_option('permalink_structure') . '</td></tr>';
+        $system_info .= '<tr><td>Is this site using HTTPS?</td><td>' . (is_ssl() ? 'Yes' : 'No') . '</td></tr>';
+        $system_info .= '<tr><td>Is this a multisite?</td><td>' . (is_multisite() ? 'Yes' : 'No') . '</td></tr>';
+        $system_info .= '<tr><td>Can anyone register on this site?</td><td>' . (get_option('users_can_register') ? 'Yes' : 'No') . '</td></tr>';
+        $system_info .= '<tr><td>Is this site discouraging search engines?</td><td>' . (get_option('blog_public') ? 'No' : 'Yes') . '</td></tr>';
+        $system_info .= '<tr><td>Default comment status</td><td>' . get_option('default_comment_status') . '</td></tr>';
+
+        $server_ip = $_SERVER['REMOTE_ADDR'];
+        if ($server_ip == '127.0.0.1' || $server_ip == '::1') {
+            $environment_type = 'localhost';
+        } else {
+            $environment_type = 'production';
+        }
+        $system_info .= '<tr><td>Environment type</td><td>' . esc_html($environment_type) . '</td></tr>';
+
+        $user_count = count_users();
+        $total_users = $user_count['total_users'];
+        $system_info .= '<tr><td>User Count</td><td>' . esc_html($total_users) . '</td></tr>';
+
+        $system_info .= '<tr><td>Communication with WordPress.org</td><td>' . (get_option('blog_publicize') ? 'Yes' : 'No') . '</td></tr>';
+        $system_info .= '</table>';
+        $system_info .= '</div>';
+
+        // info about active theme
+        $active_theme = wp_get_theme();
+
+        $system_info .= '<h2><button id="show-active-info-button" class="info-button">Active Theme<span class="dashicons dashicons-arrow-down"></span></h2>';
+        $system_info .= '<div id="active-info-container" class="info-content" style="display:none;">';
+        $system_info .= '<h3>Active Theme</h3>';
+        $system_info .= '<table>';
+        $system_info .= '<tr><td>Name</td><td>' . $active_theme->get('Name') .'</td></tr>';
+        $system_info .= '<tr><td>Version</td><td>' . $active_theme->get('Version') .'</td></tr>';
+        $system_info .= '<tr><td>Author</td><td>' . $active_theme->get('Author') .'</td></tr>';
+        $system_info .= '<tr><td>Author website</td><td>' . $active_theme->get('AuthorURI') .'</td></tr>';
+        $system_info .= '<tr><td>Theme directory location</td><td>' . $active_theme->get_template_directory() .'</td></tr>';
+        $system_info .= '</table>';
+        $system_info .= '</div>';
+
+        // Get a list of other plugins you want to check compatibility with
+        $other_plugins = array(
+            'plugin-folder/plugin-file.php', // Replace with the actual plugin slug
+            // Add more plugins as needed
+        );
+
+        // Network Active Plugins
+        if (is_multisite()) {
+           $network_active_plugins = get_site_option('active_sitewide_plugins', array());
+           if (!empty($network_active_plugins)) {
+               $system_info .= '<h2><button id="show-netplug-info-button" class="info-button">Network Active plugins<span class="dashicons dashicons-arrow-down"></span></h2>';
+               $system_info .= '<div id="netplug-info-container" class="info-content" style="display:none;">';
+               $system_info .= '<h3>Network Active plugins</h3>';
+               $system_info .= '<table>';
+               foreach ($network_active_plugins as $plugin => $plugin_data) {
+                   $plugin_data = get_plugin_data(WP_PLUGIN_DIR . '/' . $plugin);
+                   $system_info .= '<tr><td>' . $plugin_data['Name'] . '</td><td>' . $plugin_data['Version'] . '</td></tr>';
+               }
+               // Add more network active plugin statuses here...
+                $system_info .= '</table>';
+                $system_info .= '</div>';
+           }
+        }
+        // Active plugins
+        $system_info .= '<h2><button id="show-acplug-info-button" class="info-button">Active plugins<span class="dashicons dashicons-arrow-down"></span></h2>';
+        $system_info .= '<div id="acplug-info-container" class="info-content" style="display:none;">';
+        $system_info .= '<h3>Active plugins</h3>';
+        $system_info .= '<table>';
+
+        // Retrieve all active plugins data
+        $active_plugins_data = array();
+        $active_plugins = get_option('active_plugins', array());
+        foreach ($active_plugins as $plugin) {
+            $plugin_data = get_plugin_data(WP_PLUGIN_DIR . '/' . $plugin);
+            $active_plugins_data[$plugin] = array(
+                'name'    => $plugin_data['Name'],
+                'version' => $plugin_data['Version'],
+                'count'   => 0, // Initialize the count to zero
+            );
+        }
+
+        // Count the number of active installations for each plugin
+        $all_plugins = get_plugins();
+        foreach ($all_plugins as $plugin_file => $plugin_data) {
+            if (array_key_exists($plugin_file, $active_plugins_data)) {
+                $active_plugins_data[$plugin_file]['count']++;
+            }
+        }
+
+        // Sort plugins based on the number of active installations (descending order)
+        uasort($active_plugins_data, function ($a, $b) {
+            return $b['count'] - $a['count'];
+        });
+
+        // Display the top 5 most used plugins
+        $counter = 0;
+        foreach ($active_plugins_data as $plugin_data) {
+            $system_info .= '<tr><td>' . $plugin_data['name'] . '</td><td>' . $plugin_data['version'] . '</td></tr>';
+            $counter++;
+            if ($counter >= 5) {
+                break;
+            }
+        }
+        $system_info .= '</table>';
+        $system_info .= '</div>';
+        // Webserver Configuration
+        $system_info .= '<h2><button id="show-server-info-button" class="info-button">Server<span class="dashicons dashicons-arrow-down"></span></h2>';
+        $system_info .= '<div id="server-info-container" class="info-content" style="display:none;">';
+        $system_info .= '<h3>Server</h3>';
+        $system_info .= '<table>';
+        $system_info .= '<p>The options shown below relate to your server setup. If changes are required, you may need your web host’s assistance.</p>';
+        // Add Server information
+        $system_info .= '<tr><td>Server Architecture</td><td>' . esc_html(php_uname('s')) . '</td></tr>';
+        $system_info .= '<tr><td>Web Server</td><td>' . esc_html($_SERVER['SERVER_SOFTWARE']) . '</td></tr>';
+        $system_info .= '<tr><td>PHP Version</td><td>' . esc_html(phpversion()) . '</td></tr>';
+        $system_info .= '<tr><td>PHP SAPI</td><td>' . esc_html(php_sapi_name()) . '</td></tr>';
+        $system_info .= '<tr><td>PHP Max Input Variables</td><td>' . esc_html(ini_get('max_input_vars')) . '</td></tr>';
+        $system_info .= '<tr><td>PHP Time Limit</td><td>' . esc_html(ini_get('max_execution_time')) . ' seconds</td></tr>';
+        $system_info .= '<tr><td>PHP Memory Limit</td><td>' . esc_html(ini_get('memory_limit')) . '</td></tr>';
+        $system_info .= '<tr><td>Max Input Time</td><td>' . esc_html(ini_get('max_input_time')) . ' seconds</td></tr>';
+        $system_info .= '<tr><td>Upload Max Filesize</td><td>' . esc_html(ini_get('upload_max_filesize')) . '</td></tr>';
+        $system_info .= '<tr><td>PHP Post Max Size</td><td>' . esc_html(ini_get('post_max_size')) . '</td></tr>';
+        $system_info .= '<tr><td>cURL Version</td><td>' . esc_html(curl_version()['version']) . '</td></tr>';
+        $system_info .= '<tr><td>Is SUHOSIN Installed?</td><td>' . (extension_loaded('suhosin') ? 'Yes' : 'No') . '</td></tr>';
+        $system_info .= '<tr><td>Is the Imagick Library Available?</td><td>' . (extension_loaded('imagick') ? 'Yes' : 'No') . '</td></tr>';
+        $system_info .= '<tr><td>Are Pretty Permalinks Supported?</td><td>' . (get_option('permalink_structure') ? 'Yes' : 'No') . '</td></tr>';
+        $system_info .= '<tr><td>.htaccess Rules</td><td>' . esc_html(is_writable('.htaccess') ? 'Writable' : 'Non Writable') . '</td></tr>';
+        $system_info .= '<tr><td>Current Time</td><td>' . esc_html(current_time('mysql')) . '</td></tr>';
+        $system_info .= '<tr><td>Current UTC Time</td><td>' . esc_html(current_time('mysql', true)) . '</td></tr>';
+        $system_info .= '<tr><td>Current Server Time</td><td>' . esc_html(date('Y-m-d H:i:s')) . '</td></tr>';
+        $system_info .= '</table>';
+        $system_info .= '</div>';
+
+        // Database Configuration
+        $system_info .= '<h2><button id="show-database-info-button" class="info-button">Database<span class="dashicons dashicons-arrow-down"></span></h2>';
+        $system_info .= '<div id="database-info-container" class="info-content" style="display:none;">';
+        $system_info .= '<h3>Database</h3>';
+        $system_info .= '<table>';
+        $database_extension = 'mysqli';
+        $database_server_version = $wpdb->get_var("SELECT VERSION() as version");
+        $database_client_version = $wpdb->db_version();
+        $database_username = DB_USER;
+        $database_host = DB_HOST;
+        $database_name = DB_NAME;
+        $table_prefix = $wpdb->prefix;
+        $database_charset = $wpdb->charset;
+        $database_collation = $wpdb->collate;
+        $max_allowed_packet_size = $wpdb->get_var("SHOW VARIABLES LIKE 'max_allowed_packet'");
+        $max_connections_number = $wpdb->get_var("SHOW VARIABLES LIKE 'max_connections'");
+
+        $system_info .= '<tr><td>Extension</td><td>' . esc_html($database_extension) . '</td></tr>';
+        $system_info .= '<tr><td>Server Version</td><td>' . esc_html($database_server_version) . '</td></tr>';
+        $system_info .= '<tr><td>Client Version</td><td>' . esc_html($database_client_version) . '</td></tr>';
+        $system_info .= '<tr><td>Database Username</td><td>' . esc_html($database_username) . '</td></tr>';
+        $system_info .= '<tr><td>Database Host</td><td>' . esc_html($database_host) . '</td></tr>';
+        $system_info .= '<tr><td>Database Name</td><td>' . esc_html($database_name) . '</td></tr>';
+        $system_info .= '<tr><td>Table Prefix</td><td>' . esc_html($table_prefix) . '</td></tr>';
+        $system_info .= '<tr><td>Database Charset</td><td>' . esc_html($database_charset) . '</td></tr>';
+        $system_info .= '<tr><td>Database Collation</td><td>' . esc_html($database_collation) . '</td></tr>';
+        $system_info .= '<tr><td>Max Allowed Packet Size</td><td>' . esc_html($max_allowed_packet_size) . '</td></tr>';
+        $system_info .= '<tr><td>Max Connections Number</td><td>' . esc_html($max_connections_number) . '</td></tr>';
+        $system_info .= '</table>';
+        $system_info .= '</div>';
+
+        // wordpress constants
+        $system_info .= '<h2><button id="show-wrcons-info-button" class="info-button">WordPress Constants<span class="dashicons dashicons-arrow-down"></span></h2>';
+        $system_info .= '<div id="wrcons-info-container" class="info-content" style="display:none;">';
+        $system_info .= '<h3>WordPress Constants</h3>';
+        $system_info .= '<table>';
+        // Add WordPress Constants information
+        $system_info .= '<tr><td>ABSPATH</td><td>' . esc_html(ABSPATH) . '</td></tr>';
+        $system_info .= '<tr><td>WP_HOME</td><td>' . esc_html(home_url()) . '</td></tr>';
+        $system_info .= '<tr><td>WP_SITEURL</td><td>' . esc_html(site_url()) . '</td></tr>';
+        $system_info .= '<tr><td>WP_CONTENT_DIR</td><td>' . esc_html(WP_CONTENT_DIR) . '</td></tr>';
+        $system_info .= '<tr><td>WP_PLUGIN_DIR</td><td>' . esc_html(WP_PLUGIN_DIR) . '</td></tr>';
+        $system_info .= '<tr><td>WP_MEMORY_LIMIT</td><td>' . esc_html(WP_MEMORY_LIMIT) . '</td></tr>';
+        $system_info .= '<tr><td>WP_MAX_MEMORY_LIMIT</td><td>' . esc_html(WP_MAX_MEMORY_LIMIT) . '</td></tr>';
+        $system_info .= '<tr><td>WP_DEBUG</td><td>' . (defined('WP_DEBUG') && WP_DEBUG ? 'Yes' : 'No') . '</td></tr>';
+        $system_info .= '<tr><td>WP_DEBUG_DISPLAY</td><td>' . (defined('WP_DEBUG_DISPLAY') && WP_DEBUG_DISPLAY ? 'Yes' : 'No') . '</td></tr>';
+        $system_info .= '<tr><td>SCRIPT_DEBUG</td><td>' . (defined('SCRIPT_DEBUG') && SCRIPT_DEBUG ? 'Yes' : 'No') . '</td></tr>';
+        $system_info .= '<tr><td>WP_CACHE</td><td>' . (defined('WP_CACHE') && WP_CACHE ? 'Yes' : 'No') . '</td></tr>';
+        $system_info .= '<tr><td>CONCATENATE_SCRIPTS</td><td>' . (defined('CONCATENATE_SCRIPTS') && CONCATENATE_SCRIPTS ? 'Yes' : 'No') . '</td></tr>';
+        $system_info .= '<tr><td>COMPRESS_SCRIPTS</td><td>' . (defined('COMPRESS_SCRIPTS') && COMPRESS_SCRIPTS ? 'Yes' : 'No') . '</td></tr>';
+        $system_info .= '<tr><td>COMPRESS_CSS</td><td>' . (defined('COMPRESS_CSS') && COMPRESS_CSS ? 'Yes' : 'No') . '</td></tr>';
+        // Manually define the environment type (example values: 'development', 'staging', 'production')
+        $environment_type = 'development';
+
+        // Display the environment type
+        $system_info .= '<tr><td>WP_ENVIRONMENT_TYPE</td><td>' . esc_html($environment_type) . '</td></tr>';
+
+        $system_info .= '<tr><td>WP_DEVELOPMENT_MODE</td><td>' . (defined('WP_DEVELOPMENT_MODE') && WP_DEVELOPMENT_MODE ? 'Yes' : 'No') . '</td></tr>';
+        $system_info .= '<tr><td>DB_CHARSET</td><td>' . esc_html(DB_CHARSET) . '</td></tr>';
+        $system_info .= '<tr><td>DB_COLLATE</td><td>' . esc_html(DB_COLLATE) . '</td></tr>';
+
+        $system_info .= '</table>';
+        $system_info .= '</div>';
+
+        // Filesystem Permission
+        $system_info .= '<h2><button id="show-ftps-info-button" class="info-button">Filesystem Permission <span class="dashicons dashicons-arrow-down"></span></button></h2>';
+        $system_info .= '<div id="ftps-info-container" class="info-content" style="display:none;">';
+        $system_info .= '<h3>Filesystem Permission</h3>';
+        $system_info .= '<p>Shows whether WordPress is able to write to the directories it needs access to.</p>';
+        $system_info .= '<table>';
+        // Filesystem Permission information
+        $system_info .= '<tr><td>The main WordPress directory</td><td>' . esc_html(ABSPATH) . '</td><td>' . (is_writable(ABSPATH) ? 'Writable' : 'Not Writable') . '</td></tr>';
+        $system_info .= '<tr><td>The wp-content directory</td><td>' . esc_html(WP_CONTENT_DIR) . '</td><td>' . (is_writable(WP_CONTENT_DIR) ? 'Writable' : 'Not Writable') . '</td></tr>';
+        $system_info .= '<tr><td>The uploads directory</td><td>' . esc_html(wp_upload_dir()['basedir']) . '</td><td>' . (is_writable(wp_upload_dir()['basedir']) ? 'Writable' : 'Not Writable') . '</td></tr>';
+        $system_info .= '<tr><td>The plugins directory</td><td>' . esc_html(WP_PLUGIN_DIR) . '</td><td>' . (is_writable(WP_PLUGIN_DIR) ? 'Writable' : 'Not Writable') . '</td></tr>';
+        $system_info .= '<tr><td>The themes directory</td><td>' . esc_html(get_theme_root()) . '</td><td>' . (is_writable(get_theme_root()) ? 'Writable' : 'Not Writable') . '</td></tr>';
+
+        $system_info .= '</table>';
+        $system_info .= '</div>';
+
+        return $system_info;
+    }
+
+
+      public function display_error_cf7_log() {
+
+        // Define the path to your debug log file
+        $debug_log_file = WP_CONTENT_DIR. '/debug.log';
+
+        // Check if the debug log file exists
+        if (file_exists($debug_log_file)) {
+            // Read the contents of the debug log file
+            $debug_log_contents = file_get_contents($debug_log_file);
+
+            // Split the log content into an array of lines
+            $log_lines = explode("\n", $debug_log_contents);
+
+            // Get the last 100 lines in reversed order
+            $last_100_lines = array_slice(array_reverse($log_lines), 0, 100);
+
+            // Join the lines back together with line breaks
+            $last_100_log = implode("\n", $last_100_lines);
+
+            // Output the last 100 lines in reversed order in a textarea
+            ?>
+            <textarea class="errorlog" rows="20" cols="80"><?php echo esc_textarea($last_100_log); ?></textarea>
+            <?php
+        } else {
+            echo 'Debug log file not found.';
+        }
+    }
+
 
    /**
     * AJAX function - verifies the token
@@ -59,7 +388,7 @@ class Gs_Connector_Service {
       if ( get_option( 'gs_access_code' ) != '' ) {
          include_once( GS_CONNECTOR_ROOT . '/lib/google-sheets.php');
          cf7gsc_googlesheet::preauth( get_option( 'gs_access_code' ) );
-         update_option( 'gs_verify', 'valid' );
+         // update_option( 'gs_verify', 'valid' );
          wp_send_json_success();
       } else {
          update_option( 'gs_verify', 'invalid' );
@@ -96,13 +425,35 @@ class Gs_Connector_Service {
    public function gs_clear_logs() {
       // nonce check
       check_ajax_referer( 'gs-ajax-nonce', 'security' );
+      $existDebugFile = get_option('gs_debug_log_file');
+      $clear_file_msg ='';
+      // check if debug unique log file exist or not then exists to clear file
+      if (!empty($existDebugFile) && file_exists($existDebugFile)) {
+       
+         $handle = fopen ( $existDebugFile, 'w');
+        
+        fclose( $handle );
+        $clear_file_msg ='Logs are cleared.';
+       }
+       else{
+        $clear_file_msg = 'No log file exists to clear logs.';
+       }
+     
       
-      $handle = fopen ( GS_CONNECTOR_PATH . 'logs/log.txt', 'w');
-      fclose( $handle );
-      
-      wp_send_json_success();
+      wp_send_json_success($clear_file_msg);
    }
-
+     /**
+    * AJAX function - clear log file for system status tab
+    * @since 2.1
+    */
+    public function cf7_clear_debug_logs() {
+    // nonce check
+    check_ajax_referer('gs-ajax-nonce', 'security');
+    $handle = fopen(WP_CONTENT_DIR . '/debug.log', 'w');
+    fclose($handle);
+    wp_send_json_success();
+}
+   
    /**
     * Add new tab to contact form 7 editors panel
     * @since 1.0
@@ -272,6 +623,29 @@ class Gs_Connector_Service {
    public function cf7_editor_panel_google_sheet( $post ) {
       $form_id = sanitize_text_field( $_GET['post'] );
       $form_data = get_post_meta( $form_id, 'gs_settings' );
+      // Check if the user is authenticated
+       $authenticated = get_option('gs_token');
+      
+       $per = get_option('gs_verify');
+       $per_msg = __( 'invalid-auth', 'gsconnector' );
+       // check user is authenticated when save existing api method
+      $show_setting = 0;
+          
+     if ((!empty($authenticated) && $per == "valid") ) {
+        $show_setting = 1;
+    }
+    else{
+     ?>
+     <p class="gs-display-note">
+            <?php 
+            echo __( '<strong>Authentication Required:</strong>
+                  You must have to <a href="admin.php?page=wpcf7-google-sheet-config&tab=integration" target="_blank">Authenticate using your Google Account</a> along with Google Drive and Google Sheets Permissions in order to enable the settings for configuration.', 'gsconnector' );
+            ?>
+           
+        </p>
+     <?php 
+   }
+   if($show_setting == 1){
       ?>
       <form method="post">
          <div class="gs-fields">
@@ -311,7 +685,7 @@ class Gs_Connector_Service {
 			  </p>
 			  <?php } ?>
          </div> 
-		 		 
+		  
       </form>
 	  
 	  <?php
@@ -325,6 +699,7 @@ class Gs_Connector_Service {
 	  
 		include( GS_CONNECTOR_PATH . "includes/pages/gs-demo-details.php" );
    }
+}
    
    /**
     * Function - fetch contact form list that is connected with google sheet
