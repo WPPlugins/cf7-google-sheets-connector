@@ -223,10 +223,10 @@ class Gs_Connector_Service {
         $counter = 0;
         foreach ($active_plugins_data as $plugin_data) {
             $system_info .= '<tr><td>' . $plugin_data['name'] . '</td><td>' . $plugin_data['version'] . '</td></tr>';
-            $counter++;
-            if ($counter >= 5) {
-                break;
-            }
+            // $counter++;
+            // if ($counter >= 5) {
+            //     break;
+            // }
         }
         $system_info .= '</table>';
         $system_info .= '</div>';
@@ -870,9 +870,14 @@ class Gs_Connector_Service {
                   $placeholder_explode = explode( '_', $tag_name, 2 );
                   $placeholder = str_replace( '_', '-', $placeholder_explode[1] );
                
-                  echo '<td><input type="checkbox" name="gs-ct-ck['. $i . ']" value="1" ' . $checked . '></td>';
+                  echo '<td>
+                   <label for="enable-sorting-option" class="button-woo-toggle-cf7" id="sorting-toggle"></label>
+                  </td>';
                   echo '<td>[' . $tag_name . ']</td>';
-                  echo '<td class="gs-r-pad"><input type="hidden" name="gs-ct-key['. $i . ']" value="' . $tag_name . '" ><input type="hidden" name="gs-ct-placeholder['. $i . ']" value="' . $placeholder . '" ><input type="text" name="gs-ct-custom-header['. $i . ']" value="' . $saved_val . '" placeholder="'. $placeholder .'"></td>';
+                  echo '<td class="gs-r-pad"><input type="hidden" name="gs-ct-key['. $i . ']" value="' . $tag_name . '" ><input type="hidden" name="gs-ct-placeholder['. $i . ']" value="' . $placeholder . '" >
+                   <input type="text" name="gs-ct-custom-header['. $i . ']" value="' . $saved_val . '" placeholder="'. $placeholder .'" disabled>
+                 
+                  </td>';
                   if ( $i % $num_of_cols == 1 ) {
                         echo '</tr><tr>';
                      }

@@ -5,7 +5,7 @@ Author URL: https://www.gsheetconnector.com/
 Tags: cf7, contact form 7, Contact Form 7 Integrations, contact forms, Google Sheets, Google Sheets Integrations, Google, Sheets
 Requires at least: 3.6
 Tested up to: 6.4.1
-Stable tag: 5.0.6
+Stable tag: 5.0.7
 
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -105,6 +105,10 @@ Please double-check those items and hopefully getting them right will fix the is
 * Now you can paste this code back on the `Admin Panel > Contact form 7 > Google Sheets` screen. 
 
 == Changelog ==
+
+= 5.0.7 = (11-12-2023)
+* Done UI changes for Tag list in Google Sheet Tab under Contact Form settings.
+* Fixed : Resolved  active plugins listing issue in system status tab.
 
 = 5.0.6 = (05-10-2023)
 * Fixed : Resolved debugging view, open and close link systematically.
