@@ -1,5 +1,20 @@
+
+// single and multisheet connection tab show and hide function
+function sigle_multi_tab(tab) {
+    jQuery('.cf7-sub-tab').hide();
+    jQuery('.' + tab).show();
+
+    if (tab == 'cf7-sub-tab-multi') {
+        jQuery('.cf7-sub-tab-single-li').removeClass("cf7-sub-tab-active");
+        jQuery('.cf7-sub-tab-multi-li').addClass("cf7-sub-tab-active");
+    } else {
+        jQuery('.cf7-sub-tab-single-li').addClass("cf7-sub-tab-active");
+        jQuery('.cf7-sub-tab-multi-li').removeClass("cf7-sub-tab-active");
+    }
+}
+
 jQuery(document).ready(function () {
-    /**
+ /**
      * verify the api code
      * @since 1.0
      */

@@ -647,7 +647,33 @@ class Gs_Connector_Service {
    }
    if($show_setting == 1){
       ?>
-      <form method="post">
+     
+
+        <ul id="contact-form-editor-tabs" role="tablist"
+        class="ui-tabs-nav ui-corner-all ui-helper-reset ui-helper-clearfix ui-widget-header">
+        <li id="form-panel-tab" role="tab" tabindex="-1"
+            class="ui-tabs-tab ui-corner-top ui-state-default ui-tab cf7-sub-tab-active cf7-sub-tab-single-li"
+            aria-controls="form-panel" aria-labelledby="ui-id-1" aria-selected="false" aria-expanded="false"
+            onClick="sigle_multi_tab('cf7-sub-tab-single')">
+            <a href="#form-panel" tabindex="-1" class="ui-tabs-anchor"
+                id="cf7-sub-tab-single">Single
+                Sheet Connection</a>
+        </li>
+        <li id="form-panel-tab" role="tab" tabindex="-1"
+            class="ui-tabs-tab ui-corner-top ui-state-default ui-tab cf7-sub-tab-multi-li" aria-controls="form-panel"
+            aria-labelledby="ui-id-1" aria-selected="false" aria-expanded="false"
+            onClick="sigle_multi_tab('cf7-sub-tab-multi')"><a href="#form-panel-multi" tabindex="-1"
+                class="ui-tabs-anchor" id="cf7-sub-tab-multi">Multi Sheet
+                Connection <span class="pro" style="    color: #ff4747;
+    font-weight: 600;">(Available In Pro)</span></a>
+
+        </li>
+    </ul>
+
+
+     <div class="cf7-sub-tab-single cf7-sub-tab" style="display:block">
+        <!-- Single sheet connection START -->
+         <form method="post">
          <div class="gs-fields">
             <h2><span><?php echo esc_html( __( 'Google Sheet Settings', 'gsconnector' ) ); ?></span><span class="gs-info"><?php echo __( '( Fetch your sheets automatically using PRO <a href="https://www.gsheetconnector.com/cf7-google-sheet-connector-pro?gsheetconnector-ref=17" target="__blank">Upgrade to PRO</a> )', 'gsconnector'); ?> </span></h2>
              <p>
@@ -685,21 +711,39 @@ class Gs_Connector_Service {
 			  </p>
 			  <?php } ?>
          </div> 
-		  
-      </form>
-	  
-	  <?php
-		include( GS_CONNECTOR_PATH . "includes/pages/gs-field-list.php" );
-		
-		include( GS_CONNECTOR_PATH . "includes/pages/gs-special-mailtags.php" );
+        </form>
+      <?php
+        include( GS_CONNECTOR_PATH . "includes/pages/gs-field-list.php" );
+        
+        include( GS_CONNECTOR_PATH . "includes/pages/gs-special-mailtags.php" );
       
-    include( GS_CONNECTOR_PATH . "includes/pages/gs-custom-mail-tags.php" );
+        include( GS_CONNECTOR_PATH . "includes/pages/gs-custom-mail-tags.php" );
 
-    include( GS_CONNECTOR_PATH . "includes/pages/gs-custom-ordering.php");
+        include( GS_CONNECTOR_PATH . "includes/pages/gs-custom-ordering.php");
+      
+        include( GS_CONNECTOR_PATH . "includes/pages/gs-miscellaneous-features.php" );
+
+        include( GS_CONNECTOR_PATH . "includes/pages/gs-demo-details.php" );
+
+       
+        }
+       ?>
+		  </div>
+     <!-- Single sheet connection END -->
 	  
-		include( GS_CONNECTOR_PATH . "includes/pages/gs-demo-details.php" );
-   }
-}
+	  
+      <!-- Multi sheet connection START-->
+       <div class="cf7-sub-tab-multi cf7-sub-tab" style="display:none">
+        <?php
+        
+        include( GS_CONNECTOR_PATH . "includes/pages/multisheet-sheets-connection.php" );
+          ?>
+      </div> 
+      <!-- Multi sheet connection END-->
+
+
+
+<?php }
    
    /**
     * Function - fetch contact form list that is connected with google sheet

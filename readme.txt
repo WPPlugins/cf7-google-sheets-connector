@@ -1,12 +1,11 @@
 === CF7 Google Sheets Connector ===
-Contributors: westerndeal
+Contributors: westerndeal, abdullah17, gsheetconnector
 Donate link: https://www.paypal.me/WesternDeal
 Author URL: https://www.gsheetconnector.com/
 Tags: cf7, contact form 7, Contact Form 7 Integrations, contact forms, Google Sheets, Google Sheets Integrations, Google, Sheets
+Tested up to: 6.4.3
 Requires at least: 3.6
-Tested up to: 6.4.1
-Stable tag: 5.0.7
-
+Stable tag: 5.0.8
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -59,8 +58,7 @@ Refer to the features and benefits page for more detailed information on the fea
 
 🚀How to Install, Authenticate and Integrate Contact Form with your Google Sheet.
 
-[youtube https://www.youtube.com/watch?v=E_dVAQHyBlw]
-
+[youtube https://youtu.be/vF3qHmNrT5o?si=VbSDeSn6RMnqQANf]
 
 = Important Notes = 
 
@@ -105,6 +103,10 @@ Please double-check those items and hopefully getting them right will fix the is
 * Now you can paste this code back on the `Admin Panel > Contact form 7 > Google Sheets` screen. 
 
 == Changelog ==
+
+= 5.0.8 = (11-03-2024)
+* Added : Added links for support,docs.
+* Added : Showcasing PRO Features in Google Sheets tab.
 
 = 5.0.7 = (11-12-2023)
 * Done UI changes for Tag list in Google Sheet Tab under Contact Form settings.

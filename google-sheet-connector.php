@@ -1,12 +1,13 @@
 <?php
-/*
-  Plugin Name: CF7 Google Sheet Connector
-  Plugin URI: https://wordpress.org/plugins/cf7-google-sheets-connector/
-  Description: Send your Contact Form 7 data to your Google Sheets spreadsheet.
-  Version: 5.0.7
-  Author: GSheetConnector
-  Author URI: https://www.gsheetconnector.com/
-  Text Domain: gsconnector
+/**
+  * Plugin Name: CF7 Google Sheet Connector
+  * Plugin URI: https://wordpress.org/plugins/cf7-google-sheets-connector/
+  * Description: Send your Contact Form 7 data to your Google Sheets spreadsheet.
+  * Version: 5.0.8
+  * Author: GSheetConnector
+  * Author URI: https://www.gsheetconnector.com/
+  * Text Domain: gsconnector
+  * Domain Path:  /languages
  */
 
 if (!defined('ABSPATH')) {
@@ -14,8 +15,8 @@ if (!defined('ABSPATH')) {
 }
 
 // Declare some global constants
-define('GS_CONNECTOR_VERSION', '5.0.7');
-define('GS_CONNECTOR_DB_VERSION', '5.0.7');
+define('GS_CONNECTOR_VERSION', '5.0.8');
+define('GS_CONNECTOR_DB_VERSION', '5.0.8');
 define('GS_CONNECTOR_ROOT', dirname(__FILE__));
 define('GS_CONNECTOR_URL', plugins_url('/', __FILE__));
 define('GS_CONNECTOR_BASE_FILE', basename(dirname(__FILE__)) . '/google-sheet-connector.php');
@@ -79,6 +80,8 @@ class Gs_Connector_Free_Init {
 
         // Add custom link for our plugin
         add_filter('plugin_action_links_' . GS_CONNECTOR_BASE_NAME, array($this, 'gs_connector_plugin_action_links'));
+        add_filter( 'plugin_row_meta', [ $this, 'plugin_row_meta' ], 10, 2 );
+
         add_action('wp_dashboard_setup', array($this, 'add_gs_connector_summary_widget'));
 
         add_action('admin_init', array($this, 'run_on_upgrade'));
@@ -87,6 +90,36 @@ class Gs_Connector_Free_Init {
         add_action('admin_init', array($this, 'redirect_after_upgrade'), 999);
     }
 
+
+   /**
+     * Plugin row meta.
+     *
+     * Adds row meta links to the plugin list table
+     *
+     * Fired by `plugin_row_meta` filter.
+     *
+     * @since 1.1.4
+     * @access public
+     *
+     * @param array  $plugin_meta An array of the plugin's metadata, including
+     *                            the version, author, author URI, and plugin URI.
+     * @param string $plugin_file Path to the plugin file, relative to the plugins
+     *                            directory.
+     *
+     * @return array An array of plugin row meta links.
+     */
+    public function plugin_row_meta( $plugin_meta, $plugin_file ) {
+        if ( GS_CONNECTOR_BASE_NAME === $plugin_file ) {
+            $row_meta = [
+                'docs' => '<a href="https://support.gsheetconnector.com/kb-category/cf7-gsheetconnector" aria-label="' . esc_attr( esc_html__( 'View Documentation', 'gsconnector' ) ) . '" target="_blank">' . esc_html__( 'Docs', 'gsconnector' ) . '</a>',
+                'ideo' => '<a href="https://www.gsheetconnector.com/support" aria-label="' . esc_attr( esc_html__( 'Get Support', 'gsconnector' ) ) . '" target="_blank">' . esc_html__( 'Support', 'gsconnector' ) . '</a>',
+            ];
+
+            $plugin_meta = array_merge( $plugin_meta, $row_meta );
+        }
+
+        return $plugin_meta;
+    }
     /**
      * Do things on plugin activation
      * @since 1.0
@@ -299,7 +332,7 @@ class Gs_Connector_Free_Init {
                 if (!empty(get_option('gs_verify')) && (get_option('gs_verify') == "invalid-auth")) {
                     ?>
                <p style="color:#c80d0d; font-size: 14px; border: 1px solid;padding: 8px;">
-                <?php echo 'Something went wrong! It looks you have not given the permission of Google Drive and Google Sheets from your google account.Please Deactivate Auth and Re-Authenticate again with the permissions.'; ?></p>
+                <?php echo esc_html(__('Something went wrong! It looks you have not given the permission of Google Drive and Google Sheets from your google account.Please Deactivate Auth and Re-Authenticate again with the permissions.', 'gsconnector')); ?></p>
               <p style="color:#c80d0d;border: 1px solid;padding: 8px;"><img width="350px"
                     src="<?php echo GS_CONNECTOR_URL; ?>assets/img/permission_screen.png"></p>
             <p style="color:#c80d0d; font-size: 14px; border: 1px solid;padding: 8px;">
@@ -320,7 +353,7 @@ class Gs_Connector_Free_Init {
                         if ($email_account) {
                                 ?>
                 <p class="connected-account">
-                    <?php printf(__('Connected email account: %s', 'gsheetconnector-gravityforms'), $email_account); ?>
+                    <?php printf(__('Connected email account: %s', 'gsconnector'), $email_account); ?>
                 <p>
                     <?php } else { ?>
                 <p style="color:red">
@@ -446,7 +479,11 @@ class Gs_Connector_Free_Init {
             wp_enqueue_script('gs-connector-js', GS_CONNECTOR_URL . 'assets/js/gs-connector.js', GS_CONNECTOR_VERSION, true);
             wp_enqueue_script('jquery-json', GS_CONNECTOR_URL . 'assets/js/jquery.json.js', '', '2.3', true);
         }
-        
+         if ( is_admin() && ( isset( $_REQUEST['page'] ) && preg_match_all( '/page=wpcf7-new(.*)|page=wpcf7-google-sheet-config(.*)|page=wpcf7(.*)/', $_SERVER['REQUEST_URI'], $matches ) ) ) {
+            wp_enqueue_script('gs-connector-js', GS_CONNECTOR_URL . 'assets/js/gs-connector.js', GS_CONNECTOR_VERSION, true);
+            wp_enqueue_script('jquery-json', GS_CONNECTOR_URL . 'assets/js/jquery.json.js', '', '2.3', true);
+         }
+
         if (is_plugin_active('cf7-grid-layout/cf7-grid-layout.php') && ( ( isset($_REQUEST['post_type']) && $_REQUEST['post_type'] == "wpcf7_contact_form" ) || ( isset($_REQUEST['action']) && $_REQUEST['action'] == "edit" ) )) {
             wp_enqueue_script('gs-connector-js', GS_CONNECTOR_URL . 'assets/js/gs-connector.js', GS_CONNECTOR_VERSION, true);
             wp_enqueue_script('jquery-json', GS_CONNECTOR_URL . 'assets/js/jquery.json.js', '', '2.3', true);

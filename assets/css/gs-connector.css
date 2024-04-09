@@ -631,3 +631,12 @@ a.cf7_gs_link{
    font-weight: bold;
    color: green;
 }
+.cf7-sub-tab-active{
+    border-top: 2px solid !important;
+    border-top-color: rgb(90, 191, 139) !important;
+    background-color: rgb(90, 191, 139) !important;
+}
+.cf7-sub-tab-active a{
+    color:#000 !important;
+        font-weight: bold !important;
+}
