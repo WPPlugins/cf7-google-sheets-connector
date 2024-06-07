@@ -11,15 +11,50 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 $active_tab = ( isset ( $_GET['tab'] ) && sanitize_text_field( $_GET["tab"] )) ?  sanitize_text_field( $_GET['tab'] ) : 'integration';
 
+$active_tab_name = '';
+if($active_tab ==  'integration'){
+  $active_tab_name = 'Integration';
+}
+elseif($active_tab ==  'settings'){
+  $active_tab_name = 'Role Settings';
+}
+elseif($active_tab ==  'cf7_db'){
+  $active_tab_name = 'CF7 Database';
+}
+elseif($active_tab ==  'beta_version'){
+  $active_tab_name = 'Beta Version';
+}
+elseif($active_tab ==  'system-status'){
+  $active_tab_name = 'System Status';
+}
+
+// Check plugin version and subscription plan
+ $plugin_version = defined('GS_CONNECTOR_VERSION') ? GS_CONNECTOR_VERSION : 'N/A';
+
 ?>
 
+
+
+<div class="gsheet-header">
+			<div class="gsheet-logo">
+				<a href="https://www.gsheetconnector.com/"><i></i></a></div>
+			<h1 class="gsheet-logo-text"><span>CF7 GSheetConnector</span> <small>Version : <?php echo esc_html($plugin_version,'gs-gsheetconnector'); ?> </small></h1>
+			<a href="https://support.gsheetconnector.com/kb" title="gsheet Knowledge Base" target="_blank" class="button gsheet-help"><i class="dashicons dashicons-editor-help"></i></a>
+		</div>
+    <span class="dashboard-gsc"><?php echo esc_html( __('DASHBOARD', 'gsconnector' ) ); ?></span>
+
+    <span class="divider-gsc"> / </span>
+
+    <span class="modules-gsc"> <?php echo esc_html( __($active_tab_name, 'gsconnector' ) ); ?></span>
 <div class="wrap">
 	<?php
        $tabs = array(  
         'integration' => __( 'Integration', 'gsconnector' ),
-         'support' => __( 'Support', 'gsconnector' ),
-         'faq' => __( 'FAQ', 'gsconnector' ),
-         'demos' => __( 'Demos', 'gsconnector' ),
+        'settings' => __('Role Settings', 'gsconnector'),
+        'cf7_db' => __('CF7 Database', 'gsconnector'),
+		    'beta_version' => __('Beta Version', 'gsconnector'),
+        // 'faq' => __( 'FAQ', 'gsconnector' ),
+        // 'demos' => __( 'Demos', 'gsconnector' ),
          'system-status' => __( 'System Status', 'gsconnector' ),
          );
        echo '<div id="icon-themes" class="icon32"><br></div>';
@@ -35,14 +70,14 @@ $active_tab = ( isset ( $_GET['tab'] ) && sanitize_text_field( $_GET["tab"] )) ?
    		   $gs_intigrate = new Gs_Connector_Free_Init();
 			   $gs_intigrate->google_sheet_config();
    		   break;
-		case 'support' :
-   		   include( GS_CONNECTOR_PATH . "includes/pages/gs-integrate-support.php" );
+		case 'settings' :
+   		   include( GS_CONNECTOR_PATH . "includes/pages/gs-role-settings.php" );
    		   break;
-		case 'faq' :
-   		   include( GS_CONNECTOR_PATH . "includes/pages/gs-integrate-faq.php" );
+		case 'cf7_db' :
+   		   include( GS_CONNECTOR_PATH . "includes/pages/gs-cf7-logs.php" );
    		   break;
-		case 'demos' :
-   		   include( GS_CONNECTOR_PATH . "includes/pages/gs-integrate-demo.php" );
+		case 'beta_version' :
+   		   include( GS_CONNECTOR_PATH . "includes/pages/gs-beta-version.php" );
    		   break;
 		case 'system-status' :
    		   include( GS_CONNECTOR_PATH . "includes/pages/gs-integrate-info.php" );
@@ -51,3 +86,4 @@ $active_tab = ( isset ( $_GET['tab'] ) && sanitize_text_field( $_GET["tab"] )) ?
 	?>
 </div>
 
+<?php include( GS_CONNECTOR_PATH . "includes/pages/admin-footer.php" ) ;?>

@@ -28,6 +28,9 @@ a.cd-faq-trigger {
     text-decoration: none;
 	color: #4aa94f;
 	font-weight:700;
+	border-radius:5px;
+	display: flex;
+    align-items: center;
 }
 
 .gs-demo-fields label {
@@ -190,7 +193,7 @@ Main components
   right: 0;
   background: #ffffff;
   padding: 0 5% 1em;
-  overflow: auto;
+  /*overflow: auto;*/
   -webkit-overflow-scrolling: touch;
   z-index: 1;
   -webkit-backface-visibility: hidden;
@@ -242,6 +245,7 @@ Main components
   .cd-faq-items {
     float: none;
     width: 100%;
+	
   }
   .no-js .cd-faq-items {
     padding-left: 0;
@@ -342,6 +346,7 @@ Main components
     -moz-transition: box-shadow 0.2s;
     transition: box-shadow 0.2s;
 	border: 1px solid #e5e5e5;
+	border-radius:5px;
   }
   .no-touch .cd-faq-group > li:hover {
     box-shadow: 0 1px 10px rgba(108, 125, 142, 0.3);
@@ -360,13 +365,20 @@ Main components
   margin: 1.6em 0 .4em;
   line-height: 1.2;
 }
+a:focus {     
+  box-shadow: 0 0 0 0px #fff  !important;
+  outline: 0px solid transparent !important;
+}
+	
 @media only screen and (min-width: 768px) {
   .cd-faq-trigger {
     font-size: 16px;
     font-weight: 600;
     margin: 0;
     padding: 15px 72px 15px 24px;
+	box-shadow:0;
   }
+ 
   .cd-faq-trigger::before, .cd-faq-trigger::after {
     /* arrow icon on the right */
     position: absolute;
@@ -575,10 +587,7 @@ Main components
       margin:-18px 8px 0 12px;
       width: 100%;
     }
-    .gs-fields input {
-      width: 325px;
-      margin-left: 10px;
-    }
+
     table.gs-field-list{
       margin-left:0px;
     }
@@ -595,4 +604,8 @@ Main components
       margin-left: -345px;
       margin-top: -6px;
     }
+	
+	
+	 
+	
   }

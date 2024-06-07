@@ -40,6 +40,8 @@ class Gs_Connector_Service {
       add_action( 'wpcf7_before_send_mail', array( $this, 'save_uploaded_files_local' ) );
       add_action( 'wpcf7_mail_sent', array( $this, 'cf7_save_to_google_sheets' ) );
 
+      add_action( 'admin_init', array( $this, 'execute_post_data_cg7_free' ) );
+
 
       //add_action( 'admin_notices', array( $this, 'display_upgrade_notice' ) );
       
@@ -47,8 +49,123 @@ class Gs_Connector_Service {
       //add_action( 'wp_ajax_close_upgrade_notification_interval', array( $this, 'close_upgrade_notification_interval' ) );
    }
 
+    public function execute_post_data_cg7_free() {
+        try {
+            // save debug logs
+            if(isset($_POST['gs_cf7free_debug_settings'])) {
+                // Open the wp-config.php file for writing
+                $config_file_path = ABSPATH . 'wp-config.php';
+                $config_content = file_get_contents($config_file_path);
+                $admin_path = admin_url('admin.php');
+                $admin_path_url = $admin_path . '?page=wpcf7-google-sheet-config&tab=system-status';
 
-/**
+                // save WP_DEBUG code
+                if(isset($_POST['wpgsc-debug-cf7free'])) {
+                    // Update the WP_DEBUG line
+                    $config_content = preg_replace(
+                        "/define\(\s*'WP_DEBUG',\s*(true|false)\s*\);/",
+                        "define( 'WP_DEBUG', " . 'true' . " );",
+                        $config_content
+                    );
+
+                    // Save the changes back to the wp-config.php file
+                    file_put_contents($config_file_path, $config_content);
+                }
+                else {
+                    // Update the WP_DEBUG line
+                    $config_content = preg_replace(
+                        "/define\(\s*'WP_DEBUG',\s*(true|false)\s*\);/",
+                        "define( 'WP_DEBUG', " . 'false' . " );",
+                        $config_content
+                    );
+
+                    // Save the changes back to the wp-config.php file
+                    file_put_contents($config_file_path, $config_content);
+                }
+
+                // save WP_DEBUG_LOG code
+                if(isset($_POST['wpgsc-debug-log-cf7free'])) {
+                    // Update the WP_DEBUG line
+                    $config_content = preg_replace(
+                        "/define\(\s*'WP_DEBUG_LOG',\s*(true|false)\s*\);/",
+                        "define( 'WP_DEBUG_LOG', " . 'true' . " );",
+                        $config_content
+                    );
+
+                    // Save the changes back to the wp-config.php file
+                    file_put_contents($config_file_path, $config_content);
+                }
+                else {
+                    // Update the WP_DEBUG line
+                    $config_content = preg_replace(
+                        "/define\(\s*'WP_DEBUG_LOG',\s*(true|false)\s*\);/",
+                        "define( 'WP_DEBUG_LOG', " . 'false' . " );",
+                        $config_content
+                    );
+
+                    // Save the changes back to the wp-config.php file
+                    file_put_contents($config_file_path, $config_content);
+                }
+
+                // save SCRIPT_DEBUG code
+                if(isset($_POST['wpgsc-script-debug-cf7free'])) {
+                    // Update the WP_DEBUG line
+                    $config_content = preg_replace(
+                        "/define\(\s*'SCRIPT_DEBUG',\s*(true|false)\s*\);/",
+                        "define( 'SCRIPT_DEBUG', " . 'true' . " );",
+                        $config_content
+                    );
+
+                    // Save the changes back to the wp-config.php file
+                    file_put_contents($config_file_path, $config_content);
+                }
+                else {
+                    // Update the WP_DEBUG line
+                    $config_content = preg_replace(
+                        "/define\(\s*'SCRIPT_DEBUG',\s*(true|false)\s*\);/",
+                        "define( 'SCRIPT_DEBUG', " . 'false' . " );",
+                        $config_content
+                    );
+
+                    // Save the changes back to the wp-config.php file
+                    file_put_contents($config_file_path, $config_content);
+                }
+
+                // save SAVEQUERIES code
+                if(isset($_POST['wpgsc-savequeries-cf7free'])) {
+                    // Update the WP_DEBUG line
+                    $config_content = preg_replace(
+                        "/define\(\s*'SAVEQUERIES',\s*(true|false)\s*\);/",
+                        "define( 'SAVEQUERIES', " . 'true' . " );",
+                        $config_content
+                    );
+
+                    // Save the changes back to the wp-config.php file
+                    file_put_contents($config_file_path, $config_content);
+                }
+                else {
+                    // Update the WP_DEBUG line
+                    $config_content = preg_replace(
+                        "/define\(\s*'SAVEQUERIES',\s*(true|false)\s*\);/",
+                        "define( 'SAVEQUERIES', " . 'false' . " );",
+                        $config_content
+                    );
+
+                    // Save the changes back to the wp-config.php file
+                    file_put_contents($config_file_path, $config_content);
+                }
+
+                header('Location: ' . $admin_path_url);
+                exit;
+            }
+        } catch (Exception $e) {
+            // Handle exceptions here if needed
+        }
+    }
+
+
+
+    /**
      * Build System Information String
      * @global object $wpdb
      * @return string
@@ -664,18 +781,20 @@ class Gs_Connector_Service {
             aria-labelledby="ui-id-1" aria-selected="false" aria-expanded="false"
             onClick="sigle_multi_tab('cf7-sub-tab-multi')"><a href="#form-panel-multi" tabindex="-1"
                 class="ui-tabs-anchor" id="cf7-sub-tab-multi">Multi Sheet
-                Connection <span class="pro" style="    color: #ff4747;
-    font-weight: 600;">(Available In Pro)</span></a>
+                Connection <span class="pro">Pro</span></a>
 
         </li>
     </ul>
-
+	
+    
+    
+     
 
      <div class="cf7-sub-tab-single cf7-sub-tab" style="display:block">
         <!-- Single sheet connection START -->
-         <form method="post">
-         <div class="gs-fields">
-            <h2><span><?php echo esc_html( __( 'Google Sheet Settings', 'gsconnector' ) ); ?></span><span class="gs-info"><?php echo __( '( Fetch your sheets automatically using PRO <a href="https://www.gsheetconnector.com/cf7-google-sheet-connector-pro?gsheetconnector-ref=17" target="__blank">Upgrade to PRO</a> )', 'gsconnector'); ?> </span></h2>
+         <form method="post" >
+         <div class="gs-fields" >
+            <h2><span><?php echo esc_html( __( 'Google Sheet Settings', 'gsconnector' ) ); ?></span><span class="gs-info"><?php echo __( '( Fetch your sheets automatically using PRO )', 'gsconnector'); ?> </span></h2>
              <p>
                <label><?php echo esc_html( __( 'Google Sheet Name', 'gsconnector' ) ); ?></label>
                <input type="text" name="cf7-gs[sheet-name]" id="gs-sheet-name" 
@@ -712,7 +831,12 @@ class Gs_Connector_Service {
 			  <?php } ?>
          </div> 
         </form>
+        
+     <div id="opener">
+       
       <?php
+	  	  	
+		
         include( GS_CONNECTOR_PATH . "includes/pages/gs-field-list.php" );
         
         include( GS_CONNECTOR_PATH . "includes/pages/gs-special-mailtags.php" );
@@ -723,25 +847,43 @@ class Gs_Connector_Service {
       
         include( GS_CONNECTOR_PATH . "includes/pages/gs-miscellaneous-features.php" );
 
-        include( GS_CONNECTOR_PATH . "includes/pages/gs-demo-details.php" );
+        //include( GS_CONNECTOR_PATH . "includes/pages/gs-demo-details.php" );
+		 
+		
 
        
         }
        ?>
-		  </div>
+      
+
+       
+		  
      <!-- Single sheet connection END -->
-	  
-	  
+	   
+        </div> 
+        </div> <!-- #end #end -->
+       
       <!-- Multi sheet connection START-->
        <div class="cf7-sub-tab-multi cf7-sub-tab" style="display:none">
+       	<div id="opener2">
         <?php
         
         include( GS_CONNECTOR_PATH . "includes/pages/multisheet-sheets-connection.php" );
+		
           ?>
+          </div>
       </div> 
+      
+     
       <!-- Multi sheet connection END-->
+     
+      		
+	    
+      
 
+	<?php include( GS_CONNECTOR_PATH . "includes/pages/pro-popup.php" ) ;  ?>
 
+	
 
 <?php }
    
@@ -782,7 +924,7 @@ class Gs_Connector_Service {
       
       if( ! empty( $assoc_arr ) ) {
       ?>
-      <table class="gs-field-list">
+      <ul class="gs-field-list">
       <?php
       $count = 0;
       foreach ( $assoc_arr as $key => $value ) {
@@ -796,22 +938,22 @@ class Gs_Connector_Service {
             
             $placeholder = preg_replace('/[\\_]|\\s+/', '-', $v );
             ?>
-               <tr>
-                  <td>
+               <li>
+                  <div class="input-field">
                      <!-- <input type="checkbox" checked="checked" disabled="disabled" class="check-toggle-cf7" name="gs-custom-ck[<?php echo $count; ?>]" value="1" <?php echo $checked; ?> > -->
                        <label for="enable-sorting-option" class="button-woo-toggle-cf7" id="sorting-toggle"></label>
-                  </td>
-                  <td><?php echo $v; ?> : </td>
-                  <td>
+                  </div>
+                  <div class="label"><?php echo $v; ?> : </div>
+                  <div class="field-input">
                      <input type="text" name="gs-custom-header[<?php echo $count; ?>]" value="<?php echo $saved_val; ?>" placeholder="<?php echo $placeholder; ?>" disabled>
-                  </td>
-               </tr>
+                  </div>
+               </li>
          <?php 
          $count++;
          }
       }
       ?>
-      </table>
+      </ul>
       <?php
       } else {
          echo '<p><span class="gs-info">' . __( 'No mail tags available.','gsconnector' ) . '</span></p>';
@@ -856,7 +998,7 @@ class Gs_Connector_Service {
       $num_of_cols = 1;
       ?>
       <h2><span class="gs-info"><?php echo esc_html( __( 'Map special mail tags with custom header name and save automatically to google sheet. ', 'gsconnector' ) ); ?></span></h2>
-      <table class="gs-field-list special">
+      <ul class="gs-field-list special">
          <?php 
             
             for ( $i = 0; $i <= $tags_count; $i++ ) {
@@ -866,19 +1008,19 @@ class Gs_Connector_Service {
                $tag_name = $this->special_mail_tags[ $i ];
                            
                $placeholder = str_replace( '_', '-', $tag_name );
-            echo '<tr>';
-               echo '<td>
+            echo '<li>';
+               echo '<div class="input-field">
                <!--<input type="checkbox" disabled="disabled" name="gs-st-ck['. $i . ']" value="1">-->
                <label for="enable-sorting-option" class="button-woo-toggle-cf7" id="sorting-toggle"></label>
-                            </td>';
-               echo '<td class="special-tags">[_' . $tag_name . '] </td>';
-               echo '<td class="gs-r-pad"><input type="text" class="name-field" name="gs-st-custom-header['. $i . ']" value="" disabled placeholder="'. $placeholder .'"> </td>';
+                            </div>';
+               echo '<div class="special-tags label">[_' . $tag_name . '] </div>';
+               echo '<div class="gs-r-pad field-input"><input type="text" class="name-field" name="gs-st-custom-header['. $i . ']" value="" disabled placeholder="'. $placeholder .'"> </div>';
                if ( $i % $num_of_cols == 1 ) {
-                     echo '</tr><tr>';
+                     echo '</li>';
                   }
                }
          ?>
-      </table>
+      </ul>
       <?php
    }
    
@@ -894,9 +1036,9 @@ class Gs_Connector_Service {
          // fetch saved fields
          $saved_cmail_tags = get_post_meta( $form_id, 'gs_map_custom_mail_tags' );
       ?>
-         <table class="gs-field-list">
+         <ul class="gs-field-list">
             <?php 
-               echo '<tr>';
+               echo '<li>';
                for ( $i = 0; $i <= $custom_tags_count; $i++ ) {
                   if ( $i == $custom_tags_count ) {
                      break;
@@ -914,20 +1056,20 @@ class Gs_Connector_Service {
                   $placeholder_explode = explode( '_', $tag_name, 2 );
                   $placeholder = str_replace( '_', '-', $placeholder_explode[1] );
                
-                  echo '<td>
+                  echo '<div class="input-field">
                    <label for="enable-sorting-option" class="button-woo-toggle-cf7" id="sorting-toggle"></label>
-                  </td>';
-                  echo '<td>[' . $tag_name . ']</td>';
-                  echo '<td class="gs-r-pad"><input type="hidden" name="gs-ct-key['. $i . ']" value="' . $tag_name . '" ><input type="hidden" name="gs-ct-placeholder['. $i . ']" value="' . $placeholder . '" >
+                  </div>';
+                  echo '<div class="label">[' . $tag_name . ']</div>';
+                  echo '<div class="gs-r-pad field-input"><input type="hidden" name="gs-ct-key['. $i . ']" value="' . $tag_name . '" ><input type="hidden" name="gs-ct-placeholder['. $i . ']" value="' . $placeholder . '" >
                    <input type="text" name="gs-ct-custom-header['. $i . ']" value="' . $saved_val . '" placeholder="'. $placeholder .'" disabled>
                  
-                  </td>';
+                  </div>';
                   if ( $i % $num_of_cols == 1 ) {
-                        echo '</tr><tr>';
+                        echo '</li>';
                      }
                   }
             ?>
-         </table>
+         </ul>
       <?php 
       } else {
          echo '<p><span class="gs-info">' . __( 'No custom mail tags available.','gsconnector' ) . '</span></p>';
@@ -986,5 +1128,8 @@ class Gs_Connector_Service {
 }
 
 $gs_connector_service = new Gs_Connector_Service();
+
+
+ 
 
 

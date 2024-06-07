@@ -71,7 +71,7 @@ jQuery(document).ready(function () {
                     jQuery("<span class='gs-valid-message'>Your account is removed. Reauthenticate again to integrate Contact Form with Google Sheet.</span>").appendTo('#deactivate-message');
                     setTimeout(function () {
                         location.reload();
-                    }, 5000);
+                    }, 1000);
                 }
             });
         } else {

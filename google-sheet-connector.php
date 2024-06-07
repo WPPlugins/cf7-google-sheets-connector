@@ -3,7 +3,7 @@
   * Plugin Name: CF7 Google Sheet Connector
   * Plugin URI: https://wordpress.org/plugins/cf7-google-sheets-connector/
   * Description: Send your Contact Form 7 data to your Google Sheets spreadsheet.
-  * Version: 5.0.8
+  * Version: 5.0.9
   * Author: GSheetConnector
   * Author URI: https://www.gsheetconnector.com/
   * Text Domain: gsconnector
@@ -15,8 +15,8 @@ if (!defined('ABSPATH')) {
 }
 
 // Declare some global constants
-define('GS_CONNECTOR_VERSION', '5.0.8');
-define('GS_CONNECTOR_DB_VERSION', '5.0.8');
+define('GS_CONNECTOR_VERSION', '5.0.9');
+define('GS_CONNECTOR_DB_VERSION', '5.0.9');
 define('GS_CONNECTOR_ROOT', dirname(__FILE__));
 define('GS_CONNECTOR_URL', plugins_url('/', __FILE__));
 define('GS_CONNECTOR_BASE_FILE', basename(dirname(__FILE__)) . '/google-sheet-connector.php');
@@ -80,6 +80,7 @@ class Gs_Connector_Free_Init {
 
         // Add custom link for our plugin
         add_filter('plugin_action_links_' . GS_CONNECTOR_BASE_NAME, array($this, 'gs_connector_plugin_action_links'));
+
         add_filter( 'plugin_row_meta', [ $this, 'plugin_row_meta' ], 10, 2 );
 
         add_action('wp_dashboard_setup', array($this, 'add_gs_connector_summary_widget'));
@@ -263,11 +264,15 @@ class Gs_Connector_Free_Init {
         }
         
         ?>
-<div class="wrap gs-form">
-    <h1><?php echo esc_html(__('Contact Form 7 - Google Sheet Integration', 'gsconnector')); ?></h1>
+        
+
+        
+        
+<div class="gs-form">
     <div class="gs-parts">
         <div class="gs-card" id="googlesheet">
-            <h2 class="title"><?php echo esc_html(__('Google Sheets', 'gsconnector')); ?></h2>
+            <h2 class="title"><?php echo esc_html(__('Contact Form 7 - Google Sheet Integration', 'gsconnector')); ?></h2>
+            <hr  />
 
             <div class="inside">
                  <?php if(empty(get_option('gs_token'))) { ?>
@@ -284,11 +289,13 @@ class Gs_Connector_Free_Init {
                     <li><?php echo esc_html__('Grant permissions for the following:', 'gsconnector'); ?>
                         <ul class="cf7-gs-alert-permissions">
                             <li><?php echo esc_html__('Google Drive','gsconnector'); ?></li>
-                            <li><?php echo esc_html__('Google Sheets', 'gsconnector'); ?></li>
+                            <li><?php echo esc_html__('Google Sheets', 'gsconnector'); ?>
+                            	<span class="cf7-gs-alert-note">
+                            <?php echo esc_html__('* Ensure that you enable the checkbox for each of these services.', 'gsconnector'); ?>
+                        </span>
+                            </li>
                         </ul>
-                        <p class="cf7-gs-alert-note">
-                            <?php echo esc_html__('Ensure that you enable the checkbox for each of these services.', 'gsconnector'); ?>
-                        </p>
+                        
                     </li>
                     <li><?php echo esc_html__('This will allow the integration to access your Google Drive and Google Sheets.', 'gsconnector'); ?>
                     </li>
@@ -316,17 +323,21 @@ class Gs_Connector_Free_Init {
                         placeholder="<?php echo esc_html(__('Click on Sign in with Google button', 'gsconnector')); ?>" disabled/>
                     <?php if ($cf7gsc_code=="") { ?>
                     <a href="<?php echo $cf7gsc_auth_url; ?>" target="_blank" class="button-cf7pro"><img
-                        src="<?php echo GS_CONNECTOR_URL ?>/assets/img/btn_google_signin_dark_pressed_web.png" class="button_cf7formgsc"></a>
+                        src="<?php echo GS_CONNECTOR_URL ?>/assets/img/btn_google_signin_dark_pressed_web.gif" class="button_cf7formgsc"></a>
                     <?php } ?>
                     <?php } ?>
-                </p>
-                 <?php if ($cf7gsc_code!="") { ?>
-                <p>
+                    
+                    
+                     <?php if ($cf7gsc_code!="") { ?>
+                 
                     <input type="button" name="save-gs-code" id="save-gs-code"
                         value="<?php _e('Save', 'gsconnector'); ?>" class="button button-primary" />
                     <?php } ?>
                     <span class="loading-sign">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                
+                    
                 </p>
+                
              <?php
                 //resolved - google sheet permission issues - START
                 if (!empty(get_option('gs_verify')) && (get_option('gs_verify') == "invalid-auth")) {
@@ -382,7 +393,9 @@ class Gs_Connector_Free_Init {
                  <div id="cf7-gsc-cta" class="cf7-gsc-privacy-box">
                   <div class="cf7-gsc-table">
                     <div class="cf7-gsc-less-free">
-                        <p><i class="dashicons dashicons-lock"></i> We do not store any of the data from your Google account on our servers, everything is processed & stored on your server. We take your privacy extremely seriously and ensure it is never misused.</p> <a href="https://gsheetconnector.com/usage-tracking/" target="_blank" rel="noopener noreferrer">Learn more.</a>
+                    <i class="dashicons dashicons-lock"></i>
+                        <p> We do not store any of the data from your Google account on our servers, everything is processed & stored on your server. We take your privacy extremely seriously and ensure it is never misused.<br />
+                        <a href="https://gsheetconnector.com/usage-tracking/" target="_blank" rel="noopener noreferrer">Learn more.</a></p> 
                     </div>
                 </div>
             </div>
@@ -394,29 +407,22 @@ class Gs_Connector_Free_Init {
 
             </div>
         </div>
-        <div class="gs-sidebar-block">
-            <h2 class="title">Rate us</h2>
-            <a target="_blank"
-                href="https://wordpress.org/support/plugin/cf7-google-sheets-connector/reviews/#new-post">
-                <div class="gs-stars"></div>
-            </a>
-            <p><?php echo __("Did Contact Form 7 - Google Sheet Connector help you out ? Please leave a 5-star review. Thank you!", "gsconnector"); ?>
-            </p><br />
-            <a target="_blank" href="https://wordpress.org/support/plugin/cf7-google-sheets-connector/reviews/?filter=5"
-                class="button button-primary gs-review-button" rel="noopener noreferrer">Write a review</a>
-        </div>
-        <div class="gs-support">
-            <h2 class="title"><?php echo esc_html(__('Need a helping hand ?', 'gsconnector')); ?></h2>
-            <p>
-            <h4><?php echo __("Please ask for help on ", "gsconnector"); ?><a
-                    href="https://wordpress.org/support/plugin/cf7-google-sheets-connector"
-                    target="_blank"><?php echo __("Support Forum", "gsconnector"); ?></a><?php echo __(" and ", "gsconnector"); ?><a
-                    href="mailto:helpdesk@gsheetconnector.com"><?php echo __("Email. ", "gsconnector"); ?></a><br /><br /><?php echo __("Do provide us detailed information about the issue along with wordpress version. ", "gsconnector"); ?>
-            </h4>
-            </p>
-        </div>
+        
+        
+        
+       
+        
+        
+        
+         
     </div>
     <!-- display content error logs -->
+    
+    
+    
+    
+    
+    
       <div class="system-error-cf7free-logs" style="display:none;">
        <div class="display-cf7free-logs">
             <?php
@@ -428,24 +434,156 @@ class Gs_Connector_Free_Init {
              echo $displaycf7freeLogs;
             }
             else{
-                echo "No errors found.";
+                echo esc_html(__('No errors found.', 'gsconnector'));
              }
         }
        else{
             // check if debug unique log file not exist
-            echo "No log file exists as no errors are generated";
+            echo esc_html(__('No log file exists as no errors are generated.', 'gsconnector'));
+            
         }
             
              ?>
         </div>
       </div>
     <div>
-        <a href="https://www.gsheetconnector.com/cf7-google-sheet-connector-pro?gsheetconnector-ref=17"
-            target="_blank"><img
-                src="<?php echo GS_CONNECTOR_URL . 'assets/img/google-connector_banner-pro-repo.jpg'; ?>"
-                class="gs-banner-img"></a>
+        
     </div>
 </div>
+
+
+<div class="plugin-features">
+		<h2>CF7 Google Sheet Connector Pro - Amazing Key Features
+        <span class="sub-line">Common Features of GSheetConnector Pro Plugins.</span></h2>
+  
+  <div class="features-list">
+	<div class="features">
+    	<span class="icons-oneclick icon"></span>
+    	<h3>One-Click Authentication</h3>
+        <p>Get spreadsheet and Worksheet list directly to your contact form’s google sheet settings with one-click authentication.</p>
+    </div> <!-- features #end -->
+    
+    <div class="features">
+    	<span class="icons-fetch icon"></span>
+    	<h3>Auto Fetch Sheets and Integration </h3>
+        <p>You can add multiple Contact Forms of your site to multiple Google Sheets. And can add as many Google Sheets as forms.</p>
+    </div> <!-- features #end -->
+    
+    <div class="features">
+    	<span class="icons-api icon"></span>
+    	<h3>Google Sheets API Up to date</h3>
+        <p>One of the features you get with the latest API-V4 is the ability to format content in Google Sheets. when using our addon plugins.</p>
+    </div> <!-- features #end -->
+    
+    
+    
+    <div class="features">
+    	<span class="icon-map icon"></span>
+    	<h3>Map Contact Form Mail Tags to GSheet Columns</h3>
+        <p>In the Google sheets tab, provide column names in row 1. The first column should be “date” for each.</p>
+    </div> <!-- features #end -->
+    
+    <div class="features">
+    	<span class="icon-quick icon"></span>
+    	<h3>Quick Configuration </h3>
+        <p>The Configuration of the form to the GSheet is very easy. Just follow the steps provided by the plugin and you will get data on the GSheet.</p>
+    </div> <!-- features #end -->
+    
+    <div class="features">
+    	<span class="icon-multisite icon"></span>
+    	<h3>Support WordPress Multi-site</h3>
+        <p>The Configuration of the form to the GSheet is very easy. Just follow the steps provided by the plugin and you will get data on the GSheet.</p>
+    </div> <!-- features #end -->
+    
+   </div> <!-- features-list 3end -->
+  
+  	<div class="button-bar"> 
+        
+        <a href="https://cf7demo.gsheetconnector.com/" class="demo-btn" target="_blank">See Demo</a>
+        <a href="https://www.gsheetconnector.com/cf7-google-sheet-connector-pro" class="action-btn" target="_blank">See All Futures &amp; Buy Now </a>
+    </div>
+    
+   
+</div> <!-- plugin-features #end -->
+
+
+<!-- two column start -->
+<div class="two-col wc-free-box-help12">
+  <div class="col wc-free-box12">
+    
+      <h3>Next steps…</h3>
+    
+    <div class="wc-free-box-content12">
+      <ul class="wc-free-list-icon12">
+        <li> <a href="https://www.gsheetconnector.com/cf7-google-sheet-connector-pro"
+                        target="_blank">
+          <div>
+            <button class="icon-button"> <span class="dashicons dashicons-star-filled"></span> </button>
+            <strong>Upgrade to PRO</strong>
+            <p>Sync Orders, Order wise data and much more...</p>
+          </div>
+          </a> </li>
+        <li> <a href="https://www.gsheetconnector.com/docs/cf7-gsheet-connector-free/requirements"
+                        target="_blank">
+          <div>
+            <button class="icon-button"> <span class="dashicons dashicons-download"></span> </button>
+            <strong>Compatibility</strong>
+            <p>Compatibility with Contact Form 7 Third-Party Plugins</p>
+          </div>
+          </a> </li>
+        <li> <a href="https://www.gsheetconnector.com/cf7-google-sheet-connector-pro"
+                        target="_blank">
+          <div>
+            <button class="icon-button"> <span class="dashicons dashicons-chart-bar"></span> </button>
+            <strong>Multi Languages</strong>
+            <p>This plugin supports multi-languages as well!</p>
+          </div>
+          </a> </li>
+        <li> <a href="https://www.gsheetconnector.com/docs/cf7-gsheet-connector-free/"
+                        target="_blank">
+          <div>
+            <button class="icon-button"> <span class="dashicons dashicons-download"></span> </button>
+            <strong>Support Wordpress multisites</strong>
+            <p>With the use of a Multisite, you’ll also have a new level of user-available: the Super
+              Admin.</p>
+          </div>
+          </a> </li>
+      </ul>
+    </div>
+  </div>
+  
+  <!-- 2nd div -->
+  <div class="col wc-free-box13">
+    
+      <h3>Product Support</h3>
+    
+    <div class="wc-free-box-content13">
+      <ul class="wc-free-list-icon13">
+        <li> <a href="https://www.gsheetconnector.com/docs/cf7-gsheet-connector-free/"
+                        target="_blank"> <span class="dashicons dashicons-book"></span>
+          <div> <strong>Online Documentation</strong>
+            <p>Understand all the capabilities of Contact Form 7 - CF7 GSheetConnector</p>
+          </div>
+          </a> </li>
+        <li> <a href="https://www.gsheetconnector.com/docs/cf7-gsheet-connector-free/"
+                        target="_blank"> <span class="dashicons dashicons-sos"></span>
+          <div> <strong>Ticket Support</strong>
+            <p>Direct help from our qualified support team</p>
+          </div>
+          </a> </li>
+        <li> <a href="https://www.gsheetconnector.com/affiliates"
+                        target="_blank"> <span class="dashicons dashicons-admin-links"></span>
+          <div> <strong>Affiliate Program</strong>
+            <p>Earn flat 30% on every sale!</p>
+          </div>
+          </a> </li>
+      </ul>
+    </div>
+  </div>
+</div>
+<!-- two column #end  -->
+
+
 <?php
     }
 

@@ -2,10 +2,11 @@
 Contributors: westerndeal, abdullah17, gsheetconnector
 Donate link: https://www.paypal.me/WesternDeal
 Author URL: https://www.gsheetconnector.com/
-Tags: cf7, contact form 7, Contact Form 7 Integrations, contact forms, Google Sheets, Google Sheets Integrations, Google, Sheets
-Tested up to: 6.4.3
+Tags: cf7, contact form 7, contact form 7 integrations, contact forms, google sheets integrations
+Tested up to: 6.5
 Requires at least: 3.6
-Stable tag: 5.0.8
+Requires PHP: 7.4
+Stable tag: 5.0.9
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -103,6 +104,9 @@ Please double-check those items and hopefully getting them right will fix the is
 * Now you can paste this code back on the `Admin Panel > Contact form 7 > Google Sheets` screen. 
 
 == Changelog ==
+
+= 5.0.9 = (09-04-2024)
+* Added: UI changes.
 
 = 5.0.8 = (11-03-2024)
 * Added : Added links for support,docs.

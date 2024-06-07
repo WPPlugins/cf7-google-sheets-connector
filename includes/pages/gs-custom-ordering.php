@@ -1,7 +1,8 @@
+
 <div class="cd-faq-items">
    <ul id="basics" class="cd-faq-group">
       <li class="content-visible">
-         <a class="cd-faq-trigger" data-id="4" href="#0"><?php echo esc_html( __( 'Custom Ordering - ', 'gsconnector' ) ); ?><span class="pro">Available In Pro</span></a>
+         <a class="cd-faq-trigger" data-id="4" href="#0"><?php echo esc_html( __( 'Custom Ordering - ', 'gsconnector' ) ); ?><span class="pro">Pro</span></a>
 
          <div class="cd-faq-content cd-faq-content4" style="display: none;">
             <div class="gs-demo-fields gs-second-block">
@@ -33,7 +34,7 @@
       
       if( ! empty( $assoc_arr ) ) {
       ?>
-      <table class="gs-field-list">
+      <ul class="gs-field-list">
       <?php
       $count = 0;
       foreach ( $assoc_arr as $key => $value ) {
@@ -47,28 +48,29 @@
             
             $placeholder = preg_replace('/[\\_]|\\s+/', '-', $v );
             ?>
-               <tr>
-                  <td>
+               <li>
+                  <div class="input-field">
                      <!-- <input type="checkbox" checked="checked" disabled="disabled" name="gs-custom-ck[<?php echo $count; ?>]" value="1" <?php echo $checked; ?>> -->
                        <label for="enable-sorting-option" class="button-woo-toggle-cf7" id="sorting-toggle"></label>
-                  </td>
-                  <td><?php echo $v; ?> : </td>
-                  <td>
+                  </div>
+                  <div class="label"><?php echo $v; ?> : </div>
+                  <div class="field-input">
                      <input type="text" name="gs-custom-header[<?php echo $count; ?>]" value="<?php echo $saved_val; ?>" placeholder="<?php echo $placeholder; ?>" disabled>
-                  </td>
-               </tr>
+                  </div>
+               </li>
          <?php 
          $count++;
          }
       }
    }
       ?>
-      </table>
+      </ul>
 </div>
 </div>
 </li>
 </ul>
 </div>
+
 
 
 

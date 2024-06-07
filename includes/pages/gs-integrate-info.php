@@ -4,7 +4,7 @@ if ( ! defined( 'ABSPATH' ) ) {
    exit();
 }
 
-$cf7free_gs_tools_service  = new Gs_Connector_Service();
+$Gs_Connector_Service = new Gs_Connector_Service();
 ?>
 
 
@@ -13,23 +13,134 @@ $cf7free_gs_tools_service  = new Gs_Connector_Service();
    <div class="info-container">
       <h2 class="systemifo">System Info</h2>
         <button onclick="copySystemInfo()" class="copy">Copy System Info to Clipboard</button>
-        <?php echo $cf7free_gs_tools_service->get_cf7gs_system_info(); ?>
+        <?php echo $Gs_Connector_Service->get_cf7gs_system_info(); ?>
    </div>
 </div>
 
-<div class="system-Error-cf7">
+<?php
+
+
+$wp_config_path = ABSPATH . 'wp-config.php';
+$wp_debug_value_selected = $wp_debug_log_value_selected = $wp_script_debug_value_selected = $wp_savequeries_value_selected = "";
+if ( file_exists( $wp_config_path ) ) {
+    include_once( $wp_config_path );
+
+    // Check if the WP_DEBUG constant is defined
+    if ( defined( 'WP_DEBUG' ) && WP_DEBUG ) {
+        // Get the value of WP_DEBUG
+        $wp_debug_value = WP_DEBUG;
+        if( $wp_debug_value == 1){
+           $wp_debug_value_selected ="checked";
+        }
+      } 
+    if ( defined( 'WP_DEBUG_LOG' ) && WP_DEBUG_LOG ) {
+    // Get the value of WP_DEBUG_LOG
+        $wp_debug_log_value = WP_DEBUG_LOG;
+        if( $wp_debug_log_value == 1){
+           $wp_debug_log_value_selected ="checked";
+        }
+
+    }
+  if ( defined( 'SCRIPT_DEBUG' ) && SCRIPT_DEBUG ) {
+    // Get the value of SCRIPT_DEBUG
+        $wp_script_debug_value = SCRIPT_DEBUG;
+        if( $wp_script_debug_value == 1){
+           $wp_script_debug_value_selected ="checked";
+        }
+
+    }
+if ( defined( 'SAVEQUERIES' ) && SAVEQUERIES  ) {
+    // Get the value of SAVEQUERIES
+        $wp_savequeries_value = SAVEQUERIES;
+        if( $wp_savequeries_value == 1){
+           $wp_savequeries_value_selected ="checked";
+        }
+
+    }
+
+}
+?>
+
+
+<div class="system-debug-logs">
+   <div class="info-container">
+      <h2 class="systemifo">Debug Constants
+</h2>
+<form method="post">
+<table>
+  <thead>
+      <tr>
+        <th scope="col">Key</th>
+        <th scope="col">Info</th>
+        <th scope="col">Status</th>
+      </tr>
+  </thead>
+  <tr>
+    <td class="table-title" data-label="key">WP_DEBUG</td>
+    <td data-label="info">Enable WP_DEBUG mode</td>
+    <td data-label="status">
+      <label class="switch">
+  <input type="checkbox" name="wpgsc-debug-cf7free" value="" <?php echo $wp_debug_value_selected; ?>>
+  <span class="slider round"></span>
+</label>
+    </td>
+  </tr>
+  <tr>
+    <td class="table-title" data-label="key">WP_DEBUG_LOG</td>
+    <td data-label="info">Enable Debug logging to the /wp-content/debug.log file</td>
+    <td data-label="status">
+      <label class="switch">
+  <input type="checkbox" name="wpgsc-debug-log-cf7free" value="" <?php echo  $wp_debug_log_value_selected; ?> >
+  <span class="slider round"></span>
+</label>
+    </td>
+  </tr>
+  <tr>
+    <td class="table-title" data-label="key">SCRIPT_DEBUG</td>
+    <td>Use the “dev” versions of core CSS and JavaScript files</td>
+    <td>
+      <label class="switch">
+  <input type="checkbox" name="wpgsc-script-debug-cf7free" value="" <?php echo $wp_script_debug_value_selected; ?>>
+  <span class="slider round"></span>
+</label>
+    </td>
+  </tr>
+  <tr>
+    <td class="table-title" data-label="key">SAVEQUERIES</td>
+    <td>Enable database query logging, turn it off when not debuging cause it will effect site performace. The array is stored in the global $wpdb->queries.</td>
+    <td>
+      <label class="switch">
+  <input type="checkbox" name="wpgsc-savequeries-cf7free" value="" <?php echo $wp_savequeries_value_selected; ?>>
+  <span class="slider round"></span>
+</label>
+    </td>
+  </tr>
+</table>
+
+<h2><input type="submit" class="button button-primary button-large debug-logs-save" name="gs_cf7free_debug_settings" value="<?php echo __("Save", "gsconnector"); ?>"/>
+               <span class="beta-loading-sign-woogsc">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+           </h2>
+           </form>
+
+            </div>
+
+  </div>
+
+
+<div class="system-Error">
     <div class="error-container">
         <h2 class="systemerror">Error Log</h2>
+
         <p>If you have <a href="https://www.gsheetconnector.com/how-to-enable-debugging-in-wordpress" target="_blank">WP_DEBUG_LOG</a> enabled, errors are stored in a log file. Here you can find the last 100 lines in reversed order so that you or the GSheetConnector support team can view it easily. The file cannot be edited here.</p>
         <button onclick="copyErrorLog()" class="copy">Copy Error Log to Clipboard</button>
-         <button class="clear-content-logs-cf7">Clear</button>
-         <span class="clear-loading-sign-logs-cf7">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+        <button class="clear-content-logs-cf7">Clear</button>
+        <span class="clear-loading-sign-logs-cf7">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
         <div class="clear-content-logs-msg-cf7"></div>
         <input type="hidden" name="gs-ajax-nonce" id="gs-ajax-nonce"
-                    value="<?php echo wp_create_nonce('gs-ajax-nonce'); ?>" />
-        
+                        value="<?php echo wp_create_nonce( 'gs-ajax-nonce' ); ?>" />
+        <!-- <button onclick="clearErrorLog()" class="clearlogs">Clear</button>  -->
         <div class="copy-message" style="display: none;">Copied</div> <!-- Add a hidden div for the copy message -->
-        <?php echo $cf7free_gs_tools_service->display_error_cf7_log(); ?>
+        <?php echo $Gs_Connector_Service->display_error_cf7_log(); ?>
     </div>
 </div>
 
@@ -133,7 +244,7 @@ $cf7free_gs_tools_service  = new Gs_Connector_Service();
   position: relative;
   z-index: 1;
 }
-.system-Error-cf7 {
+.system-Error {
   position: relative;
   background-color: #fff;
   padding: 20px;
