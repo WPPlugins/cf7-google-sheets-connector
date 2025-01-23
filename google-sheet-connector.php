@@ -3,20 +3,62 @@
   * Plugin Name: CF7 Google Sheet Connector
   * Plugin URI: https://wordpress.org/plugins/cf7-google-sheets-connector/
   * Description: Send your Contact Form 7 data to your Google Sheets spreadsheet.
-  * Version: 5.0.16
+  * Version: 5.0.17
   * Author: GSheetConnector
   * Author URI: https://www.gsheetconnector.com/
   * Text Domain: gsconnector
   * Domain Path:  /languages
+  * Requires Plugins: contact-form-7
  */
 
 if (!defined('ABSPATH')) {
     exit; // Exit if accessed directly
 }
 
+if ( ! function_exists( 'cgsc_fs' ) ) {
+    // Create a helper function for easy SDK access.
+    function cgsc_fs() {
+        global $cgsc_fs;
+
+        if ( ! isset( $cgsc_fs ) ) {
+            // Activate multisite network integration.
+            if ( ! defined( 'WP_FS__PRODUCT_17336_MULTISITE' ) ) {
+                define( 'WP_FS__PRODUCT_17336_MULTISITE', true );
+            }
+
+            // Manually include the Freemius SDK (not needed if using Composer).
+            require_once dirname(__FILE__) . '/freemius/start.php';
+
+            $cgsc_fs = fs_dynamic_init( array(
+                'id'                  => '17336',
+                'slug'                => 'cf7-google-sheets-connector',
+                'type'                => 'plugin',
+                'public_key'          => 'pk_2f6c283a209e1297535f87b63603e',
+                'is_premium'          => false,
+                'has_addons'          => false,
+                'has_paid_plans'      => false,
+                'menu'                => array(
+                    'slug'           => 'cf7-google-sheets-connector',
+                    'first-path'     => 'admin.php?page=wpcf7-google-sheet-config',
+                    'account'        => false,
+                    'support'        => false,
+                ),
+            ) );
+        }
+
+        return $cgsc_fs;
+    }
+
+    // Init Freemius.
+    cgsc_fs();
+    // Signal that SDK was initiated.
+    do_action( 'cgsc_fs_loaded' );
+}
+
+
 // Declare some global constants
-define('GS_CONNECTOR_VERSION', '5.0.16');
-define('GS_CONNECTOR_DB_VERSION', '5.0.16');
+define('GS_CONNECTOR_VERSION', '5.0.17');
+define('GS_CONNECTOR_DB_VERSION', '5.0.17');
 define('GS_CONNECTOR_ROOT', dirname(__FILE__));
 define('GS_CONNECTOR_URL', plugins_url('/', __FILE__));
 define('GS_CONNECTOR_BASE_FILE', basename(dirname(__FILE__)) . '/google-sheet-connector.php');
@@ -785,14 +827,23 @@ function copyLogs() {
      * @since 1.5
      */
     public function gs_connector_plugin_action_links($links) {
-        // We shouldn't encourage editing our plugin directly.
-        unset($links['edit']);
+        // Define the text for the "Get Pro" link
+        $go_pro_text = esc_html__( 'Get CF7 Google Sheet Pro', 'elementor' );
 
-        // Add our custom links to the returned array value.
-        return array_merge(array(
-            '<a href="' . admin_url('admin.php?page=wpcf7-google-sheet-config') . '">' . __('Settings', 'gsconnector') . '</a>',
-            '<a class="upgradeProSet" style="color: red;font-weight: 600;font-style: italic;" href="https://www.gsheetconnector.com/cf7-google-sheet-connector-pro?gsheetconnector-ref=17"  target="__blank">' . __('Upgrade to PRO', 'gsconnector') . '</a>',
-                ), $links);
+        // Check if the Pro version of the plugin is installed and activated
+        if ( is_plugin_active( 'cf7-google-sheets-connector-pro/google-sheet-connector-pro.php' ) ) {
+            // If Pro version is active, return the links without adding the "Get Pro" link
+            return $links;
+        }
+
+        // Add the action link to the plugin page with green color styling
+        $links['go_pro'] = sprintf( 
+            '<a href="%s" target="_blank" class="gsheetconnector-pro-link" style="color: green; font-weight: bold;">%s</a>', 
+            esc_url( 'https://www.gsheetconnector.com/cf7-google-sheet-connector-pro' ), 
+            $go_pro_text 
+        );
+
+        return $links;
     }
 
     public function add_gs_connector_summary_widget() {

@@ -1,12 +1,13 @@
 === CF7 Google Sheets Connector ===
-Contributors: westerndeal, abdullah17
+Contributors: westerndeal, abdullah17, gsheetconnector
 Donate link: https://www.paypal.me/WesternDeal
 Author URL: https://www.gsheetconnector.com/
 Tags: cf7, contact form 7, contact form 7 integrations, contact forms, google sheets integrations
 Tested up to: 6.7.1
 Requires at least: 3.6
 Requires PHP: 7.4
-Stable tag: 5.0.16
+Requires Plugins: contact-form-7
+Stable tag: 5.0.17
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -104,6 +105,11 @@ Please double-check those items and hopefully getting them right will fix the is
 * Now you can paste this code back on the `Admin Panel > Contact form 7 > Google Sheets` screen. 
 
 == Changelog ==
+
+= 5.0.17 = (18-12-2024)
+- Added Freemius integration.
+- Showcased the "Manual Method" button on the Integration tab.
+- Added "Requires By" in our plugin and "Required By" in the parent plugin.
 
 = 5.0.16 = (29-11-2024)
 Fixed: Alert displayed while moving to another page after saving settings.
