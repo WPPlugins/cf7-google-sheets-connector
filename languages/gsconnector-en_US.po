@@ -5,8 +5,8 @@ msgstr ""
 "Project-Id-Version: CF7 Google Sheet Connector\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cf7-google-sheets-"
 "connector\n"
-"POT-Creation-Date: 2024-08-09 17:31+0530\n"
-"PO-Revision-Date: 2024-08-09 17:34+0530\n"
+"POT-Creation-Date: 2024-11-29 17:17+0530\n"
+"PO-Revision-Date: 2024-11-29 17:30+0530\n"
 "Last-Translator: \n"
 "Language-Team: helpdesk@gsheetconnector.com\n"
 "Language: en\n"
@@ -46,8 +46,8 @@ msgstr ""
 "available in the PRO version of the plugin."
 
 #: google-sheet-connector.php:293
-msgid "Contact Form 7 - Google Sheet Integration"
-msgstr "Contact Form 7 - Google Sheet Integration"
+msgid "CF7 - Google Sheet Integration"
+msgstr "CF7 - Google Sheet Integration"
 
 #: google-sheet-connector.php:299
 msgid ""
@@ -85,9 +85,9 @@ msgstr ""
 msgid "Click on Sign in with Google button"
 msgstr "Click on Sign in with Google button"
 
-#: google-sheet-connector.php:353 includes/pages/gs-integrate-info.php:120
-msgid "Save"
-msgstr "Save"
+#: google-sheet-connector.php:353
+msgid "Click here to Save Authentication Code"
+msgstr "Click here to Save Authentication Code"
 
 #: google-sheet-connector.php:365
 msgid ""
@@ -154,27 +154,23 @@ msgstr ""
 msgid "Learn more."
 msgstr "Learn more."
 
-#: google-sheet-connector.php:453
-msgid "No errors found."
-msgstr "No errors found."
+#: google-sheet-connector.php:480
+msgid "No log file exists as no errors are generated"
+msgstr "No log file exists as no errors are generated"
 
-#: google-sheet-connector.php:458
-msgid "No log file exists as no errors are generated."
-msgstr "No log file exists as no errors are generated."
-
-#: google-sheet-connector.php:472
+#: google-sheet-connector.php:532
 msgid "CF7 Google Sheet Connector Pro - Amazing Key Features"
 msgstr "CF7 Google Sheet Connector Pro - Amazing Key Features"
 
-#: google-sheet-connector.php:473
+#: google-sheet-connector.php:533
 msgid "Common Features of GSheetConnector Pro Plugins."
 msgstr "Common Features of GSheetConnector Pro Plugins."
 
-#: google-sheet-connector.php:478
+#: google-sheet-connector.php:538
 msgid "One-Click Authentication"
 msgstr "One-Click Authentication"
 
-#: google-sheet-connector.php:479
+#: google-sheet-connector.php:539
 msgid ""
 "Get spreadsheet and Worksheet list directly to your contact form’s google "
 "sheet settings with one-click authentication."
@@ -182,11 +178,11 @@ msgstr ""
 "Get spreadsheet and Worksheet list directly to your contact form’s google "
 "sheet settings with one-click authentication."
 
-#: google-sheet-connector.php:484
+#: google-sheet-connector.php:544
 msgid "Auto Fetch Sheets and Integration"
 msgstr "Auto Fetch Sheets and Integration"
 
-#: google-sheet-connector.php:485
+#: google-sheet-connector.php:545
 msgid ""
 "You can add multiple Contact Forms of your site to multiple Google Sheets. "
 "And can add as many Google Sheets as forms."
@@ -194,11 +190,11 @@ msgstr ""
 "You can add multiple Contact Forms of your site to multiple Google Sheets. "
 "And can add as many Google Sheets as forms."
 
-#: google-sheet-connector.php:490
+#: google-sheet-connector.php:550
 msgid "Google Sheets API Up to date"
 msgstr "Google Sheets API Up to date"
 
-#: google-sheet-connector.php:491
+#: google-sheet-connector.php:551
 msgid ""
 "One of the features you get with the latest API-V4 is the ability to format "
 "content in Google Sheets. when using our addon plugins."
@@ -206,11 +202,11 @@ msgstr ""
 "One of the features you get with the latest API-V4 is the ability to format "
 "content in Google Sheets. when using our addon plugins."
 
-#: google-sheet-connector.php:498
+#: google-sheet-connector.php:558
 msgid "Map Contact Form Mail Tags to GSheet Columns"
 msgstr "Map Contact Form Mail Tags to GSheet Columns"
 
-#: google-sheet-connector.php:499
+#: google-sheet-connector.php:559
 msgid ""
 "In the Google sheets tab, provide column names in row 1. The first column "
 "should be “date” for each."
@@ -218,11 +214,11 @@ msgstr ""
 "In the Google sheets tab, provide column names in row 1. The first column "
 "should be “date” for each."
 
-#: google-sheet-connector.php:504 includes/pages/gs-integrate-demo.php:29
+#: google-sheet-connector.php:564 includes/pages/gs-integrate-demo.php:29
 msgid "Quick Configuration"
 msgstr "Quick Configuration"
 
-#: google-sheet-connector.php:505 google-sheet-connector.php:511
+#: google-sheet-connector.php:565 google-sheet-connector.php:571
 msgid ""
 "The Configuration of the form to the GSheet is very easy. Just follow the "
 "steps provided by the plugin and you will get data on the GSheet."
@@ -230,47 +226,47 @@ msgstr ""
 "The Configuration of the form to the GSheet is very easy. Just follow the "
 "steps provided by the plugin and you will get data on the GSheet."
 
-#: google-sheet-connector.php:510
+#: google-sheet-connector.php:570
 msgid "Support WordPress Multi-site"
 msgstr "Support WordPress Multi-site"
 
-#: google-sheet-connector.php:518
+#: google-sheet-connector.php:578
 msgid "See Demo"
 msgstr "See Demo"
 
-#: google-sheet-connector.php:530
+#: google-sheet-connector.php:590
 msgid "Next steps…"
 msgstr "Next steps…"
 
-#: google-sheet-connector.php:538 google-sheet-connector.php:734
+#: google-sheet-connector.php:598 google-sheet-connector.php:794
 msgid "Upgrade to PRO"
 msgstr "Upgrade to PRO"
 
-#: google-sheet-connector.php:539
+#: google-sheet-connector.php:599
 msgid "Sync Orders, Order wise data and much more..."
 msgstr "Sync Orders, Order wise data and much more..."
 
-#: google-sheet-connector.php:546
+#: google-sheet-connector.php:606
 msgid "Compatibility"
 msgstr "Compatibility"
 
-#: google-sheet-connector.php:547
+#: google-sheet-connector.php:607
 msgid "Compatibility with Contact Form 7 Third-Party Plugins"
 msgstr "Compatibility with Contact Form 7 Third-Party Plugins"
 
-#: google-sheet-connector.php:554
+#: google-sheet-connector.php:614
 msgid "Multi Languages"
 msgstr "Multi Languages"
 
-#: google-sheet-connector.php:555
+#: google-sheet-connector.php:615
 msgid "This plugin supports multi-languages as well!"
 msgstr "This plugin supports multi-languages as well!"
 
-#: google-sheet-connector.php:562
+#: google-sheet-connector.php:622
 msgid "Support Wordpress multisites"
 msgstr "Support Wordpress multisites"
 
-#: google-sheet-connector.php:563
+#: google-sheet-connector.php:623
 msgid ""
 "With the use of a Multisite, you’ll also have a new level of user-available: "
 "the Super\n"
@@ -280,36 +276,36 @@ msgstr ""
 "the Super\n"
 "              Admin."
 
-#: google-sheet-connector.php:574
+#: google-sheet-connector.php:634
 msgid "Product Support"
 msgstr "Product Support"
 
-#: google-sheet-connector.php:580
+#: google-sheet-connector.php:640
 msgid "Online Documentation"
 msgstr "Online Documentation"
 
-#: google-sheet-connector.php:581
+#: google-sheet-connector.php:641
 msgid "Understand all the capabilities of Contact Form 7 - CF7 GSheetConnector"
 msgstr ""
 "Understand all the capabilities of Contact Form 7 - CF7 GSheetConnector"
 
-#: google-sheet-connector.php:586
+#: google-sheet-connector.php:646
 msgid "Ticket Support"
 msgstr "Ticket Support"
 
-#: google-sheet-connector.php:587
+#: google-sheet-connector.php:647
 msgid "Direct help from our qualified support team"
 msgstr "Direct help from our qualified support team"
 
-#: google-sheet-connector.php:592
+#: google-sheet-connector.php:652
 msgid "Affiliate Program"
 msgstr "Affiliate Program"
 
-#: google-sheet-connector.php:733
+#: google-sheet-connector.php:793
 msgid "Settings"
 msgstr "Settings"
 
-#: google-sheet-connector.php:739
+#: google-sheet-connector.php:799
 msgid "<img style='width:30px;margin-right: 10px;' src='"
 msgstr "<img style='width:30px;margin-right: 10px;' src='"
 
@@ -883,6 +879,10 @@ msgstr "Use the “dev” versions of core CSS and JavaScript files"
 msgid "SAVEQUERIES"
 msgstr "SAVEQUERIES"
 
+#: includes/pages/gs-integrate-info.php:120
+msgid "Save"
+msgstr "Save"
+
 #: includes/pages/gs-integrate-info.php:132
 msgid "Error Log"
 msgstr "Error Log"
@@ -1020,7 +1020,6 @@ msgid "Special Mail Tags - "
 msgstr "Special Mail Tags - "
 
 #: includes/pages/multisheet-sheets-connection.php:7
-#: includes/pages/multisheet-sheets-connection.php:10
 msgid "Add Feed"
 msgstr "Add Feed"
 
@@ -1047,6 +1046,9 @@ msgstr ""
 "Bonus: GSheetConnector for CF7 Lite users will get <strong>Special "
 "Discounts</strong> for unlimited site licence, automatically applied at "
 "checkout."
+
+#~ msgid "No errors found."
+#~ msgstr "No errors found."
 
 #~ msgid ""
 #~ "Did Contact Form 7 - Google Sheet Connector help you out ? Please leave a "

@@ -3,7 +3,7 @@
   * Plugin Name: CF7 Google Sheet Connector
   * Plugin URI: https://wordpress.org/plugins/cf7-google-sheets-connector/
   * Description: Send your Contact Form 7 data to your Google Sheets spreadsheet.
-  * Version: 5.0.15
+  * Version: 5.0.16
   * Author: GSheetConnector
   * Author URI: https://www.gsheetconnector.com/
   * Text Domain: gsconnector
@@ -15,8 +15,8 @@ if (!defined('ABSPATH')) {
 }
 
 // Declare some global constants
-define('GS_CONNECTOR_VERSION', '5.0.15');
-define('GS_CONNECTOR_DB_VERSION', '5.0.15');
+define('GS_CONNECTOR_VERSION', '5.0.16');
+define('GS_CONNECTOR_DB_VERSION', '5.0.16');
 define('GS_CONNECTOR_ROOT', dirname(__FILE__));
 define('GS_CONNECTOR_URL', plugins_url('/', __FILE__));
 define('GS_CONNECTOR_BASE_FILE', basename(dirname(__FILE__)) . '/google-sheet-connector.php');
@@ -290,7 +290,7 @@ class Gs_Connector_Free_Init {
 <div class="gs-form">
     <div class="gs-parts">
         <div class="gs-card" id="googlesheet">
-            <h2 class="title"><?php echo esc_html(__('Contact Form 7 - Google Sheet Integration', 'gsconnector')); ?></h2>
+            <h2 class="title"><?php echo esc_html(__('CF7 - Google Sheet Integration', 'gsconnector')); ?></h2>
             <hr  />
 
             <div class="inside">
@@ -350,7 +350,7 @@ class Gs_Connector_Free_Init {
                      <?php if ($cf7gsc_code!="") { ?>
                  
                     <input type="button" name="save-gs-code" id="save-gs-code"
-                        value="<?php _e('Save', 'gsconnector'); ?>" class="button button-primary" />
+                        value="<?php _e('Click here to Save Authentication Code', 'gsconnector'); ?>" class="button button-primary blinking-button-wc" />
                     <?php } ?>
                     <span class="loading-sign">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
                 
@@ -439,7 +439,10 @@ class Gs_Connector_Free_Init {
          
     </div>
     <!-- display content error logs -->
-    <div class="system-error-cf7free-logs" style="display:none;">
+    <?php /*?><div class="system-error-cf7free-logs" style="display:none;">
+		
+		  <button id="copy-logs-btn" onclick="copyLogs()">Copy Logs</button>
+		
        <div class="display-cf7free-logs">
             <?php
             $existDebugFile = get_option('gs_debug_log_file');
@@ -461,11 +464,68 @@ class Gs_Connector_Free_Init {
             
              ?>
         </div>
-      </div>
+      </div><?php */?>
+	
+	
+	 <!-- display content error logs -->
+      <div class="system-error-cf7free-logs card" style="display:none;">
+		  <button id="copy-logs-btn" onclick="copyLogs()">Copy Logs</button>
+       <div class="display-cf7free-logs">
+    <?php
+		    echo '';
+    // Fetch the debug log file without checking the condition
+    $cf7existDebugFile = get_option('gs_debug_log_file');
+    $displaycf7proLogs = !empty($cf7existDebugFile) && file_exists($cf7existDebugFile)
+                         ? nl2br(file_get_contents($cf7existDebugFile))
+                         : __('No log file exists as no errors are generated', 'gsconnector');
+
+    // Display the logs and copy button
+    echo '<pre id="cf7pro-log-content">' . __($displaycf7proLogs, 'gsconnector') . '</pre>';
+   
+    ?>
+</div>
+
+      </div><br>
+<br>
+<script>
+function copyLogs() {
+    const logContent = document.getElementById('cf7free-log-content').innerText;
+    const tempTextArea = document.createElement('textarea');
+    tempTextArea.value = logContent;
+    document.body.appendChild(tempTextArea);
+    tempTextArea.select();
+    document.execCommand('copy');
+    document.body.removeChild(tempTextArea);
+
+    // Display success message
+    alert('Logs copied to clipboard!');
+}
+</script>
+	
+	
+	
+	
+	
     <div>
         
     </div>
 </div>
+
+
+<script>
+function copyLogs() {
+    const logContent = document.getElementById('cf7pro-log-content').innerText;
+    const tempTextArea = document.createElement('textarea');
+    tempTextArea.value = logContent;
+    document.body.appendChild(tempTextArea);
+    tempTextArea.select();
+    document.execCommand('copy');
+    document.body.removeChild(tempTextArea);
+
+    // Display success message
+    alert('Logs copied to clipboard!');
+}
+</script>
 
 
 <div class="plugin-features">

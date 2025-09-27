@@ -132,25 +132,44 @@ jQuery(document).ready(function () {
      * Display Error logs
      */
     jQuery(document).on('click', '.closeView', function () {
-            jQuery('.closeView').text("View").removeClass('closeView');
-            jQuery('button').addClass('gsc-cf7free-logs');
-            jQuery('.system-error-cf7free-logs').toggle();
+    jQuery('.closeView').text("View").removeClass('closeView');
+    jQuery('button').addClass('gsc-cf7free-logs');
+    jQuery('.system-error-cf7free-logs').hide(); // Corrected from toggle to hide
+});
+
+jQuery(document).on('click', '.gsc-cf7free-logs', function () {
+    jQuery('.gsc-cf7free-logs').text("Close").addClass('closeView'); // Changed from .gsc-cf7pro-logs to .gsc-cf7free-logs
+    jQuery('button').removeClass('gsc-cf7free-logs');
+    jQuery('.system-error-cf7free-logs').show(); // Corrected from toggle to show
+});
+
+jQuery(document).ready(function ($) {
+    // Hide .system-error-cf7free-logs initially
+    $('.system-error-cf7free-logs').hide();
+
+    // Prevent system-error-cf7free-logs from toggling when clicking the div itself
+    $('.system-error-cf7free-logs').on('click', function (e) {
+        e.stopPropagation(); // Prevents the click event from propagating further
     });
-     jQuery(document).on('click', '.gsc-cf7free-logs', function () {
-            jQuery('.gsc-cf7free-logs').text("Close").addClass('closeView');
-            jQuery('button').removeClass('gsc-cf7free-logs');
-            jQuery('.system-error-cf7free-logs').toggle();
-        
+});
+
+
+
+
+    // Check if the message has already been hidden by looking in localStorage
+    if (localStorage.getItem('googleDriveMsgHidden') === 'true') {
+        jQuery('#google-drive-msg').hide(); // Hide the message if it's already hidden
+    }
+
+    // On button click, hide the #google-drive-msg div and store the hidden state in localStorage
+    jQuery('.button_cf7formgsc').on('click', function() {
+        jQuery('#google-drive-msg').hide(); // Hide the message
+        localStorage.setItem('googleDriveMsgHidden', 'true'); // Save the hidden state in localStorage
     });
-    jQuery(document).ready(function($) {
-        // Hide .cf7-system-Error-logs initially
-        $('.system-error-cf7free-logs').hide();
 
-        // Toggle visibility when clicking .cf7-system-Error-logs element
-        $('.system-error-cf7free-logs').on('click', function() {
-            $(this).toggle();
-        });
-   });
-
-
+    // On #deactivate-log click, show the #google-drive-msg div and clear localStorage
+    jQuery('#deactivate-log').on('click', function() {
+        jQuery('#google-drive-msg').show(); // Show the message
+        localStorage.removeItem('googleDriveMsgHidden'); // Remove the hidden state from localStorage
+    });
 });

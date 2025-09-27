@@ -392,44 +392,56 @@ if ( defined( 'SAVEQUERIES' ) && SAVEQUERIES  ) {
 
 <script>
   function copySystemInfo() {
-      const systemInfoContainer = document.querySelector('.info-container');
-      const systemInfoElements = systemInfoContainer.querySelectorAll('.info-content h3, .info-content td');
-      let systemInfoText = '';
-      let currentRow = '';
+    const systemInfoContainer = document.querySelector('.info-container');
+    const systemInfoElements = systemInfoContainer.querySelectorAll('.info-content h3, .info-content td');
+    let systemInfoText = '';
+    let currentRow = '';
 
-      systemInfoElements.forEach((element) => {
-          if (element.innerText) {
-              const tagName = element.tagName.toLowerCase();
-              if (tagName === 'h3') {
-                  if (currentRow !== '') {
-                      systemInfoText += currentRow + '\n\n'; // Add two newline characters to separate content sections
-                  }
-                  systemInfoText += `${element.innerText}\n`;
-                  currentRow = '';
-              } else if (tagName === 'td') {
-                  currentRow += `${element.innerText}\t`; // Use tab as a separator
-              }
-          }
-      });
+    systemInfoElements.forEach((element) => {
+        if (element.innerText) {
+            const tagName = element.tagName.toLowerCase();
 
-      systemInfoText += currentRow; // Add the current row to the final text
+            // Handle section headers (h3 tags)
+            if (tagName === 'h3') {
+                if (currentRow !== '') {
+                    systemInfoText += currentRow.trim() + '\n\n'; // Add two newlines between sections
+                }
+                systemInfoText += `**${element.innerText}**\n\n`; // Make h3 bold and add extra space after it
+                currentRow = '';
+            }
 
-      // Copy the formatted text to the clipboard
-      navigator.clipboard.writeText(systemInfoText.trim())
-          .then(() => {
-              const messageElement = document.createElement('div');
-              messageElement.textContent = 'System info copied!';
-              messageElement.classList.add('copy-success-message');
-              document.body.appendChild(messageElement);
+            // Handle table data (td tags)
+            else if (tagName === 'td') {
+                const labelElement = element.previousElementSibling;
 
-              setTimeout(() => {
-                  messageElement.remove();
-              }, 3000);
-          })
-          .catch((error) => {
-              console.error('Unable to copy system info:', error);
-          });
-  }
+                // Check if label element exists and has text
+                if (labelElement && labelElement.innerText) {
+                    let label = labelElement.innerText.trim(); // Keep the label as is (no underscores)
+                    currentRow += `${label}: ${element.innerText.trim()}\n`; // Format the row as key-value pair
+                }
+            }
+        }
+    });
+
+    // Add the last row to the final text
+    systemInfoText += currentRow.trim();
+
+    // Copy the formatted text to the clipboard
+    navigator.clipboard.writeText(systemInfoText.trim())
+        .then(() => {
+            const messageElement = document.createElement('div');
+            messageElement.textContent = 'System info copied!';
+            messageElement.classList.add('copy-success-message');
+            document.body.appendChild(messageElement);
+
+            setTimeout(() => {
+                messageElement.remove();
+            }, 3000);
+        })
+        .catch((error) => {
+            console.error('Unable to copy system info:', error);
+        });
+}
 
 
 
