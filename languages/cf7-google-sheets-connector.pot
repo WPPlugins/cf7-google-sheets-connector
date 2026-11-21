@@ -1,0 +1,3796 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: GSheetConnector for CF7\n"
+"POT-Creation-Date: 2026-11-21 16:34+0530\n"
+"PO-Revision-Date: 2025-11-01 15:44+0530\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Generator: Poedit 3.9\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: google-sheet-connector.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: "
+"__;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.min.js\n"
+"X-Poedit-SearchPathExcluded-1: lib/vendor\n"
+
+#: google-sheet-connector.php:67
+msgid "Idle while CF7 Google Sheet Connector PRO is active."
+msgstr ""
+
+#: google-sheet-connector.php:307 includes/pages/google-sheet-settings.php:410
+msgid "Settings"
+msgstr ""
+
+#: google-sheet-connector.php:1087
+msgid "View Documentation"
+msgstr ""
+
+#: google-sheet-connector.php:1087 includes/pages/admin-footer.php:108
+msgid "Docs"
+msgstr ""
+
+#: google-sheet-connector.php:1088
+msgid "Get Support"
+msgstr ""
+
+#: google-sheet-connector.php:1088 includes/pages/admin-footer.php:128
+msgid "Support"
+msgstr ""
+
+#: google-sheet-connector.php:1194
+msgid ""
+"Google Sheet Connector Add-on requires Contact Form 7 plugin to be installed "
+"and activated."
+msgstr ""
+
+#: google-sheet-connector.php:1216 google-sheet-connector.php:1217
+#: includes/class-gs-service.php:2384 includes/pages/gs-integration.php:173
+msgid "Google Sheets"
+msgstr ""
+
+#: google-sheet-connector.php:1232
+msgid "You are not allowed to access this page."
+msgstr ""
+
+#: google-sheet-connector.php:1472 includes/pages/gs-entries-dashboard.php:145
+msgid "ID"
+msgstr ""
+
+#: google-sheet-connector.php:1473 includes/class-gsc-error-logs.php:242
+#: includes/pages/gs-entries-dashboard.php:146
+msgid "Date"
+msgstr ""
+
+#: google-sheet-connector.php:1474 includes/class-gs-service.php:1425
+#: includes/pages/multisheet-sheets-connection.php:173
+#: includes/pages/multisheet-sheets-connection.php:447
+msgid "Form Name"
+msgstr ""
+
+#: google-sheet-connector.php:1475
+#: includes/pages/class-gs-cf7db-formEntryList.php:177
+#: includes/pages/gs-entries-dashboard.php:148
+#: includes/pages/multisheet-sheets-connection.php:205
+msgid "Status"
+msgstr ""
+
+#: google-sheet-connector.php:1476
+#: includes/pages/class-gs-cf7db-formEntryList.php:219
+#: includes/pages/gs-entries-dashboard.php:149
+#: includes/pages/multisheet-sheets-connection.php:189
+msgid "Actions"
+msgstr ""
+
+#: google-sheet-connector.php:1477 includes/pages/gs-cf7db.php:545
+#: includes/pages/gs-cf7db.php:550
+msgid "Loading…"
+msgstr ""
+
+#: google-sheet-connector.php:1478
+msgid "Unable to load entries."
+msgstr ""
+
+#: google-sheet-connector.php:1479
+msgid "Delete the selected entries? This cannot be undone."
+msgstr ""
+
+#: google-sheet-connector.php:1480
+#: includes/pages/class-gs-cf7db-formEntryList.php:380
+msgid "Select All"
+msgstr ""
+
+#: google-sheet-connector.php:1927 includes/class-gs-service.php:3122
+#: includes/pages/dashboard.php:591
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: google-sheet-connector.php:1965
+msgid "Contact Form 7 - GSheetConnector"
+msgstr ""
+
+#: includes/class-gs-service.php:182 includes/class-gs-service.php:264
+#: includes/class-gs-service.php:565 includes/class-gs-service.php:1090
+#: includes/class-gs-service.php:1149 includes/class-gs-service.php:6139
+#: includes/class-gs-service.php:6378 includes/class-gs-service.php:6422
+#: includes/class-gs-service.php:6544 includes/class-gsc-error-logs.php:439
+msgid "Permission denied."
+msgstr ""
+
+#: includes/class-gs-service.php:194
+msgid "Invalid form ID."
+msgstr ""
+
+#: includes/class-gs-service.php:204
+msgid "Contact Form 7 form not found."
+msgstr ""
+
+#: includes/class-gs-service.php:272
+msgid "Invalid form."
+msgstr ""
+
+#: includes/class-gs-service.php:278
+msgid "Form not found."
+msgstr ""
+
+#: includes/class-gs-service.php:385
+msgid "Imported Feed"
+msgstr ""
+
+#: includes/class-gs-service.php:569
+msgid "Contact Form 7 is not active."
+msgstr ""
+
+#: includes/class-gs-service.php:577
+msgid "That file is not a valid form export."
+msgstr ""
+
+#: includes/class-gs-service.php:585
+msgid "Imported Form"
+msgstr ""
+
+#: includes/class-gs-service.php:599
+msgid "Could not save the imported form."
+msgstr ""
+
+#: includes/class-gs-service.php:610
+msgid ""
+"Form and its Google Sheets Connector settings were imported successfully."
+msgstr ""
+
+#: includes/class-gs-service.php:611
+msgid "Form imported successfully."
+msgstr ""
+
+#: includes/class-gs-service.php:624
+#, php-format
+msgid "%d saved entry in the file was not imported."
+msgid_plural "%d saved entries in the file were not imported."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-gs-service.php:648 includes/pages/gs-privacy-gdpr.php:57
+msgid ""
+"Your form submission will be securely sent to and stored in Google Sheets to "
+"help us process your request and respond to your inquiry."
+msgstr ""
+
+#: includes/class-gs-service.php:934 includes/pages/gs-privacy-gdpr.php:156
+msgid "Powered by"
+msgstr ""
+
+#: includes/class-gs-service.php:1046 includes/pages/gs-privacy-gdpr.php:31
+msgid "Privacy Policy"
+msgstr ""
+
+#: includes/class-gs-service.php:1049 includes/pages/gs-privacy-gdpr.php:34
+msgid "GSheetConnector Privacy Policy"
+msgstr ""
+
+#: includes/class-gs-service.php:1051 includes/pages/gs-privacy-gdpr.php:36
+msgid "Contact Form Submissions and Google Sheets Integration"
+msgstr ""
+
+#: includes/class-gs-service.php:1052 includes/pages/gs-privacy-gdpr.php:37
+msgid ""
+"When you submit an inquiry through our website's contact forms, we collect "
+"the personal information you provide, such as your name, email address, "
+"phone number, and message details, for the purpose of processing your "
+"submission, responding to your inquiry, and providing relevant support."
+msgstr ""
+
+#: includes/class-gs-service.php:1054 includes/pages/gs-privacy-gdpr.php:39
+msgid "Use of Third-Party Services"
+msgstr ""
+
+#: includes/class-gs-service.php:1055 includes/pages/gs-privacy-gdpr.php:40
+msgid ""
+"To manage and process form submissions, we may use the following third-party "
+"services:"
+msgstr ""
+
+#: includes/class-gs-service.php:1057 includes/pages/gs-privacy-gdpr.php:42
+msgid "Google Sheets (Google LLC):"
+msgstr ""
+
+#: includes/class-gs-service.php:1058 includes/pages/gs-privacy-gdpr.php:43
+msgid ""
+"When a form is connected to Google Sheets, the submitted information may be "
+"transmitted to and stored in the connected Google spreadsheet. This allows "
+"us to organize submissions, manage inquiries, and follow up on requests. "
+"Google's handling of personal information is described in its"
+msgstr ""
+
+#: includes/class-gs-service.php:1060 includes/pages/gs-privacy-gdpr.php:45
+msgid "GSheetConnector:"
+msgstr ""
+
+#: includes/class-gs-service.php:1061 includes/pages/gs-privacy-gdpr.php:46
+msgid ""
+"We use GSheetConnector to integrate supported website forms with Google "
+"Sheets. The integration facilitates the transfer of form submission data "
+"between the website and the connected Google services. For more information "
+"about GSheetConnector's data handling practices, please review the"
+msgstr ""
+
+#: includes/class-gs-service.php:1065 includes/pages/gs-privacy-gdpr.php:50
+msgid "Data Sharing and Retention"
+msgstr ""
+
+#: includes/class-gs-service.php:1066 includes/pages/gs-privacy-gdpr.php:51
+msgid ""
+"We do not sell personal information collected through our contact forms. "
+"Access to submitted information is limited to authorized personnel and "
+"service providers as necessary for the purposes described in this policy."
+msgstr ""
+
+#: includes/class-gs-service.php:1067 includes/pages/gs-privacy-gdpr.php:52
+msgid ""
+"We retain personal information only for as long as reasonably necessary to "
+"fulfill the purpose for which it was collected, provide support, maintain "
+"relevant records, or comply with applicable legal obligations. When the "
+"information is no longer required, we take appropriate steps to delete it, "
+"subject to applicable retention requirements."
+msgstr ""
+
+#: includes/class-gs-service.php:1069 includes/pages/gs-privacy-gdpr.php:54
+msgid "Your Privacy Rights"
+msgstr ""
+
+#: includes/class-gs-service.php:1070 includes/pages/gs-privacy-gdpr.php:55
+msgid ""
+"Depending on your location and applicable data protection laws, you may have "
+"the right to request access to, correction of, or deletion of your personal "
+"information, or to object to or restrict certain processing activities. To "
+"exercise applicable rights or ask questions about how your information is "
+"handled, please contact us using the contact details provided on this "
+"website."
+msgstr ""
+
+#: includes/class-gs-service.php:1134
+msgid "Privacy, GDPR & Branding settings saved successfully."
+msgstr ""
+
+#: includes/class-gs-service.php:1165
+msgid "Failed to clear logs."
+msgstr ""
+
+#: includes/class-gs-service.php:1172
+msgid "Logs cleared successfully."
+msgstr ""
+
+#: includes/class-gs-service.php:1200 includes/class-gs-service.php:1211
+msgid "Your uploaded JSON key is invalid."
+msgstr ""
+
+#: includes/class-gs-service.php:1215
+msgid "Invalid JSON: file is not a service_account type."
+msgstr ""
+
+#: includes/class-gs-service.php:1237 includes/class-gs-service.php:1313
+#: includes/class-gs-service.php:2197
+msgid "Permission denied"
+msgstr ""
+
+#: includes/class-gs-service.php:1254
+msgid "Invalid JSON format"
+msgstr ""
+
+#: includes/class-gs-service.php:1426
+#: includes/pages/multisheet-sheets-connection.php:105
+#: includes/pages/multisheet-sheets-connection.php:165
+#: includes/pages/multisheet-sheets-connection.php:423
+msgid "Feed Name"
+msgstr ""
+
+#: includes/class-gs-service.php:1427
+msgid "Sheet URL"
+msgstr ""
+
+#: includes/class-gs-service.php:1434
+msgid "No Contact Form 7 feeds found."
+msgstr ""
+
+#: includes/class-gs-service.php:1476
+msgid "Not connected"
+msgstr ""
+
+#: includes/class-gs-service.php:1587 includes/class-gs-service.php:3162
+msgid "Authenticated Using Existing Method"
+msgstr ""
+
+#: includes/class-gs-service.php:1590
+msgid "Authenticated Using Service Account"
+msgstr ""
+
+#: includes/class-gs-service.php:1768
+msgid "Active plugins"
+msgstr ""
+
+#: includes/class-gs-service.php:1889
+msgid ".htaccess Rules"
+msgstr ""
+
+#: includes/class-gs-service.php:2030
+msgid "The main WordPress directory"
+msgstr ""
+
+#: includes/class-gs-service.php:2037
+msgid "The wp-content directory"
+msgstr ""
+
+#: includes/class-gs-service.php:2044
+msgid "The uploads directory"
+msgstr ""
+
+#: includes/class-gs-service.php:2051
+msgid "The plugins directory"
+msgstr ""
+
+#: includes/class-gs-service.php:2058
+msgid "The themes directory"
+msgstr ""
+
+#: includes/class-gs-service.php:2215
+msgid "Access code can't be blank."
+msgstr ""
+
+#: includes/class-gs-service.php:2251
+msgid ""
+"Google did not accept this authorization. Please click \"Sign in with "
+"Google\" and try connecting again. If the problem continues, check the Error "
+"Logs below for details."
+msgstr ""
+
+#: includes/class-gs-service.php:2317 includes/class-gs-service.php:2326
+msgid "Filesystem access is unavailable on this site."
+msgstr ""
+
+#: includes/class-gs-service.php:2373
+#: includes/pages/google-sheet-settings.php:73
+msgid "Existing"
+msgstr ""
+
+#: includes/class-gs-service.php:2377
+#: includes/pages/google-sheet-settings.php:81
+msgid "Service"
+msgstr ""
+
+#: includes/class-gs-service.php:3102
+msgid "Automatic sheet configuration"
+msgstr ""
+
+#: includes/class-gs-service.php:3104
+msgid "Smart field mapping"
+msgstr ""
+
+#: includes/class-gs-service.php:3106
+msgid "Conditional logic support"
+msgstr ""
+
+#: includes/class-gs-service.php:3108
+msgid "Header and row customization"
+msgstr ""
+
+#: includes/class-gs-service.php:3110
+msgid "Advanced mail tags"
+msgstr ""
+
+#: includes/class-gs-service.php:3112
+msgid "Real-time submission sync"
+msgstr ""
+
+#: includes/class-gs-service.php:3114
+msgid "Spreadsheet download option"
+msgstr ""
+
+#: includes/class-gs-service.php:3179
+msgid "Service account"
+msgstr ""
+
+#: includes/class-gs-service.php:3201
+msgid "Existing Client / Secret Key (Auto Setup)."
+msgstr ""
+
+#: includes/class-gs-service.php:3232 includes/class-gs-service.php:3301
+msgid "Google Sheets Setup Required"
+msgstr ""
+
+#: includes/class-gs-service.php:3234 includes/class-gs-service.php:3303
+msgid "your selected Method is : "
+msgstr ""
+
+#: includes/class-gs-service.php:3236
+msgid ""
+"To start sending form entries to Google Sheets, please connect your Google "
+"account first."
+msgstr ""
+
+#: includes/class-gs-service.php:3240
+msgid "✔ Click on the Sign in with Google button"
+msgstr ""
+
+#: includes/class-gs-service.php:3242
+msgid "✔ Log in using your Google account"
+msgstr ""
+
+#: includes/class-gs-service.php:3244
+msgid "✔ Select the Google account where your Sheets are stored"
+msgstr ""
+
+#: includes/class-gs-service.php:3246
+msgid "✔ Grant access to: Google Drive & Google Sheets"
+msgstr ""
+
+#: includes/class-gs-service.php:3248
+msgid "✔ Save the authentication code if prompted"
+msgstr ""
+
+#: includes/class-gs-service.php:3254 includes/class-gs-service.php:3327
+msgid "Go to Integration Setup"
+msgstr ""
+
+#: includes/class-gs-service.php:3272
+msgid "Service Account (Recommended)."
+msgstr ""
+
+#: includes/class-gs-service.php:3305
+msgid "To connect Google Sheets using Service Account:"
+msgstr ""
+
+#: includes/class-gs-service.php:3309
+msgid "✔ Go to Google Cloud Console"
+msgstr ""
+
+#: includes/class-gs-service.php:3311
+msgid "✔ Create or select a project"
+msgstr ""
+
+#: includes/class-gs-service.php:3313
+msgid "✔ Enable Google Sheets & Drive APIs"
+msgstr ""
+
+#: includes/class-gs-service.php:3315
+msgid "✔ Create a Service Account"
+msgstr ""
+
+#: includes/class-gs-service.php:3317
+msgid "✔ Generate and download the JSON key"
+msgstr ""
+
+#: includes/class-gs-service.php:3319
+msgid "✔ Upload the JSON file here"
+msgstr ""
+
+#: includes/class-gs-service.php:3321
+msgid "✔ Share your Google Sheet with the Service Account email"
+msgstr ""
+
+#: includes/class-gs-service.php:3432
+msgid "Single Sheet Connection"
+msgstr ""
+
+#: includes/class-gs-service.php:3442
+msgid "Multi Sheet Connection"
+msgstr ""
+
+#: includes/class-gs-service.php:3444 includes/class-gs-service.php:4172
+#: includes/class-gs-service.php:4238 includes/class-gs-service.php:4308
+#: includes/class-gs-service.php:4454
+#: includes/pages/extensions/extensions.php:506
+#: includes/pages/extensions/extensions.php:663
+#: includes/pages/extensions/extensions.php:707
+#: includes/pages/extensions/extensions.php:858
+#: includes/pages/gs-field-list.php:8
+#: includes/pages/multisheet-sheets-connection.php:35
+#: includes/pages/multisheet-sheets-connection.php:368
+#: includes/pages/multisheet-sheets-connection.php:519
+#: includes/pages/multisheet-sheets-connection.php:594
+#: includes/pages/multisheet-sheets-connection.php:1086
+#: includes/pages/multisheet-sheets-connection.php:1213
+#: includes/pages/multisheet-sheets-connection.php:1440
+msgid "Pro"
+msgstr ""
+
+#: includes/class-gs-service.php:3459 includes/pages/dashboard.php:57
+#: includes/pages/gs-integration.php:105
+msgid "Google Account Connection"
+msgstr ""
+
+#. translators: %s: email address of the connected Google account.
+#: includes/class-gs-service.php:3478 includes/pages/dashboard.php:75
+#: includes/pages/gs-integration.php:269
+#, php-format
+msgid "Connected Email Account: %s"
+msgstr ""
+
+#: includes/class-gs-service.php:3496 includes/pages/dashboard.php:93
+msgid " Connected"
+msgstr ""
+
+#: includes/class-gs-service.php:3515
+msgid "Manual Google Sheets Configuration"
+msgstr ""
+
+#: includes/class-gs-service.php:3519
+msgid "Connect your Google Sheet by entering the required sheet information."
+msgstr ""
+
+#: includes/class-gs-service.php:3527 includes/class-gs-service.php:4184
+#: includes/pages/multisheet-sheets-connection.php:631
+msgid "Google Spreadsheet Name"
+msgstr ""
+
+#: includes/class-gs-service.php:3531
+#: includes/pages/multisheet-sheets-connection.php:852
+msgid ""
+"Enter the exact name of your Google Spreadsheet (as shown in Google Sheets)."
+msgstr ""
+
+#: includes/class-gs-service.php:3547 includes/class-gs-service.php:3579
+#: includes/class-gs-service.php:3613 includes/class-gs-service.php:3647
+#: includes/pages/multisheet-sheets-connection.php:117
+#: includes/pages/multisheet-sheets-connection.php:659
+#: includes/pages/multisheet-sheets-connection.php:699
+msgid "Please fill out this field"
+msgstr ""
+
+#: includes/class-gs-service.php:3559
+msgid "Google Spreadsheet ID"
+msgstr ""
+
+#: includes/class-gs-service.php:3563
+msgid "Paste the Spreadsheet ID from your Google Sheet URL. (Example: "
+msgstr ""
+
+#: includes/class-gs-service.php:3593 includes/class-gs-service.php:4210
+#: includes/pages/multisheet-sheets-connection.php:681
+msgid "Google Spreadsheet Tab Name"
+msgstr ""
+
+#: includes/class-gs-service.php:3597
+#: includes/pages/multisheet-sheets-connection.php:960
+msgid ""
+"Enter the exact sheet tab name (e.g., Sheet1) from the bottom of your Google "
+"Spreadsheet."
+msgstr ""
+
+#: includes/class-gs-service.php:3625
+msgid "Google Spreadsheet Tab ID"
+msgstr ""
+
+#: includes/class-gs-service.php:3629
+#: includes/pages/multisheet-sheets-connection.php:1014
+msgid "Get the Tab ID from your sheet URL after gid=."
+msgstr ""
+
+#: includes/class-gs-service.php:3668
+msgid "View Spreadsheet"
+msgstr ""
+
+#: includes/class-gs-service.php:3761
+msgid "Google Sheets Connection"
+msgstr ""
+
+#: includes/class-gs-service.php:3773
+msgid ""
+"Your Google Spreadsheet is securely connected and ready to receive form "
+"submissions in real time."
+msgstr ""
+
+#: includes/class-gs-service.php:3791
+msgid "Connected Successfully"
+msgstr ""
+
+#: includes/class-gs-service.php:3805
+msgid "Green status means the spreadsheet access is configured correctly."
+msgstr ""
+
+#: includes/class-gs-service.php:3811
+msgid "Red status means permission is missing. Please grant editor access."
+msgstr ""
+
+#: includes/class-gs-service.php:3829
+msgid "Sharing Required"
+msgstr ""
+
+#: includes/class-gs-service.php:3837
+msgid ""
+"Please share your Google Spreadsheet with the following service account to "
+"enable automatic syncing."
+msgstr ""
+
+#: includes/class-gs-service.php:3845
+msgid ""
+"After sharing the spreadsheet, refresh the page to view the updated sharing "
+"status."
+msgstr ""
+
+#: includes/class-gs-service.php:3869
+msgid "Copy"
+msgstr ""
+
+#: includes/class-gs-service.php:3877
+msgid "Copied successfully!"
+msgstr ""
+
+#: includes/class-gs-service.php:3889
+msgid "Green email indicates the spreadsheet is shared successfully."
+msgstr ""
+
+#: includes/class-gs-service.php:3895
+msgid "Red email indicates access is missing. Please grant permission."
+msgstr ""
+
+#: includes/class-gs-service.php:3933
+msgid "Unlock Advanced Features with Form Feeds"
+msgstr ""
+
+#: includes/class-gs-service.php:3941 includes/pages/gs-role-settings.php:21
+msgid "Advanced options are available in PRO"
+msgstr ""
+
+#: includes/class-gs-service.php:3949
+msgid "Get Advanced Features"
+msgstr ""
+
+#: includes/class-gs-service.php:3985 includes/class-gs-service.php:4170
+#: includes/pages/multisheet-sheets-connection.php:590
+msgid "Automatic Google Sheets Configuration"
+msgstr ""
+
+#: includes/class-gs-service.php:3997
+msgid "Auto fetch Google Sheets list"
+msgstr ""
+
+#: includes/class-gs-service.php:3999
+msgid "Auto detect sheet tabs"
+msgstr ""
+
+#: includes/class-gs-service.php:4001
+msgid "One-click configuration"
+msgstr ""
+
+#: includes/class-gs-service.php:4003
+msgid "Real-time entry sync"
+msgstr ""
+
+#: includes/class-gs-service.php:4019
+#: includes/pages/multisheet-sheets-connection.php:1082
+msgid "Select Fields to Sync"
+msgstr ""
+
+#: includes/class-gs-service.php:4031
+msgid "Drag & drop field reordering"
+msgstr ""
+
+#: includes/class-gs-service.php:4033
+msgid "Rename column headers"
+msgstr ""
+
+#: includes/class-gs-service.php:4035
+msgid "Select specific fields to sync"
+msgstr ""
+
+#: includes/class-gs-service.php:4051 includes/class-gs-service.php:4306
+#: includes/class-gs-service.php:5975
+#: includes/pages/multisheet-sheets-connection.php:1209
+msgid "Conditional Logic"
+msgstr ""
+
+#: includes/class-gs-service.php:4063
+msgid "Apply rules based on form values"
+msgstr ""
+
+#: includes/class-gs-service.php:4065
+msgid "Sync data only when conditions match"
+msgstr ""
+
+#: includes/class-gs-service.php:4067
+msgid "Filter unwanted or incomplete entries"
+msgstr ""
+
+#: includes/class-gs-service.php:4069
+msgid "Create dynamic workflows automatically"
+msgstr ""
+
+#: includes/class-gs-service.php:4071
+msgid "Map data conditionally to sheet columns"
+msgstr ""
+
+#: includes/class-gs-service.php:4073
+msgid "Support multiple conditions (AND / OR)"
+msgstr ""
+
+#: includes/class-gs-service.php:4075
+msgid "Improve accuracy and reduce extra data"
+msgstr ""
+
+#: includes/class-gs-service.php:4091 includes/class-gs-service.php:4454
+#: includes/pages/multisheet-sheets-connection.php:1440
+msgid "Header Settings"
+msgstr ""
+
+#: includes/class-gs-service.php:4103
+msgid "Freeze header row"
+msgstr ""
+
+#: includes/class-gs-service.php:4105
+msgid "Custom font styling"
+msgstr ""
+
+#: includes/class-gs-service.php:4107
+msgid "Header & row color control"
+msgstr ""
+
+#: includes/class-gs-service.php:4109
+msgid "Sort by any column"
+msgstr ""
+
+#: includes/class-gs-service.php:4111
+msgid "Download spreadsheet as file"
+msgstr ""
+
+#: includes/class-gs-service.php:4126
+msgid "Show Features ▼"
+msgstr ""
+
+#: includes/class-gs-service.php:4134
+msgid "Hide Features ▲"
+msgstr ""
+
+#: includes/class-gs-service.php:4176
+msgid ""
+"Automatic configure your Google Sheet and start syncing form submissions in "
+"real time."
+msgstr ""
+
+#: includes/class-gs-service.php:4190 includes/class-gs-service.php:4216
+#: includes/pages/multisheet-sheets-connection.php:647
+msgid "Select"
+msgstr ""
+
+#: includes/class-gs-service.php:4194
+msgid "Create New"
+msgstr ""
+
+#: includes/class-gs-service.php:4240
+#: includes/pages/multisheet-sheets-connection.php:1099
+msgid ""
+"Enable the fields you want to send to Google Sheets and rename columns if "
+"needed."
+msgstr ""
+
+#: includes/class-gs-service.php:4250
+#: includes/pages/multisheet-sheets-connection.php:1123
+msgid "Field List"
+msgstr ""
+
+#: includes/class-gs-service.php:4258
+#: includes/pages/class-gs-cf7db-formEntryDetails.php:205
+#: includes/pages/multisheet-sheets-connection.php:1139
+msgid "Special Mail Tags"
+msgstr ""
+
+#: includes/class-gs-service.php:4264
+#: includes/pages/multisheet-sheets-connection.php:1155
+msgid "Custom Mail Tags"
+msgstr ""
+
+#: includes/class-gs-service.php:4314
+#: includes/pages/multisheet-sheets-connection.php:1224
+msgid ""
+"Control how and when your form data is sent to Google Sheets using powerful "
+"conditional rules. Automatic filter, route, and manage submissions based on "
+"user input."
+msgstr ""
+
+#: includes/class-gs-service.php:4338
+#: includes/pages/multisheet-sheets-connection.php:1248
+msgid "Process this feed if"
+msgstr ""
+
+#: includes/class-gs-service.php:4342
+#: includes/pages/extensions/extensions.php:785 includes/pages/gs-cf7db.php:367
+#: includes/pages/multisheet-sheets-connection.php:1262
+msgid "All"
+msgstr ""
+
+#: includes/class-gs-service.php:4344
+#: includes/pages/multisheet-sheets-connection.php:1270
+msgid "Any"
+msgstr ""
+
+#: includes/class-gs-service.php:4348
+#: includes/pages/multisheet-sheets-connection.php:1280
+msgid "of the following match:"
+msgstr ""
+
+#: includes/class-gs-service.php:4360
+#: includes/pages/multisheet-sheets-connection.php:1302
+msgid "your-name"
+msgstr ""
+
+#: includes/class-gs-service.php:4362
+#: includes/pages/multisheet-sheets-connection.php:1310
+msgid "your-email"
+msgstr ""
+
+#: includes/class-gs-service.php:4364
+#: includes/pages/multisheet-sheets-connection.php:1318
+msgid "your-subject"
+msgstr ""
+
+#: includes/class-gs-service.php:4366
+#: includes/pages/multisheet-sheets-connection.php:1326
+msgid "your-message"
+msgstr ""
+
+#: includes/class-gs-service.php:4374
+#: includes/pages/multisheet-sheets-connection.php:1344
+msgid "is"
+msgstr ""
+
+#: includes/class-gs-service.php:4376
+#: includes/pages/multisheet-sheets-connection.php:1350
+msgid "is not"
+msgstr ""
+
+#: includes/class-gs-service.php:4378
+#: includes/pages/multisheet-sheets-connection.php:1356
+msgid "greater than"
+msgstr ""
+
+#: includes/class-gs-service.php:4380
+#: includes/pages/multisheet-sheets-connection.php:1362
+msgid "less than"
+msgstr ""
+
+#: includes/class-gs-service.php:4382
+#: includes/pages/multisheet-sheets-connection.php:1368
+msgid "contains"
+msgstr ""
+
+#: includes/class-gs-service.php:4384
+#: includes/pages/multisheet-sheets-connection.php:1374
+msgid "starts with"
+msgstr ""
+
+#: includes/class-gs-service.php:4386
+#: includes/pages/multisheet-sheets-connection.php:1380
+msgid "ends with"
+msgstr ""
+
+#: includes/class-gs-service.php:4456
+#: includes/pages/multisheet-sheets-connection.php:1442
+msgid ""
+"Customize the appearance and behavior of your sheet headers and rows for "
+"better readability and organization."
+msgstr ""
+
+#: includes/class-gs-service.php:4464
+#: includes/pages/multisheet-sheets-connection.php:1450
+msgid "Header Behavior"
+msgstr ""
+
+#: includes/class-gs-service.php:4470
+#: includes/pages/multisheet-sheets-connection.php:1456
+msgid "Freeze Header"
+msgstr ""
+
+#: includes/class-gs-service.php:4490
+#: includes/pages/multisheet-sheets-connection.php:1476
+msgid "Sheet Sorting"
+msgstr ""
+
+#: includes/class-gs-service.php:4512
+#: includes/pages/multisheet-sheets-connection.php:1498
+msgid "Sort Column"
+msgstr ""
+
+#: includes/class-gs-service.php:4524
+#: includes/pages/multisheet-sheets-connection.php:1510
+msgid "Sort Order"
+msgstr ""
+
+#: includes/class-gs-service.php:4528
+#: includes/pages/multisheet-sheets-connection.php:1514
+msgid "Ascending"
+msgstr ""
+
+#: includes/class-gs-service.php:4530
+#: includes/pages/multisheet-sheets-connection.php:1516
+msgid "Descending"
+msgstr ""
+
+#: includes/class-gs-service.php:4544
+#: includes/pages/multisheet-sheets-connection.php:1530
+msgid "Header Style"
+msgstr ""
+
+#: includes/class-gs-service.php:4552
+#: includes/pages/multisheet-sheets-connection.php:1538
+msgid "Header Appearance"
+msgstr ""
+
+#: includes/class-gs-service.php:4572 includes/class-gs-service.php:4770
+#: includes/pages/multisheet-sheets-connection.php:1558
+#: includes/pages/multisheet-sheets-connection.php:1756
+msgid "Font Style"
+msgstr ""
+
+#: includes/class-gs-service.php:4578 includes/class-gs-service.php:4776
+#: includes/pages/multisheet-sheets-connection.php:1564
+#: includes/pages/multisheet-sheets-connection.php:1762
+msgid "Normal"
+msgstr ""
+
+#: includes/class-gs-service.php:4582 includes/class-gs-service.php:4782
+#: includes/pages/multisheet-sheets-connection.php:1568
+#: includes/pages/multisheet-sheets-connection.php:1768
+msgid "Italic"
+msgstr ""
+
+#: includes/class-gs-service.php:4584 includes/class-gs-service.php:4788
+#: includes/pages/multisheet-sheets-connection.php:1570
+#: includes/pages/multisheet-sheets-connection.php:1774
+msgid "Bold"
+msgstr ""
+
+#: includes/class-gs-service.php:4594 includes/class-gs-service.php:4802
+#: includes/pages/multisheet-sheets-connection.php:1580
+#: includes/pages/multisheet-sheets-connection.php:1788
+msgid "Font Size"
+msgstr ""
+
+#: includes/class-gs-service.php:4602 includes/class-gs-service.php:4810
+#: includes/pages/multisheet-sheets-connection.php:1588
+#: includes/pages/multisheet-sheets-connection.php:1796
+msgid "Select size"
+msgstr ""
+
+#: includes/class-gs-service.php:4604 includes/class-gs-service.php:4812
+#: includes/pages/multisheet-sheets-connection.php:1590
+#: includes/pages/multisheet-sheets-connection.php:1798
+msgid "11"
+msgstr ""
+
+#: includes/class-gs-service.php:4606 includes/class-gs-service.php:4814
+#: includes/pages/multisheet-sheets-connection.php:1592
+#: includes/pages/multisheet-sheets-connection.php:1800
+msgid "12"
+msgstr ""
+
+#: includes/class-gs-service.php:4608 includes/class-gs-service.php:4816
+#: includes/pages/multisheet-sheets-connection.php:1594
+#: includes/pages/multisheet-sheets-connection.php:1802
+msgid "13"
+msgstr ""
+
+#: includes/class-gs-service.php:4610 includes/class-gs-service.php:4818
+#: includes/pages/multisheet-sheets-connection.php:1596
+#: includes/pages/multisheet-sheets-connection.php:1804
+msgid "14"
+msgstr ""
+
+#: includes/class-gs-service.php:4612 includes/class-gs-service.php:4820
+#: includes/pages/multisheet-sheets-connection.php:1598
+#: includes/pages/multisheet-sheets-connection.php:1806
+msgid "15"
+msgstr ""
+
+#: includes/class-gs-service.php:4624 includes/class-gs-service.php:4836
+#: includes/pages/multisheet-sheets-connection.php:1610
+#: includes/pages/multisheet-sheets-connection.php:1822
+msgid "Font Color"
+msgstr ""
+
+#: includes/class-gs-service.php:4648
+#: includes/pages/multisheet-sheets-connection.php:1634
+msgid "Row Style"
+msgstr ""
+
+#: includes/class-gs-service.php:4654
+#: includes/pages/multisheet-sheets-connection.php:1640
+msgid "Color Appearance"
+msgstr ""
+
+#: includes/class-gs-service.php:4682
+#: includes/pages/multisheet-sheets-connection.php:1668
+msgid "Header Background"
+msgstr ""
+
+#: includes/class-gs-service.php:4694
+#: includes/pages/multisheet-sheets-connection.php:1680
+msgid "Odd Row Color"
+msgstr ""
+
+#: includes/class-gs-service.php:4714
+#: includes/pages/multisheet-sheets-connection.php:1700
+msgid "Even Row Color"
+msgstr ""
+
+#: includes/class-gs-service.php:4746
+#: includes/pages/multisheet-sheets-connection.php:1732
+msgid "Row Appearance"
+msgstr ""
+
+#: includes/class-gs-service.php:4866
+#: includes/pages/multisheet-sheets-connection.php:1852
+msgid "Spreadsheet Download"
+msgstr ""
+
+#: includes/class-gs-service.php:4884
+#: includes/pages/multisheet-sheets-connection.php:1870
+msgid "Download"
+msgstr ""
+
+#: includes/class-gs-service.php:5528
+msgid "No special mail tags available."
+msgstr ""
+
+#: includes/class-gs-service.php:5791
+msgid ""
+"Map special mail tags with custom header name and save automatically to "
+"google sheet. "
+msgstr ""
+
+#: includes/class-gs-service.php:5939
+msgid "No custom mail tags available."
+msgstr ""
+
+#: includes/class-gs-service.php:5987
+msgid ""
+"The Enable Conditional Logic option in the field settings allows you to "
+"create rules to dynamically display or hide the submission to Google Sheet "
+"based on values."
+msgstr ""
+
+#. translators: %d: form ID
+#: includes/class-gs-service.php:6204
+#: includes/pages/gs-entries-dashboard.php:83
+#, php-format
+msgid "Form #%d"
+msgstr ""
+
+#: includes/class-gs-service.php:6247
+#: includes/pages/class-gs-cf7db-formEntryList.php:407
+msgid "No entries match the selected filters."
+msgstr ""
+
+#: includes/class-gs-service.php:6260 includes/class-gs-service.php:6303
+#: includes/pages/class-gs-cf7db-formEntryList.php:274
+#: includes/pages/class-gs-cf7db-formEntryList.php:472
+#: includes/pages/dashboard.php:489 includes/pages/dashboard.php:539
+#: includes/pages/gs-cf7db.php:328 includes/pages/gs-entries-dashboard.php:160
+#: includes/pages/gs-entries-dashboard.php:195
+msgid "Read"
+msgstr ""
+
+#: includes/class-gs-service.php:6260 includes/class-gs-service.php:6304
+#: includes/pages/class-gs-cf7db-formEntryList.php:275
+#: includes/pages/class-gs-cf7db-formEntryList.php:474
+#: includes/pages/dashboard.php:479 includes/pages/dashboard.php:540
+#: includes/pages/gs-cf7db.php:329 includes/pages/gs-entries-dashboard.php:160
+#: includes/pages/gs-entries-dashboard.php:196
+msgid "Unread"
+msgstr ""
+
+#: includes/class-gs-service.php:6278
+#: includes/pages/class-gs-cf7db-formEntryList.php:338
+#: includes/pages/gs-entries-dashboard.php:176
+msgid "View"
+msgstr ""
+
+#: includes/class-gs-service.php:6279
+#: includes/pages/class-gs-cf7db-formEntryList.php:341
+msgid "Send To SpreadSheet"
+msgstr ""
+
+#: includes/class-gs-service.php:6300
+#: includes/pages/class-gs-cf7db-formEntryList.php:1013
+msgid "Select bulk action"
+msgstr ""
+
+#: includes/class-gs-service.php:6302
+#: includes/pages/class-gs-cf7db-formEntryList.php:1021
+msgid "Bulk Actions"
+msgstr ""
+
+#: includes/class-gs-service.php:6305
+#: includes/pages/class-gs-cf7db-formEntryList.php:476
+msgid "Delete"
+msgstr ""
+
+#: includes/class-gs-service.php:6306
+#: includes/pages/class-gs-cf7db-formEntryList.php:479
+msgid "Spread Sheet"
+msgstr ""
+
+#: includes/class-gs-service.php:6308
+#: includes/pages/class-gs-cf7db-formEntryList.php:1052
+msgid "Apply"
+msgstr ""
+
+#: includes/class-gs-service.php:6309
+#: includes/pages/class-gs-cf7db-formEntryList.php:1068
+msgid "Export CSV"
+msgstr ""
+
+#: includes/class-gs-service.php:6328
+#: includes/pages/class-gs-cf7db-formEntryList.php:1094
+msgid "Want to send entries to Google Sheets?"
+msgstr ""
+
+#: includes/class-gs-service.php:6329
+#: includes/pages/class-gs-cf7db-formEntryList.php:1098
+msgid ""
+"Export and sync your form submissions directly to Google Sheets to easily "
+"organize, filter, and manage your data in one place. Unlock this feature to "
+"simplify your workflow and access your entries anytime."
+msgstr ""
+
+#: includes/class-gs-service.php:6331 includes/class-gs-service.php:6347
+#: includes/pages/class-gs-cf7db-formEntryList.php:1104
+#: includes/pages/class-gs-cf7db-formEntryList.php:1141
+#: includes/pages/gs-beta-version.php:82 includes/pages/gs-integration.php:1073
+#: includes/pages/gs-integration.php:1263
+#: includes/pages/gs-role-settings.php:77
+msgid "Upgrade to Unlock"
+msgstr ""
+
+#: includes/class-gs-service.php:6344
+#: includes/pages/class-gs-cf7db-formEntryList.php:1131
+msgid "Want to download your form entries?"
+msgstr ""
+
+#: includes/class-gs-service.php:6345
+#: includes/pages/class-gs-cf7db-formEntryList.php:1135
+msgid ""
+"Export your form entries as a CSV file and use them in Sheets. You can sort, "
+"filter, and manage everything more easily."
+msgstr ""
+
+#: includes/class-gs-service.php:6434
+msgid "This view requires a specific form."
+msgstr ""
+
+#: includes/class-gs-service.php:6553
+msgid "Invalid bulk action."
+msgstr ""
+
+#: includes/class-gs-service.php:6558
+msgid "No entries selected."
+msgstr ""
+
+#: includes/class-gs-utility.php:85
+msgid "There’s something wrong with your code…"
+msgstr ""
+
+#: includes/class-gsc-error-logs.php:204
+msgid "Error Log"
+msgstr ""
+
+#: includes/class-gsc-error-logs.php:206
+msgid ""
+"Error logs are saved in the database. Please clear them regularly to avoid "
+"increasing the database size."
+msgstr ""
+
+#: includes/class-gsc-error-logs.php:211
+#: includes/pages/gs-integrate-info.php:69
+msgid "Clear Logs"
+msgstr ""
+
+#: includes/class-gsc-error-logs.php:226
+#: includes/pages/gs-integrate-info.php:73
+msgid "Download CSV"
+msgstr ""
+
+#: includes/class-gsc-error-logs.php:230
+#: includes/pages/gs-integrate-info.php:77
+msgid "Copy Logs"
+msgstr ""
+
+#: includes/class-gsc-error-logs.php:243
+msgid "Error ID"
+msgstr ""
+
+#: includes/class-gsc-error-logs.php:244
+msgid "Code"
+msgstr ""
+
+#: includes/class-gsc-error-logs.php:245
+msgid "Message"
+msgstr ""
+
+#: includes/class-gsc-error-logs.php:246
+msgid "Details"
+msgstr ""
+
+#: includes/class-gsc-error-logs.php:299
+msgid "No error logs found."
+msgstr ""
+
+#. translators: %s: number of log entries.
+#: includes/class-gsc-error-logs.php:313
+#, php-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/pages/admin-footer.php:20
+msgid "Please rate"
+msgstr ""
+
+#. Plugin Name of the plugin/theme
+#: includes/pages/admin-footer.php:22
+#: includes/pages/extensions/extensions.php:169
+#: includes/pages/google-sheet-settings.php:356
+msgid "CF7 Google Sheet Connector"
+msgstr ""
+
+#: includes/pages/admin-footer.php:25
+msgid "on"
+msgstr ""
+
+#: includes/pages/admin-footer.php:27
+msgid "WordPress.org"
+msgstr ""
+
+#: includes/pages/admin-footer.php:29
+msgid "to help us spread the word."
+msgstr ""
+
+#: includes/pages/admin-footer.php:87
+msgid "Version:"
+msgstr ""
+
+#: includes/pages/admin-footer.php:118
+msgid "Plugins"
+msgstr ""
+
+#: includes/pages/cf7gs-dashboard-widget.php:23
+msgid "Contact Forms (CF7) connected with Google Sheets."
+msgstr ""
+
+#: includes/pages/class-gs-cf7db-formEntryDetails.php:53
+msgid "Not valid contact form"
+msgstr ""
+
+#: includes/pages/class-gs-cf7db-formEntryDetails.php:172
+msgid "Back to Forms"
+msgstr ""
+
+#: includes/pages/class-gs-cf7db-formEntryDetails.php:183
+msgid "Fields"
+msgstr ""
+
+#: includes/pages/class-gs-cf7db-formEntryDetails.php:186
+#: includes/pages/class-gs-cf7db-formEntryDetails.php:208
+msgid "Move Fields box down"
+msgstr ""
+
+#: includes/pages/class-gs-cf7db-formEntryDetails.php:189
+#: includes/pages/class-gs-cf7db-formEntryDetails.php:211
+msgid "Toggle panel: Fields"
+msgstr ""
+
+#: includes/pages/class-gs-cf7db-formEntryList.php:846
+msgid ""
+"Sending entries to Google Sheets in bulk is available in the Pro version."
+msgstr ""
+
+#: includes/pages/class-gs-cf7db-formEntryList.php:869
+msgid "Single Sheet connection Sync Error:"
+msgstr ""
+
+#: includes/pages/class-gs-cf7db-formEntryList.php:884
+msgid "Data synced successfully for Single Sheet Connection."
+msgstr ""
+
+#: includes/pages/class-gs-cf7db-formEntryList.php:897
+msgid "Unknown response from Google Sheets API for Single Sheet Connection."
+msgstr ""
+
+#: includes/pages/class-gs-cf7db-formEntryList.php:914
+msgid "Multi Sheet connection Sync Error:"
+msgstr ""
+
+#: includes/pages/class-gs-cf7db-formEntryList.php:929
+msgid "Data synced successfully for Multi Sheet Connection."
+msgstr ""
+
+#: includes/pages/class-gs-cf7db-formEntryList.php:942
+msgid "Unknown response from Google Sheets API for Multi Sheet Connection."
+msgstr ""
+
+#: includes/pages/class-gs-cf7db-formList.php:60
+msgid "Name"
+msgstr ""
+
+#: includes/pages/class-gs-cf7db-formList.php:61
+msgid "Count"
+msgstr ""
+
+#: includes/pages/dashboard.php:21
+msgid "Welcome To GSheetConnector"
+msgstr ""
+
+#: includes/pages/dashboard.php:24
+msgid ""
+"GSheetConnector is a powerful automation plugin that syncs WordPress data "
+"with Google Sheets in real time. It supports WooCommerce, Easy Digital "
+"Downloads, and popular form plugins such as Contact Form 7, Gravity Forms, "
+"Elementor Forms, along with 10+ additional WordPress integrations for "
+"efficient data management."
+msgstr ""
+
+#: includes/pages/dashboard.php:43 includes/pages/gs-integration.php:47
+msgid "Existing Client / Secret Key (Auto Setup)"
+msgstr ""
+
+#: includes/pages/dashboard.php:47 includes/pages/gs-integration.php:59
+msgid "Service Account (Recommended)"
+msgstr ""
+
+#: includes/pages/dashboard.php:49 includes/pages/google-sheet-settings.php:84
+msgid "Auth Required"
+msgstr ""
+
+#: includes/pages/dashboard.php:102
+msgid "Let's Connect"
+msgstr ""
+
+#: includes/pages/dashboard.php:124
+msgid "Setup Guide & Troubleshooting"
+msgstr ""
+
+#: includes/pages/dashboard.php:127
+msgid ""
+"Sync Contact Form 7 data with Google Sheets in real-time effortlessly and "
+"accurately."
+msgstr ""
+
+#: includes/pages/dashboard.php:134
+msgid "Getting Started"
+msgstr ""
+
+#: includes/pages/dashboard.php:136
+msgid "Installation Process"
+msgstr ""
+
+#: includes/pages/dashboard.php:137
+msgid "Integration with Google (Existing Method)"
+msgstr ""
+
+#: includes/pages/dashboard.php:138
+msgid "Integration with Google (Service Method)"
+msgstr ""
+
+#: includes/pages/dashboard.php:139
+msgid "Integration of Contact Form with Google Sheet"
+msgstr ""
+
+#: includes/pages/dashboard.php:143
+msgid "Docs & Troubleshooting"
+msgstr ""
+
+#: includes/pages/dashboard.php:145
+msgid "How to Enable Debugging in WordPress"
+msgstr ""
+
+#: includes/pages/dashboard.php:146
+msgid "Invalid OAuth2 token"
+msgstr ""
+
+#: includes/pages/dashboard.php:147
+msgid "Change Date/Time Format and Time Zone in Google Sheets"
+msgstr ""
+
+#: includes/pages/dashboard.php:148
+msgid "How to Save Uploaded Files to Google Drive"
+msgstr ""
+
+#: includes/pages/dashboard.php:155
+msgid "Additional Resources"
+msgstr ""
+
+#: includes/pages/dashboard.php:157
+msgid "Integration with Google (Manual Method)"
+msgstr ""
+
+#: includes/pages/dashboard.php:158
+msgid "Plugin Settings – PRO Version"
+msgstr ""
+
+#: includes/pages/dashboard.php:159
+msgid "Role Settings – PRO Version"
+msgstr ""
+
+#: includes/pages/dashboard.php:160
+msgid "CF7 Database – PRO Version"
+msgstr ""
+
+#: includes/pages/dashboard.php:161
+msgid "CF7 Conditional Logic – PRO Version"
+msgstr ""
+
+#: includes/pages/dashboard.php:172
+msgid "Plugins by Category"
+msgstr ""
+
+#: includes/pages/dashboard.php:175
+msgid "Find the perfect connector for your WordPress workflow."
+msgstr ""
+
+#: includes/pages/dashboard.php:190
+msgid "Contact Form Connectors"
+msgstr ""
+
+#: includes/pages/dashboard.php:193
+msgid "6 plugins available"
+msgstr ""
+
+#: includes/pages/dashboard.php:214
+msgid "eCommerce Connectors"
+msgstr ""
+
+#: includes/pages/dashboard.php:217
+msgid "2 plugins available"
+msgstr ""
+
+#: includes/pages/dashboard.php:238
+msgid "Page Builder Forms"
+msgstr ""
+
+#: includes/pages/dashboard.php:241
+msgid "3 plugins available"
+msgstr ""
+
+#: includes/pages/dashboard.php:261
+msgid "WP Core Connector"
+msgstr ""
+
+#: includes/pages/dashboard.php:264
+msgid "1 plugin available"
+msgstr ""
+
+#: includes/pages/dashboard.php:286
+msgid "Free Plugins"
+msgstr ""
+
+#: includes/pages/dashboard.php:289
+msgid "12 plugins available"
+msgstr ""
+
+#: includes/pages/dashboard.php:315 includes/pages/gs-cf7-sheet-setting.php:70
+msgid "Need more support? We're here to help."
+msgstr ""
+
+#: includes/pages/dashboard.php:318 includes/pages/gs-cf7-sheet-setting.php:73
+msgid "Submit a Support Ticket"
+msgstr ""
+
+#: includes/pages/dashboard.php:338 includes/pages/gs-cf7-sheet-setting.php:93
+msgid "Our fast and friendly support team is always happy to help!"
+msgstr ""
+
+#: includes/pages/dashboard.php:441 includes/pages/gs-entries-dashboard.php:112
+msgid "Entries Dashboard"
+msgstr ""
+
+#: includes/pages/dashboard.php:443 includes/pages/gs-entries-dashboard.php:114
+msgid ""
+"Track how your Contact Form 7 submissions are coming in and which ones still "
+"need attention."
+msgstr ""
+
+#: includes/pages/dashboard.php:446 includes/pages/dashboard.php:604
+#: includes/pages/gs-cf7db.php:521 includes/pages/gs-entries-dashboard.php:147
+msgid "Form"
+msgstr ""
+
+#: includes/pages/dashboard.php:449 includes/pages/gs-cf7db.php:524
+msgid "All Forms"
+msgstr ""
+
+#: includes/pages/dashboard.php:469
+msgid "Total Entries"
+msgstr ""
+
+#: includes/pages/dashboard.php:499
+msgid "New Today"
+msgstr ""
+
+#: includes/pages/dashboard.php:512 includes/pages/gs-cf7db.php:308
+#: includes/pages/gs-entries-dashboard.php:123
+msgid "Entries Over Time (Last 30 Days)"
+msgstr ""
+
+#: includes/pages/dashboard.php:517 includes/pages/gs-cf7db.php:313
+#: includes/pages/gs-entries-dashboard.php:128
+msgid "Entries by Status"
+msgstr ""
+
+#: includes/pages/dashboard.php:525
+msgid "View All Entries"
+msgstr ""
+
+#: includes/pages/dashboard.php:538 includes/pages/gs-cf7db.php:327
+#: includes/pages/gs-entries-dashboard.php:194
+msgid "Entries"
+msgstr ""
+
+#: includes/pages/dashboard.php:553
+msgid "Amazing Key Features"
+msgstr ""
+
+#: includes/pages/dashboard.php:554
+msgid "Everything You Need to Sync Data"
+msgstr ""
+
+#: includes/pages/dashboard.php:556
+msgid ""
+"Common features shared across every GSheetConnector Pro add-on built for "
+"reliability, flexibility, and scale."
+msgstr ""
+
+#: includes/pages/dashboard.php:564
+#: includes/pages/google-sheet-settings.php:487
+msgid "Google Sheets API v4"
+msgstr ""
+
+#: includes/pages/dashboard.php:565
+#: includes/pages/google-sheet-settings.php:488
+msgid "One-Click Authentication"
+msgstr ""
+
+#: includes/pages/dashboard.php:566
+#: includes/pages/google-sheet-settings.php:489
+msgid "Authenticated Email Display"
+msgstr ""
+
+#: includes/pages/dashboard.php:567
+#: includes/pages/google-sheet-settings.php:490
+msgid "Click & Fetch Automation"
+msgstr ""
+
+#: includes/pages/dashboard.php:568
+#: includes/pages/google-sheet-settings.php:491
+msgid "Create New Spreadsheet"
+msgstr ""
+
+#: includes/pages/dashboard.php:569
+#: includes/pages/google-sheet-settings.php:492
+msgid "Manual Sheet / Tab Name"
+msgstr ""
+
+#: includes/pages/dashboard.php:572
+#: includes/pages/google-sheet-settings.php:497
+msgid "Automated Sheet & Tab"
+msgstr ""
+
+#: includes/pages/dashboard.php:573
+#: includes/pages/google-sheet-settings.php:498
+msgid "Multiple Feeds to Sheets"
+msgstr ""
+
+#: includes/pages/dashboard.php:574
+#: includes/pages/google-sheet-settings.php:499
+msgid "Drag-and-Drop Column Order"
+msgstr ""
+
+#: includes/pages/dashboard.php:575
+#: includes/pages/google-sheet-settings.php:500
+msgid "Headers On / Off + Rename"
+msgstr ""
+
+#: includes/pages/dashboard.php:576
+#: includes/pages/google-sheet-settings.php:501
+#: includes/pages/gs-integrate-demo.php:50
+msgid "Image / PDF Attachment Link"
+msgstr ""
+
+#: includes/pages/dashboard.php:577
+#: includes/pages/google-sheet-settings.php:502
+msgid "Freeze & Color Headers"
+msgstr ""
+
+#: includes/pages/dashboard.php:580
+#: includes/pages/google-sheet-settings.php:506
+msgid "Sync Past Entries"
+msgstr ""
+
+#: includes/pages/dashboard.php:581
+#: includes/pages/google-sheet-settings.php:507
+#: includes/pages/gs-integrate-demo.php:46
+msgid "Role Management"
+msgstr ""
+
+#: includes/pages/dashboard.php:582
+#: includes/pages/google-sheet-settings.php:508
+#: includes/pages/gs-integrate-demo.php:34
+msgid "Quick Configuration"
+msgstr ""
+
+#: includes/pages/dashboard.php:583
+#: includes/pages/google-sheet-settings.php:509
+msgid "Multi-Language Support"
+msgstr ""
+
+#: includes/pages/dashboard.php:584
+#: includes/pages/google-sheet-settings.php:510
+msgid "Multi-Site Support"
+msgstr ""
+
+#: includes/pages/dashboard.php:585
+#: includes/pages/google-sheet-settings.php:511
+msgid "Latest WP & PHP Support"
+msgstr ""
+
+#: includes/pages/dashboard.php:592
+msgid "View Full Features"
+msgstr ""
+
+#: includes/pages/dashboard.php:606
+msgid "Processing"
+msgstr ""
+
+#: includes/pages/dashboard.php:608
+msgid "Sheet"
+msgstr ""
+
+#: includes/pages/dashboard.php:614
+msgid "Instant"
+msgstr ""
+
+#: includes/pages/dashboard.php:615
+msgid "Real-time updates"
+msgstr ""
+
+#: includes/pages/dashboard.php:618
+msgid "100%"
+msgstr ""
+
+#: includes/pages/dashboard.php:619
+msgid "Accuracy"
+msgstr ""
+
+#: includes/pages/dashboard.php:622
+msgid "Flexible"
+msgstr ""
+
+#: includes/pages/dashboard.php:623
+msgid "Custom mapping"
+msgstr ""
+
+#: includes/pages/dashboard.php:639
+msgid "Video Tutorials"
+msgstr ""
+
+#: includes/pages/extensions/cf7gs-extension-service.php:125
+msgid "You do not have permission to install plugin"
+msgstr ""
+
+#: includes/pages/extensions/cf7gs-extension-service.php:133
+msgid "Missing required parameters"
+msgstr ""
+
+#: includes/pages/extensions/cf7gs-extension-service.php:152
+msgid "The requested package is not from a trusted source."
+msgstr ""
+
+#: includes/pages/extensions/cf7gs-extension-service.php:170
+msgid "Installation failed: "
+msgstr ""
+
+#: includes/pages/extensions/cf7gs-extension-service.php:177
+msgid "Plugin installed successfully"
+msgstr ""
+
+#: includes/pages/extensions/cf7gs-extension-service.php:194
+msgid "Invalid security token"
+msgstr ""
+
+#: includes/pages/extensions/cf7gs-extension-service.php:203
+msgid "You do not have permission to activate plugin"
+msgstr ""
+
+#: includes/pages/extensions/cf7gs-extension-service.php:212
+msgid "Plugin slug is missing"
+msgstr ""
+
+#: includes/pages/extensions/cf7gs-extension-service.php:228
+msgid "Plugin is already activated"
+msgstr ""
+
+#: includes/pages/extensions/cf7gs-extension-service.php:246
+msgid "Plugin activated successfully"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:17
+msgid "About GSheetConnector"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:20
+msgid "Built by Experts. Trusted by Thousands."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:33
+msgid ""
+"Led by experienced developers and powered by a passionate team, "
+"GSheetConnector helps WordPress users automate their workflows with "
+"confidence."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:42
+msgid ""
+"We focus on building tools that are fast, secure, and easy to use - so you "
+"can spend less time managing data."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:64
+msgid "Meet Our Core Team"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:88
+msgid "Our Mission"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:94
+msgid ""
+"Our mission is to make form automation simple, secure, and reliable for "
+"every WordPress user - from beginners to enterprise teams."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:103
+msgid "Fast & Reliable Data Sync"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:105
+msgid "100% Secure Authentication"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:107
+msgid "Real-Time Google Sheets Updates"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:109
+msgid "Easy Setup & Configuration"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:111
+msgid "Dedicated Support Team"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:126
+msgid "Forms Successfully Synced"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:133
+msgid "Trusted by Active Users"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:140
+msgid "Reliable Uptime"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:149
+msgid "Dedicated Support"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:158
+msgid "Add-ons & Extensions"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:159
+msgid ""
+"Extend your Google Sheets integration with powerful add-ons. Install, "
+"manage, and activate extensions to unlock advanced features."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:174
+msgid ""
+"Easily connect Contact Form 7 to Google Sheets and automatically sync form "
+"submissions in real-time. Every entry is instantly added to your selected "
+"spreadsheet, helping you manage leads, inquiries, and customer data "
+"efficiently without manual export."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:179
+#: includes/pages/extensions/extensions.php:199
+#: includes/pages/extensions/extensions.php:219
+#: includes/pages/extensions/extensions.php:239
+#: includes/pages/extensions/extensions.php:259
+#: includes/pages/extensions/extensions.php:278
+#: includes/pages/extensions/extensions.php:298
+#: includes/pages/extensions/extensions.php:318
+#: includes/pages/extensions/extensions.php:397
+#: includes/pages/extensions/extensions.php:417
+msgid "Install"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:180
+#: includes/pages/extensions/extensions.php:200
+#: includes/pages/extensions/extensions.php:220
+#: includes/pages/extensions/extensions.php:240
+#: includes/pages/extensions/extensions.php:319
+#: includes/pages/extensions/extensions.php:378
+#: includes/pages/extensions/extensions.php:398
+#: includes/pages/extensions/extensions.php:418
+#: includes/pages/gs-integration.php:596 includes/pages/gs-integration.php:610
+#: includes/pages/gs-integration.php:624
+msgid "PRO"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:193
+msgid "WPForms Google Sheet Connector"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:196
+msgid ""
+"Integrate WPForms with Google Sheets and send form entries directly to your "
+"spreadsheet automatically. Track leads, manage customer data, and streamline "
+"reporting with seamless Google Sheets integration and real-time sync."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:213
+msgid "Gravity Forms Google Sheet Connector"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:216
+msgid ""
+"Connect Gravity Forms to Google Sheets and automatically push form "
+"submissions to your spreadsheet. Simplify data management, improve workflow "
+"automation, and keep all entries organized in one secure location."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:233
+msgid "Ninja Forms Google Sheet Connector"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:236
+msgid ""
+"Automatically sync Ninja Forms submissions to Google Sheets with one-click "
+"integration. Capture leads, monitor responses, and manage data efficiently "
+"with instant spreadsheet updates and easy reporting."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:253
+msgid "Forminator Forms Google Sheet Connector"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:256
+msgid ""
+"Integrate Forminator Forms with Google Sheets to automatically store form "
+"entries in your spreadsheet. Eliminate manual data entry and ensure "
+"accurate, real-time syncing for better data tracking and analysis."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:260
+#: includes/pages/extensions/extensions.php:279
+#: includes/pages/extensions/extensions.php:299
+#: includes/pages/extensions/extensions.php:562
+#: includes/pages/extensions/extensions.php:711
+#: includes/pages/extensions/extensions.php:855
+msgid "Free"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:272
+msgid "Formidable Forms Google Sheet Connector"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:275
+msgid ""
+"Automatically sync Formidable Forms entries to Google Sheets. Manage leads, "
+"track submissions, and simplify data reporting with real-time integration."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:292
+msgid "Fluent Forms Google Sheet Connector"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:295
+msgid ""
+"Automatically sync Fluent Forms submissions to Google Sheets in real-time. "
+"Every form entry is instantly added to your selected spreadsheet, helping "
+"you manage leads, customer inquiries, and business data without manual "
+"export. Streamline your workflow, improve reporting accuracy, and keep all "
+"submissions organized with seamless Google Sheets integration."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:312
+msgid "Elementor Forms Google Sheet Connector"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:315
+msgid ""
+"Sync Elementor Forms with Google Sheets instantly. Automatically add new "
+"form submissions to your spreadsheet, manage leads efficiently, and simplify "
+"reporting with real-time data synchronization."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:331
+msgid "Avada Forms Google Sheet Connector"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:334
+msgid ""
+"Connect Avada Forms to Google Sheets and automatically transfer form entries "
+"to your spreadsheet. Streamline lead management, automate data collection, "
+"and improve business reporting with seamless integration."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:337
+#: includes/pages/extensions/extensions.php:357
+msgid "Get Pro"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:338
+#: includes/pages/extensions/extensions.php:358
+msgid "Available PRO Version"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:351
+msgid "Divi Forms Google Sheet Connector"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:354
+msgid ""
+"Integrate Divi Forms with Google Sheets and automatically sync submissions "
+"in real-time. Store customer data securely, track inquiries efficiently, and "
+"eliminate manual spreadsheet updates."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:371
+msgid "WP Core Google Sheet Connector"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:374
+msgid ""
+"Automatically send WordPress core data (like comments or custom submissions) "
+"to Google Sheets. Simplify website data tracking, automate record keeping, "
+"and centralize important information in one organized spreadsheet."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:391
+msgid "WooCommerce Google Sheet Connector"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:394
+msgid ""
+"Sync WooCommerce orders with Google Sheets automatically. Store order "
+"details, customer information, and transaction data in real-time for easy "
+"reporting, accounting, and business analysis."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:411
+msgid "Easy Digital Downloads Google Sheet Connector"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:414
+msgid ""
+"Automatically send Easy Digital Downloads (EDD) order details to Google "
+"Sheets. Track digital product sales, monitor transactions, and manage "
+"customer data effortlessly with real-time spreadsheet integration."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:430
+msgid "Installed & Active Plugins"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:432
+msgid ""
+"View and manage all currently installed and active connectors on your site. "
+"You can activate, deactivate, or upgrade plugins from here."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:530
+#: includes/pages/extensions/extensions.php:582
+#: includes/pages/extensions/extensions.php:677
+#: includes/pages/extensions/extensions.php:730
+#: includes/pages/extensions/extensions.php:884
+msgid "View Docs"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:537
+#: includes/pages/extensions/extensions.php:588
+#: includes/pages/extensions/extensions.php:933
+#: includes/pages/gs-integration.php:463 includes/pages/gs-integration.php:1323
+#: includes/pages/gs-service-integration.php:196
+#: includes/pages/gs-service-integration.php:269
+msgid "Deactivate"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:604
+msgid "Recommended Plugins"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:606
+msgid ""
+"Discover recommended plugins that enhance your workflow and help you get "
+"more value from your Google Sheets integration."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:686
+#: includes/pages/extensions/extensions.php:735
+#: includes/pages/extensions/extensions.php:741
+#: includes/pages/extensions/extensions.php:754
+msgid "Activate"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:776
+msgid "Explore More Plugins"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:778
+msgid ""
+"Discover the right connector for your workflow and automate data syncing."
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:786
+msgid "Forms"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:787
+msgid "Page Builders"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:788
+msgid "eCommerce"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:895
+msgid "View Demo"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:925
+msgid "Deactivate plugin"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:926
+msgid " Are you sure you want to deactivate this plugin?"
+msgstr ""
+
+#: includes/pages/extensions/extensions.php:930
+#: includes/pages/extensions/extensions.php:955
+#: includes/pages/gs-cf7-general-setting.php:86
+#: includes/pages/gs-integration.php:1317
+#: includes/pages/gs-service-integration.php:257
+msgid "Cancel"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:48
+msgid ""
+"You`re using CF7 Google Sheet Connector Lite. To unlock more features "
+"consider "
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:48
+msgid "upgrading to Pro"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:146
+#: includes/pages/gs-integration.php:129
+msgid "Authenticate with Your Google Account"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:150
+msgid "Your connection has expired or hasn’t been set up yet."
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:154
+msgid ""
+"Your Google connection is missing or expired. Please authenticate to "
+"continue syncing data without interruptions."
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:161
+msgid "Authenticate Now"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:168
+msgid "Learn How"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:188
+msgid "Enjoying the Plugin?"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:192
+msgid ""
+"If you are enjoying the plugin, please consider leaving a 5-star review. "
+"Your support helps us improve and grow."
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:202
+msgid "Ok, you deserve it!"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:206
+msgid "I already did"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:214
+msgid "I need help"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:219
+#: includes/pages/google-sheet-settings.php:268
+#: includes/pages/google-sheet-settings.php:319
+msgid "Maybe Later"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:242
+msgid "Enhance Your Setup"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:246
+msgid "Extend your workflow with our add-ons."
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:250
+msgid "Discover tools that integrate seamlessly and help you get more done."
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:258
+msgid "Explore Add-ons"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:264
+msgid "View Details"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:292
+msgid "Unlock Advance Features of CF7 Google Sheet Connector Pro"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:296
+msgid ""
+"Use advanced features like Manual Authentication and automatic field "
+"mapping, no need to create columns in Google Sheets manually. Choose only "
+"the fields you need with simple toggles, use advanced tags, sync past form "
+"entries, and get priority support."
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:306
+msgid "View License Types"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:314
+msgid "Compare Features"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:359
+msgid "v"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:398
+msgid "Google Sheet"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:408
+msgid "Dashboard"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:409
+msgid "Integration"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:411 includes/pages/gs-cf7db.php:498
+msgid "CF7 Database"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:412
+msgid "System Status"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:413
+#: includes/pages/gs-privacy-gdpr.php:71
+msgid "GDPR & Privacy Policy"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:414
+msgid "Extensions"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:483
+msgid "Advanced Tools for Easy Spreadsheet Control"
+msgstr ""
+
+#: includes/pages/google-sheet-settings.php:484
+msgid ""
+"Improve your sheet management with smart automation and flexible "
+"customization features."
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:21
+msgid "Unlock Beta Version Control"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:22
+msgid "Test upcoming features before official release"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:29
+msgid "Early Access"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:32
+msgid "Get updates before public release"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:33
+msgid "Test new features in advance"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:34
+msgid "Try improvements early"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:35
+msgid "Stay ahead with new changes"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:41
+msgid "Testing Purpose"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:44
+msgid "Features may still be under testing"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:45
+msgid "Some options may change later"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:46
+msgid "Minor issues may occur"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:47
+msgid "Used for feedback and improvements"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:53
+msgid "Safety Notice"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:56
+msgid "Recommended for staging sites"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:57
+msgid "Avoid enabling on live websites"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:58
+msgid "Take backup before testing"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:59
+msgid "Disable anytime if needed"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:65
+msgid "Update Control"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:68
+msgid "Receive beta notifications"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:69
+msgid "Updates are not installed automatically"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:70
+msgid "You control when to update"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:71
+msgid "Switch on/off anytime"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:95
+msgid "Beta Program Access"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:97
+msgid ""
+"Get early access to upcoming features and improvements before they are "
+"officially released. Beta versions may include experimental updates and "
+"should be used for testing purposes only."
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:101
+msgid "Enable Beta Updates"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:104
+msgid ""
+"Receive notifications and access to beta releases. Updates will not be "
+"installed automatically."
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:121
+msgid "Beta Usage Notice"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:124
+msgid "Beta versions may include unfinished or experimental features"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:127
+msgid "Some features may change or be removed in future updates"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:130
+msgid "Minor bugs or performance issues may occur"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:133
+msgid "We recommend enabling beta only on test or staging sites"
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:136
+msgid ""
+"Beta versions are intended for testing purposes. Do not enable on live "
+"production websites without proper backups."
+msgstr ""
+
+#: includes/pages/gs-beta-version.php:145
+#: includes/pages/gs-cf7-general-setting.php:61 includes/pages/gs-cf7db.php:784
+#: includes/pages/gs-privacy-gdpr.php:354
+#: includes/pages/gs-role-settings.php:154
+msgid "Save Settings"
+msgstr ""
+
+#: includes/pages/gs-cf7-general-setting.php:18
+msgid "Plugin Preferences"
+msgstr ""
+
+#: includes/pages/gs-cf7-general-setting.php:20
+msgid ""
+"Manage how plugin settings and data are handled when the plugin is "
+"uninstalled."
+msgstr ""
+
+#: includes/pages/gs-cf7-general-setting.php:24
+msgid "Delete Plugin Data on Uninstall"
+msgstr ""
+
+#: includes/pages/gs-cf7-general-setting.php:27
+msgid "Removes all plugin data (options, metadata) when the plugin is deleted."
+msgstr ""
+
+#: includes/pages/gs-cf7-general-setting.php:47
+msgid "Uninstall Data Notice"
+msgstr ""
+
+#: includes/pages/gs-cf7-general-setting.php:50
+msgid "Enable this option only if you want a complete cleanup"
+msgstr ""
+
+#: includes/pages/gs-cf7-general-setting.php:51
+msgid "All plugin settings and data will be permanently removed"
+msgstr ""
+
+#: includes/pages/gs-cf7-general-setting.php:52
+msgid "Incorrect settings can delete all sensitive form and user data"
+msgstr ""
+
+#: includes/pages/gs-cf7-general-setting.php:62
+msgid "Plugin preferences updated successfully"
+msgstr ""
+
+#: includes/pages/gs-cf7-general-setting.php:73
+msgid "Confirm Data Deletion"
+msgstr ""
+
+#: includes/pages/gs-cf7-general-setting.php:74
+msgid ""
+"Enabling this option will permanently delete all plugin data, including "
+"settings and integrations, when the plugin is uninstalled."
+msgstr ""
+
+#: includes/pages/gs-cf7-general-setting.php:76
+msgid ""
+"If you plan to upgrade from Free to Pro, you may lose your existing "
+"configuration data."
+msgstr ""
+
+#: includes/pages/gs-cf7-general-setting.php:79
+msgid ""
+"Proceed only if you want a complete cleanup. This action cannot be undone."
+msgstr ""
+
+#: includes/pages/gs-cf7-general-setting.php:89
+msgid "Enable Deletion"
+msgstr ""
+
+#: includes/pages/gs-cf7-sheet-setting.php:26
+msgid "General Settings"
+msgstr ""
+
+#: includes/pages/gs-cf7-sheet-setting.php:27
+#: includes/pages/gs-role-settings.php:27
+msgid "Role Permissions"
+msgstr ""
+
+#: includes/pages/gs-cf7-sheet-setting.php:28
+msgid "Version Control"
+msgstr ""
+
+#: includes/pages/gs-cf7db.php:246
+msgid "Submissions"
+msgstr ""
+
+#: includes/pages/gs-cf7db.php:368
+msgid "Unread Only"
+msgstr ""
+
+#: includes/pages/gs-cf7db.php:369
+msgid "Read Only"
+msgstr ""
+
+#: includes/pages/gs-cf7db.php:501
+msgid ""
+"Browse, filter, and manage every Contact Form 7 submission stored in your "
+"database."
+msgstr ""
+
+#: includes/pages/gs-cf7db.php:559
+msgid "Total"
+msgstr ""
+
+#. translators: %d: number of items per page
+#: includes/pages/gs-cf7db.php:568
+#, php-format
+msgid "%d / Page"
+msgstr ""
+
+#: includes/pages/gs-cf7db.php:576
+msgid "Previous page"
+msgstr ""
+
+#: includes/pages/gs-cf7db.php:578
+msgid "Next page"
+msgstr ""
+
+#: includes/pages/gs-cf7db.php:579
+msgid "Go to"
+msgstr ""
+
+#: includes/pages/gs-cf7db.php:677
+msgid "CF7 Database Manager"
+msgstr ""
+
+#: includes/pages/gs-cf7db.php:685
+msgid ""
+"Store and manage Contact Form 7 submissions securely inside your WordPress "
+"dashboard. Enable database storage to keep a backup of all form entries."
+msgstr ""
+
+#: includes/pages/gs-cf7db.php:697
+msgid "Enable Database Storage"
+msgstr ""
+
+#: includes/pages/gs-cf7db.php:703
+msgid "Automatically save all form submissions to your WordPress database."
+msgstr ""
+
+#: includes/pages/gs-cf7db.php:752
+msgid "Data Management Guidelines"
+msgstr ""
+
+#: includes/pages/gs-cf7db.php:758
+msgid "Enable storage before launching live forms"
+msgstr ""
+
+#: includes/pages/gs-cf7db.php:760
+msgid "Regularly remove spam entries to maintain performance"
+msgstr ""
+
+#: includes/pages/gs-cf7db.php:762
+msgid "Delete unused form data to reduce database load"
+msgstr ""
+
+#: includes/pages/gs-cf7db.php:792
+msgid "Save data successfully"
+msgstr ""
+
+#: includes/pages/gs-entries-dashboard.php:137
+msgid "Recent Entries"
+msgstr ""
+
+#: includes/pages/gs-entries-dashboard.php:140
+msgid "No entries have been recorded yet."
+msgstr ""
+
+#: includes/pages/gs-field-list.php:8
+msgid "Field List - "
+msgstr ""
+
+#: includes/pages/gs-field-list.php:11
+msgid ""
+"Map mail tags with custom header name and save automatically to google "
+"sheet. "
+msgstr ""
+
+#: includes/pages/gs-integrate-demo.php:12
+msgid "Click Here Demo"
+msgstr ""
+
+#: includes/pages/gs-integrate-demo.php:21
+msgid "Sheet URL (Click Here to view Sheet with submitted data.)"
+msgstr ""
+
+#: includes/pages/gs-integrate-demo.php:25
+msgid "CF7 Google Sheet Connector PRO Features"
+msgstr ""
+
+#: includes/pages/gs-integrate-demo.php:29
+msgid "Google sheets API (Up-to date )"
+msgstr ""
+
+#: includes/pages/gs-integrate-demo.php:30
+msgid "One Click Authentication"
+msgstr ""
+
+#: includes/pages/gs-integrate-demo.php:31
+msgid "Click & Fetch Sheet Automated"
+msgstr ""
+
+#: includes/pages/gs-integrate-demo.php:32
+msgid "Automated Sheet Name & Tab Name"
+msgstr ""
+
+#: includes/pages/gs-integrate-demo.php:33
+msgid "Manually Adding Sheet Name & Tab Name"
+msgstr ""
+
+#: includes/pages/gs-integrate-demo.php:35
+msgid "Latest WordPress & PHP Support"
+msgstr ""
+
+#: includes/pages/gs-integrate-demo.php:36
+msgid "Support WordPress multisite"
+msgstr ""
+
+#: includes/pages/gs-integrate-demo.php:45
+msgid "Multiple Forms to Sheets"
+msgstr ""
+
+#: includes/pages/gs-integrate-demo.php:47
+msgid "Automatic Updates"
+msgstr ""
+
+#: includes/pages/gs-integrate-demo.php:48
+msgid "Add Special Mail Tags"
+msgstr ""
+
+#: includes/pages/gs-integrate-demo.php:49
+msgid "Custom Ordering"
+msgstr ""
+
+#: includes/pages/gs-integrate-demo.php:51
+msgid "10-day, Money-back Guarantee"
+msgstr ""
+
+#: includes/pages/gs-integrate-demo.php:52
+msgid "Custom tags can be Add"
+msgstr ""
+
+#: includes/pages/gs-integrate-demo.php:53
+msgid "Excellent Priority Support"
+msgstr ""
+
+#: includes/pages/gs-integrate-demo.php:62
+msgid "Buy Now"
+msgstr ""
+
+#: includes/pages/gs-integrate-demo.php:63
+msgid "Buy Now - $39.00"
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:8
+msgid "Why isn’t the data send to spreadsheet? CF7 Submit is just Spinning."
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:12
+#: includes/pages/gs-integrate-faq.php:84
+msgid ""
+"Sometimes it can take a while of spinning before it goes through. But if the "
+"entries never show up in your Sheet then one of these things might be the "
+"reason:"
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:13
+#: includes/pages/gs-integrate-faq.php:86
+msgid "Wrong access code ( Check debug log )"
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:14
+#: includes/pages/gs-integrate-faq.php:87
+msgid "Wrong Sheet name or tab name"
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:15
+msgid ""
+"Wrong Column name mapping( Column names are the contact form mail-tags. It "
+"cannot have underscore or any special characters )"
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:17
+#: includes/pages/gs-integrate-faq.php:90
+msgid ""
+"Please double-check those items and hopefully getting them right will fix "
+"the issue."
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:24
+msgid "How to configure your Spreadsheet with CF7 to Spreadsheet plugin?"
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:27
+msgid "Go to the Current Working Contact Form7 and edit it."
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:28
+msgid "Then click on the Google Sheet tab."
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:29
+msgid ""
+"Enter Google Sheet name and Google Sheet tab name inside the Google Sheet "
+"tab."
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:37
+msgid "Why I am Getting Error 500 After Installing Plugin."
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:39
+msgid "Following are few of the points which will help to debug the issue."
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:40
+msgid ""
+"1) Enable debug by adding&nbsp;following in your wp-config.php file before /"
+"* That’s all, stop editing! Happy blogging."
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:41
+msgid ""
+"define(‘WP_DEBUG’, true); define(‘WP_DEBUG_LOG’, true); "
+"define(‘SCRIPT_DEBUG’, true); define(‘SAVEQUERIES’, true);"
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:42
+msgid ""
+"And then try to activate the plugin again. This will create a debug.log "
+"under wp-content folder.&nbsp;Check for cf7 google sheet connector error if "
+"so send us the file at support@westerndeal.com"
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:43
+msgid ""
+"2) Check the log that is created by CF7 google sheet. For that click “View” "
+"from goggle sheet integration page. Let us know if there is any error we "
+"will assist you."
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:44
+msgid ""
+"3) Check what other CF7 extension you are using. Deactivate one by one and "
+"check if there is any conflict."
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:50
+msgid "How do I get the Google Access Code required in step 3 of Installation?"
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:57
+msgid ""
+"On the&nbsp;<code>Admin Panel &gt; Contact form 7 &gt; Google Sheets</"
+"code>&nbsp;screen, click the “Get Code” button."
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:64
+msgid ""
+"In a popup Google will ask you to authorize the plugin to connect to your "
+"Google Sheets. Authorize it – you may have to log in to your Google account "
+"if you aren’t already logged in."
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:65
+msgid "On the next screen, you should receive the Access Code. Copy it."
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:70
+msgid ""
+"Now you can paste this code back on the&nbsp;<code>Admin Panel &gt; Contact "
+"form 7 &gt; Google Sheets</code>&nbsp;screen."
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:82
+msgid "Value is not Saving in Google Sheet and Email Works."
+msgstr ""
+
+#: includes/pages/gs-integrate-faq.php:88
+msgid ""
+"Wrong Column name mapping ( Column names are the contact form mail-tags. It "
+"cannot have underscore or any special characters )"
+msgstr ""
+
+#: includes/pages/gs-integrate-info.php:15
+msgid "System Information"
+msgstr ""
+
+#: includes/pages/gs-integrate-info.php:16
+msgid ""
+"View detailed information about your plugin, server, and WordPress setup for "
+"troubleshooting and support."
+msgstr ""
+
+#: includes/pages/gs-integrate-info.php:23
+msgid "Copy System Info"
+msgstr ""
+
+#: includes/pages/gs-integrate-info.php:25
+#: includes/pages/gs-integrate-info.php:81
+msgid "Copied successfully"
+msgstr ""
+
+#: includes/pages/gs-integrate-info.php:52
+msgid "Debug Log"
+msgstr ""
+
+#: includes/pages/gs-integrate-support.php:10
+msgid "Submit A Ticket"
+msgstr ""
+
+#: includes/pages/gs-integrate-support.php:11
+msgid ""
+"We offer excellent support through our advanced ticket system. Make sure to "
+"register your purchase first to access our support services and other "
+"resources."
+msgstr ""
+
+#: includes/pages/gs-integrate-support.php:12
+msgid "Submit a ticket"
+msgstr ""
+
+#: includes/pages/gs-integrate-support.php:16
+#: includes/pages/gs-integrate-support.php:18
+msgid "Documentation"
+msgstr ""
+
+#: includes/pages/gs-integrate-support.php:17
+msgid ""
+"This is the place to go to reference different aspects of the theme. Our "
+"online documentaiton is an incredible resource for learning the ins and outs."
+msgstr ""
+
+#: includes/pages/gs-integration.php:33
+msgid "Google Sheets Integration for CF7"
+msgstr ""
+
+#: includes/pages/gs-integration.php:41
+msgid "Choose Google API Setting"
+msgstr ""
+
+#: includes/pages/gs-integration.php:53
+msgid "Manual Client/Secret Key (Use Your Google API Configuration)"
+msgstr ""
+
+#: includes/pages/gs-integration.php:67
+msgid "Select how CF7 should authenticate with Google Sheets."
+msgstr ""
+
+#: includes/pages/gs-integration.php:107
+msgid "Auto Setup"
+msgstr ""
+
+#: includes/pages/gs-integration.php:111
+msgid ""
+"Sign in with your Google account to connect Contact Form 7 with Google "
+"Sheets. Once connected, your data syncs based on your settings. Learn more "
+"in the documentation"
+msgstr ""
+
+#: includes/pages/gs-integration.php:115
+msgid "click here"
+msgstr ""
+
+#: includes/pages/gs-integration.php:140
+msgid "Click on the <strong>Sign in with Google</strong> button."
+msgstr ""
+
+#: includes/pages/gs-integration.php:149
+msgid "Log in using your Google account."
+msgstr ""
+
+#: includes/pages/gs-integration.php:155
+msgid "Select the Google account where your Sheets are stored."
+msgstr ""
+
+#: includes/pages/gs-integration.php:161
+msgid "Grant access to:"
+msgstr ""
+
+#: includes/pages/gs-integration.php:167
+msgid "Google Drive"
+msgstr ""
+
+#: includes/pages/gs-integration.php:186
+msgid "Click <strong>Allow</strong> to finish authorization."
+msgstr ""
+
+#: includes/pages/gs-integration.php:195
+msgid "Save the authentication code if prompted."
+msgstr ""
+
+#: includes/pages/gs-integration.php:203
+msgid ""
+"This allows the plugin to securely sync your form data with Google Sheets."
+msgstr ""
+
+#: includes/pages/gs-integration.php:223
+msgid ""
+"<p class=\"fw-400 text-dark\"><strong>Google Drive</strong> and "
+"<strong>Google Sheets</strong> permissions were not granted during "
+"authentication with Google.</p>\n"
+"\n"
+"                                        <p class=\"fw-400 text-"
+"dark\"><strong>Refer to Step 4 in the Connection Guide shown alongside.</"
+"strong><br> Then, deactivate the connection and re-authorize it, ensuring "
+"both Google Drive and Google Sheets permissions are enabled.</p>"
+msgstr ""
+
+#: includes/pages/gs-integration.php:288
+msgid "Connected"
+msgstr ""
+
+#: includes/pages/gs-integration.php:302
+msgid ""
+"Updated Google API credentials are available. Reconnecting your Google "
+"account will apply them."
+msgstr ""
+
+#: includes/pages/gs-integration.php:324
+msgid ""
+"Authentication failed. Your Google access token may be expired or invalid. "
+"Please re-authenticate your account with the required permissions."
+msgstr ""
+
+#: includes/pages/gs-integration.php:343
+msgid "Connect Your Google Account"
+msgstr ""
+
+#: includes/pages/gs-integration.php:345
+msgid ""
+"Securely link your Google account to start syncing form entries "
+"automatically."
+msgstr ""
+
+#: includes/pages/gs-integration.php:373 includes/pages/gs-integration.php:375
+#: includes/pages/gs-integration.php:708
+msgid "Sign in with Google"
+msgstr ""
+
+#: includes/pages/gs-integration.php:408
+msgid "Client Token"
+msgstr ""
+
+#: includes/pages/gs-integration.php:440
+msgid "Sign in with Google again"
+msgstr ""
+
+#: includes/pages/gs-integration.php:442
+msgid "Save Client Token"
+msgstr ""
+
+#: includes/pages/gs-integration.php:490
+msgid ""
+"We do not store any of the data from your Google account on our servers, "
+"everything is processed & stored on your server. We take your privacy "
+"extremely seriously and ensure it is never misused. Learn more in the "
+"documentation"
+msgstr ""
+
+#: includes/pages/gs-integration.php:494
+#: includes/pages/multisheet-sheets-connection.php:540
+msgid "click here."
+msgstr ""
+
+#: includes/pages/gs-integration.php:519
+msgid "Connection Status & Next Steps"
+msgstr ""
+
+#: includes/pages/gs-integration.php:531
+msgid ""
+"Your Google account has been successfully connected. You are now ready to "
+"sync your form submissions with Google Sheets securely and automatically."
+msgstr ""
+
+#: includes/pages/gs-integration.php:554
+msgid "Create New Feed"
+msgstr ""
+
+#: includes/pages/gs-integration.php:568
+msgid "Select Google Spreadsheet"
+msgstr ""
+
+#: includes/pages/gs-integration.php:582
+msgid "Add Labels in Sheet Headers Manually"
+msgstr ""
+
+#: includes/pages/gs-integration.php:596
+msgid "Enable Fields to Sync"
+msgstr ""
+
+#: includes/pages/gs-integration.php:610
+msgid "Customize the Headers Appearance"
+msgstr ""
+
+#: includes/pages/gs-integration.php:624
+msgid "Use Sync Settings (Past Entries)"
+msgstr ""
+
+#: includes/pages/gs-integration.php:634
+msgid "Upgrade to unlock"
+msgstr ""
+
+#: includes/pages/gs-integration.php:674
+#: includes/pages/gs-service-integration.php:304
+msgid "Connection Guide"
+msgstr ""
+
+#: includes/pages/gs-integration.php:676
+#: includes/pages/gs-service-integration.php:306
+msgid "Step-by-Step"
+msgstr ""
+
+#: includes/pages/gs-integration.php:680
+msgid ""
+"Follow these steps to connect your Google account and start syncing your "
+"form data with Google Sheets."
+msgstr ""
+
+#: includes/pages/gs-integration.php:694
+msgid "Step-1 Connect Your Google Account"
+msgstr ""
+
+#: includes/pages/gs-integration.php:696
+msgid ""
+"Sign in with your Google account to start the automatic Google Sheets "
+"integration."
+msgstr ""
+
+#: includes/pages/gs-integration.php:724
+msgid "Step-2 Choose Google Account"
+msgstr ""
+
+#: includes/pages/gs-integration.php:724
+msgid "Choose the Google account where your Sheets are stored."
+msgstr ""
+
+#: includes/pages/gs-integration.php:736 includes/pages/gs-integration.php:758
+#: includes/pages/gs-integration.php:784 includes/pages/gs-integration.php:810
+#: includes/pages/gs-integration.php:838
+msgid "check our detailed guideline"
+msgstr ""
+
+#: includes/pages/gs-integration.php:746
+msgid "Step-3 Review Access Information"
+msgstr ""
+
+#: includes/pages/gs-integration.php:746
+msgid "Google will show what information the plugin can access."
+msgstr ""
+
+#: includes/pages/gs-integration.php:772
+msgid "Step-4 Grant Required Permissions"
+msgstr ""
+
+#: includes/pages/gs-integration.php:772
+msgid "Allow required permissions for Google Sheets and Drive access."
+msgstr ""
+
+#: includes/pages/gs-integration.php:798
+msgid "Step-5 Save Authentication Code"
+msgstr ""
+
+#: includes/pages/gs-integration.php:798
+msgid "Save the authentication code to complete the Google account connection."
+msgstr ""
+
+#: includes/pages/gs-integration.php:826
+msgid "Step-6 Integration Completed"
+msgstr ""
+
+#: includes/pages/gs-integration.php:826
+msgid "Your Google account is now successfully connected."
+msgstr ""
+
+#: includes/pages/gs-integration.php:939
+msgid "Manual Google Sheets Integration"
+msgstr ""
+
+#: includes/pages/gs-integration.php:944
+msgid ""
+"Connect CF7 to Google Sheets using your own Google Cloud project.\n"
+"\n"
+"                        Ideal for advanced users who need full API control, "
+"custom OAuth setup,\n"
+"\n"
+"                        and independent credential management."
+msgstr ""
+
+#: includes/pages/gs-integration.php:977
+msgid "Custom API Credentials"
+msgstr ""
+
+#: includes/pages/gs-integration.php:979
+msgid ""
+"Connect using your own Google Cloud Client ID and Client Secret for full "
+"authentication control."
+msgstr ""
+
+#: includes/pages/gs-integration.php:1003
+msgid "Secure Authentication"
+msgstr ""
+
+#: includes/pages/gs-integration.php:1005
+msgid ""
+"Authenticate directly with Google using a secure Authentication flow without "
+"third-party dependency."
+msgstr ""
+
+#: includes/pages/gs-integration.php:1033
+msgid "Advanced Configuration"
+msgstr ""
+
+#: includes/pages/gs-integration.php:1035
+msgid ""
+"Set custom Redirect URIs, manage scopes, and configure API settings based on "
+"your project needs."
+msgstr ""
+
+#: includes/pages/gs-integration.php:1061
+msgid "Priority Technical Support"
+msgstr ""
+
+#: includes/pages/gs-integration.php:1063
+msgid ""
+"Get fast assistance from our expert team for setup, troubleshooting, and "
+"optimization."
+msgstr ""
+
+#: includes/pages/gs-integration.php:1075
+#: includes/pages/gs-integration.php:1265
+msgid "View Pro Features"
+msgstr ""
+
+#: includes/pages/gs-integration.php:1101
+msgid "Service Account Google Sheets Integration"
+msgstr ""
+
+#: includes/pages/gs-integration.php:1103
+msgid ""
+"Securely connect CF7 to Google Sheets using a Google Cloud Service Account "
+"JSON key. Ideal for automated server-to-server syncing without requiring "
+"manual Google login."
+msgstr ""
+
+#: includes/pages/gs-integration.php:1139
+msgid "Secure JSON Authentication"
+msgstr ""
+
+#: includes/pages/gs-integration.php:1141
+msgid ""
+"Authenticate using a secure Google Cloud JSON key file for direct and "
+"encrypted communication with Google Sheets."
+msgstr ""
+
+#: includes/pages/gs-integration.php:1173
+msgid "No Authentication Login Required"
+msgstr ""
+
+#: includes/pages/gs-integration.php:1175
+msgid ""
+"Enable automatic background syncing without requiring Google account sign-in "
+"during setup."
+msgstr ""
+
+#: includes/pages/gs-integration.php:1209
+msgid "Direct Spreadsheet Access"
+msgstr ""
+
+#: includes/pages/gs-integration.php:1211
+msgid ""
+"Share your Google Sheet with the service account email to enable automatic "
+"data transfer."
+msgstr ""
+
+#: includes/pages/gs-integration.php:1245
+msgid "Production-Ready & Reliable"
+msgstr ""
+
+#: includes/pages/gs-integration.php:1247
+msgid ""
+"Built for stable, uninterrupted syncing in professional and high-traffic "
+"environments."
+msgstr ""
+
+#: includes/pages/gs-integration.php:1297
+#: includes/pages/gs-service-integration.php:233
+msgid "Deactivate Integration"
+msgstr ""
+
+#: includes/pages/gs-integration.php:1302
+msgid ""
+"Are you sure you want to deactivate Google Sheets integration?\n"
+"\n"
+"            This will stop syncing your form entries."
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:73
+msgid ""
+"Manage the notices displayed on your connected forms and your website’s "
+"Privacy Policy page. Customize the messages to explain how submitted "
+"information may be used and stored."
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:78
+msgid "Enable GDPR Notice"
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:81
+msgid ""
+"Display a notice below Contact Form 7 forms connected to Google Sheets "
+"through GSheetConnector."
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:121
+msgid ""
+"You can customize this message using the text editor below. The notice is "
+"displayed only when this setting is enabled."
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:132
+msgid "Enable “Powered by GSheetConnector” credit"
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:135
+msgid "Show a small credit link below your Contact Form 7 forms."
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:160
+msgid "Preview of the branding credit"
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:167
+msgid "Display"
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:172
+msgid "Visible beneath the form notice"
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:177
+msgid "Hidden"
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:186
+msgid "Add rel=\"nofollow\" to the branding link"
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:197
+msgid "Enable Privacy Policy Notice"
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:200
+msgid ""
+"Choose where to display a privacy notice on your website’s designated "
+"Privacy Policy page."
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:220
+msgid "Display On"
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:233
+msgid "Shown automatically on your site’s designated Privacy Policy page:"
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:243
+msgid "View Privacy Policy Page"
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:249
+msgid ""
+"No Privacy Policy page has been selected. Please configure one in Settings → "
+"Privacy."
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:278
+msgid ""
+"Customize this message to match your website`s data practices. The notice is "
+"displayed according to the setting selected above."
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:286
+msgid "GDPR Notices"
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:292
+msgid "Form Preview"
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:334
+msgid "No Contact Form 7 forms found."
+msgstr ""
+
+#: includes/pages/gs-privacy-gdpr.php:356
+msgid "Save Settings sucessfull."
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:20
+msgid "Unlock Role-Based Access Control"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:30
+msgid "Allow specific WordPress roles"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:31
+msgid "Enable/disable integration access"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:32
+msgid "Control form feed visibility"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:33
+msgid "Restrict settings management"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:38
+msgid "Security Control"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:41
+msgid "Prevent unauthorized changes"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:42
+msgid "Secure Google Sheet credentials"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:43
+msgid "Role-based configuration control"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:44
+msgid "Protect integration settings"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:49
+msgid "Management Benefits"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:52
+msgid "Grant access to trusted editors"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:53
+msgid "Hide settings from subscribers"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:54
+msgid "Team-based permission structure"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:55
+msgid "Improved dashboard security"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:60
+msgid "Audit & Monitoring"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:63
+msgid "Track role-based changes"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:64
+msgid "Monitor integration access"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:65
+msgid "Review permission updates"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:66
+msgid "Maintain admin accountability"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:85
+msgid "Access Management"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:86
+msgid ""
+"Plugin Access controls main plugin settings, while Form Permissions controls "
+"access inside Contact Form 7 forms."
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:90
+msgid "Plugin Access Control"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:91
+msgid "Control who can access and manage the GSheetConnector plugin settings."
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:94
+#: includes/pages/gs-role-settings.php:128
+msgid "Administrator"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:98
+#: includes/pages/gs-role-settings.php:132
+msgid "Editor"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:101
+#: includes/pages/gs-role-settings.php:135
+msgid "Author"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:104
+#: includes/pages/gs-role-settings.php:138
+msgid "Contributor"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:108
+#: includes/pages/gs-role-settings.php:142
+msgid "Permission Guidelines"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:110
+msgid "Control which user roles can access the GSheetConnector plugin"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:111
+msgid "Allow selected users to manage Google Sheets integration settings"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:112
+msgid ""
+"Restrict access to sensitive features like feeds, logs, and configurations"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:113
+msgid "Only enabled roles will see the plugin menu in the admin panel"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:114
+#: includes/pages/gs-role-settings.php:148
+msgid "Recommended: Allow only Administrators and trusted Editors"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:124
+msgid "Form Permissions"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:125
+msgid ""
+"Control who can configure Google Sheets integration inside Contact Form 7 "
+"forms."
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:144
+msgid ""
+"Control which user roles can access Google Sheet settings inside Contact "
+"Form 7"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:145
+msgid "Allow users to configure sheet connections in individual forms"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:146
+msgid "Manage access to \"Google Sheet Pro\" tab in CF7 form editor"
+msgstr ""
+
+#: includes/pages/gs-role-settings.php:147
+msgid "Prevent unauthorized users from modifying form integrations"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:15
+msgid "Google Sheets Integration"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:17
+msgid "Service Account"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:25
+msgid ""
+"Connect CF7 to Google Sheets using a secure service account. Upload your "
+"JSON credentials and share your spreadsheet with the service account email "
+"to enable syncing."
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:29
+msgid "Upload or paste your JSON credentials"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:37
+msgid "Service Account JSON File"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:51
+msgid "Paste your service account JSON credentials here..."
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:57
+msgid "This JSON file is used for authentication and is stored securely."
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:97
+msgid "Upload JSON File"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:99
+msgid "Click to select your .json file"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:109
+msgid ""
+"Choose your service account JSON file. Its contents will be auto-filled "
+"above."
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:123
+msgid "Save"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:136
+msgid ""
+"To enable syncing, share your Google Sheet with the service account email "
+"connected to this plugin and grant Editor access."
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:148
+msgid "Service Account Email"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:150
+msgid ""
+"Your Google Sheet must be shared with this service account email and granted "
+"Editor access to enable data synchronization."
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:172
+msgid "Copied sucessfully"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:184
+msgid "Share sheet for sync"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:241
+msgid ""
+"Are you sure you want to deactivate Google Sheets integration? This will "
+"stop syncing your form entries."
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:310
+msgid ""
+"Follow these step-by-step instructions to create and configure your Google "
+"service account and securely connect it with CF7."
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:326
+msgid "Step-1 Open Google Cloud > Service Accounts"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:328
+msgid ""
+"Open your Google Cloud project and go to IAM & Admin > Service Accounts to "
+"manage service identities."
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:348
+msgid "Navigate to Service Accounts"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:370
+msgid "Step-2 Create a New Service Account"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:370
+msgid ""
+"Click Create Service Account and enter a meaningful name like ex.CF7 Forms "
+"GSheet."
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:388
+msgid "Create a Service Account"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:402
+msgid "Step-3 Fill Service Account Details"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:402
+msgid "Add Service Account Name & ID"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:420
+msgid "Google Console"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:438
+msgid "Step-4 Open Service Account Keys Section"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:438
+msgid ""
+"Open the created service account and switch to the Keys tab to generate "
+"credentials."
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:456
+msgid "Go to Service Account → Keys"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:478
+msgid "Step-5 Download JSON Key File"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:478
+#: includes/pages/gs-service-integration.php:516
+msgid "Select JSON format and download the key file securely to your computer."
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:496
+msgid "Download JSON Key File"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:516
+msgid "Step-6 Upload JSON Key in CF7"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:534
+msgid "Check our detailed guideline"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:564
+msgid "How to Connect Google Sheets"
+msgstr ""
+
+#: includes/pages/gs-service-integration.php:570
+msgid ""
+"This guide shows how to share your Google Sheet with the connected service "
+"account and grant editor access for seamless synchronization."
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:31
+msgid "Sheet Sync Feeds"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:45
+msgid ""
+"Create, connect, manage, and monitor how your form submissions are "
+"automatically synced to Google Sheets in real time."
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:59
+msgid "+ Add Form Feed"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:67
+msgid "- Close Form Feed"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:81
+msgid "Create Sheet Sync Feeds"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:89
+msgid ""
+"Enter feed name to start syncing form submissions with Google Sheets in real "
+"time."
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:129
+msgid "Submit"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:157
+#: includes/pages/multisheet-sheets-connection.php:399
+msgid "Form ID"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:181
+#: includes/pages/multisheet-sheets-connection.php:471
+msgid "Timestamp"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:197
+msgid "Connected Sheet"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:233
+#: includes/pages/multisheet-sheets-connection.php:431
+msgid "cf7 test"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:241
+#: includes/pages/multisheet-sheets-connection.php:455
+msgid "contact 4"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:249
+#: includes/pages/multisheet-sheets-connection.php:479
+msgid "May 9, 2026 7:38 pm (Asia/Kolkata)"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:281
+msgid "No spreadsheet connected"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:364
+msgid "Feed Details"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:380
+msgid ""
+"Displays the form and feed information used for Google Sheets "
+"synchronization."
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:515
+msgid "Enable Manual Google Sheets Configuration"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:531
+msgid ""
+"If you prefer to connect using your existing Google Sheet details, enable "
+"this option and enter the required sheet details to configure, Refer step-by-"
+"step in documentation"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:606
+msgid ""
+"Automatic configure your Google Sheets and start syncing form submissions in "
+"real time."
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:719
+msgid "Create Spreadsheet"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:761
+msgid "Fetch Sheets"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:783
+msgid "Click here"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:791
+msgid ""
+"to retrieve all accessible Google Sheets and update the dropdown in Form "
+"Feed settings. Use this after creating a new sheet or renaming a spreadsheet "
+"or tab."
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:846
+msgid "Sheet Name"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:900
+msgid "Sheet ID"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:906
+msgid ""
+"Paste the Spreadsheet ID from your Google Sheet URL. (Example: https://"
+"docs.google.com/spreadsheets/d/**SPREADSHEET_ID**/edit)"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:954
+msgid "Sheet Tab Name"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:1008
+msgid "Tab ID"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:1185
+msgid "Select All Fields"
+msgstr ""
+
+#: includes/pages/multisheet-sheets-connection.php:1394
+msgid "Enter a value"
+msgstr ""
+
+#: lib/google-sheets.php:746
+msgid "The spreadsheet returned no worksheets."
+msgstr ""
+
+#: lib/google-sheets.php:790
+msgid "Unexpected response from the Google Sheets API."
+msgstr ""
+
+#: lib/google-sheets.php:909
+msgid "The configured worksheet tab could not be found in the spreadsheet."
+msgstr ""
+
+#: lib/google-sheets.php:941
+msgid ""
+"The worksheet has no header row, so submitted fields cannot be mapped to "
+"columns."
+msgstr ""
+
+#. translators: 1: column letter reported by the API, 2: the range that was written.
+#: lib/google-sheets.php:1140
+#, php-format
+msgid ""
+"The row was appended starting at column %1$s instead of column A (%2$s); "
+"realigning it under the header row."
+msgstr ""
+
+#. Plugin URI of the plugin/theme
+msgid "https://wordpress.org/plugins/cf7-google-sheets-connector/"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid ""
+"Connect Contact Form 7 to Google Sheets and send form submissions to Google "
+"Sheets in a Real-Time"
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "GSheetConnector"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "https://www.gsheetconnector.com/"
+msgstr ""

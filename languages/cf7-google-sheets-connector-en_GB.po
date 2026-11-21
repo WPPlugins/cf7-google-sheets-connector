@@ -1,0 +1,2984 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GSheetConnector for CF7\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-21 16:34+0530\n"
+"PO-Revision-Date: 2026-11-21 17:26+0530\n"
+"Last-Translator: POForge <noreply@poforge.com>\n"
+"Language-Team: en_GB <noreply@poforge.com>\n"
+"Language: en_GB\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.9\n"
+
+msgid "11"
+msgstr "11"
+
+msgid "12"
+msgstr "12"
+
+msgid "13"
+msgstr "13"
+
+msgid "14"
+msgstr "14"
+
+msgid "15"
+msgstr "15"
+
+msgid "Idle while CF7 Google Sheet Connector PRO is active."
+msgstr "Idle while CF7 Google Sheet Connector PRO is active."
+
+msgid ""
+"Google Sheet Connector Add-on requires Contact Form 7 plugin to be installed and "
+"activated."
+msgstr ""
+"Google Sheet Connector Add-on requires the Contact Form 7 plugin to be installed "
+"and activated."
+
+msgid "You are not allowed to access this page."
+msgstr "You are not allowed to access this page."
+
+msgid "ID"
+msgstr "ID"
+
+msgid "Loading…"
+msgstr "Loading…"
+
+msgid "Unable to load entries."
+msgstr "Unable to load entries."
+
+msgid "Delete the selected entries? This cannot be undone."
+msgstr "Delete the selected entries? This cannot be undone."
+
+msgid "Contact Form 7 - GSheetConnector"
+msgstr "Contact Form 7 - GSheetConnector"
+
+msgid "Contact Form 7 form not found."
+msgstr "Contact Form 7 form not found."
+
+msgid "Invalid form."
+msgstr "Invalid form."
+
+msgid "Form not found."
+msgstr "Form not found."
+
+msgid "Imported Feed"
+msgstr "Imported Feed"
+
+msgid "Contact Form 7 is not active."
+msgstr "Contact Form 7 is not active."
+
+msgid "That file is not a valid form export."
+msgstr "That file is not a valid form export."
+
+msgid "Imported Form"
+msgstr "Imported Form"
+
+msgid "Could not save the imported form."
+msgstr "Could not save the imported form."
+
+msgid "Form and its Google Sheets Connector settings were imported successfully."
+msgstr "Form and its Google Sheets Connector settings were imported successfully."
+
+msgid "Form imported successfully."
+msgstr "Form imported successfully."
+
+msgid "%d saved entry in the file was not imported."
+msgstr "%d saved entry in the file was not imported."
+
+msgid "Failed to clear logs."
+msgstr "Failed to clear logs."
+
+msgid "Logs cleared successfully."
+msgstr "Logs cleared successfully."
+
+msgid "Invalid JSON: file is not a service_account type."
+msgstr "Invalid JSON: file is not a service_account type."
+
+msgid "Permission denied"
+msgstr "Permission denied"
+
+msgid "Invalid JSON format"
+msgstr "Invalid JSON format"
+
+msgid "No Contact Form 7 feeds found."
+msgstr "No Contact Form 7 feeds found."
+
+msgid "Authenticated Using Service Account"
+msgstr "Authenticated Using Service Account"
+
+msgid "Active plugins"
+msgstr "Active plugins"
+
+msgid "Access code can't be blank."
+msgstr "Access code can't be blank."
+
+msgid ""
+"Google did not accept this authorization. Please click \"Sign in with Google\" and "
+"try connecting again. If the problem continues, check the Error Logs below for "
+"details."
+msgstr ""
+"Google did not accept this authorisation. Please click \"Sign in with Google\" and "
+"try connecting again. If the problem continues, check the Error Logs below for "
+"details."
+
+msgid "Filesystem access is unavailable on this site."
+msgstr "Filesystem access is unavailable on this site."
+
+msgid "Automatic sheet configuration"
+msgstr "Automatic sheet configuration"
+
+msgid "Smart field mapping"
+msgstr "Smart field mapping"
+
+msgid "Conditional logic support"
+msgstr "Conditional logic support"
+
+msgid "Header and row customization"
+msgstr "Header and row customisation"
+
+msgid "Advanced mail tags"
+msgstr "Advanced mail tags"
+
+msgid "Real-time submission sync"
+msgstr "Real-time submission sync"
+
+msgid "Spreadsheet download option"
+msgstr "Spreadsheet download option"
+
+msgid "Service account"
+msgstr "Service account"
+
+msgid "Single Sheet Connection"
+msgstr "Single Sheet Connection"
+
+msgid "Multi Sheet Connection"
+msgstr "Multi Sheet Connection"
+
+msgid "Connected Email Account: %s"
+msgstr "Connected Email Account: %s"
+
+msgid "Manual Google Sheets Configuration"
+msgstr "Manual Google Sheets Configuration"
+
+msgid "Connect your Google Sheet by entering the required sheet information."
+msgstr "Connect your Google Sheet by entering the required sheet information."
+
+msgid "Red status means permission is missing. Please grant editor access."
+msgstr "Red status means permission is missing. Please grant editor access."
+
+msgid ""
+"After sharing the spreadsheet, refresh the page to view the updated sharing status."
+msgstr ""
+"After sharing the spreadsheet, refresh the page to view the updated sharing status."
+
+msgid "One-click configuration"
+msgstr "One-click configuration"
+
+msgid "Filter unwanted or incomplete entries"
+msgstr "Filter unwanted or incomplete entries"
+
+msgid "Create dynamic workflows automatically"
+msgstr "Create dynamic workflows automatically"
+
+msgid "Map data conditionally to sheet columns"
+msgstr "Map data conditionally to sheet columns"
+
+msgid "Support multiple conditions (AND / OR)"
+msgstr "Support multiple conditions (AND / OR)"
+
+msgid "Improve accuracy and reduce extra data"
+msgstr "Improve accuracy and reduce extra data"
+
+msgid "Sort by any column"
+msgstr "Sort by any column"
+
+msgid "Show Features ▼"
+msgstr "Show Features ▼"
+
+msgid "Hide Features ▲"
+msgstr "Hide Features ▲"
+
+msgid "Custom Mail Tags"
+msgstr "Custom Mail Tags"
+
+msgid ""
+"Control how and when your form data is sent to Google Sheets using powerful "
+"conditional rules. Automatic filter, route, and manage submissions based on user "
+"input."
+msgstr ""
+"Control how and when your form data is sent to Google Sheets using powerful "
+"conditional rules. Automatic filter, route, and manage submissions based on user "
+"input."
+
+msgid "your-name"
+msgstr "your-name"
+
+msgid "your-email"
+msgstr "your-email"
+
+msgid "your-subject"
+msgstr "your-subject"
+
+msgid "your-message"
+msgstr "your-message"
+
+msgid "No special mail tags available."
+msgstr "No special mail tags available."
+
+msgid ""
+"Map special mail tags with custom header name and save automatically to google "
+"sheet. "
+msgstr ""
+"Map special mail tags with custom header name and save automatically to Google "
+"Sheet."
+
+msgid "No custom mail tags available."
+msgstr "No custom mail tags available."
+
+msgid ""
+"The Enable Conditional Logic option in the field settings allows you to create "
+"rules to dynamically display or hide the submission to Google Sheet based on "
+"values."
+msgstr ""
+"The Enable Conditional Logic option in the field settings allows you to create "
+"rules to dynamically display or hide the submission to Google Sheet based on "
+"values."
+
+msgid "Form #%d"
+msgstr "Form #%d"
+
+msgid "No entries match the selected filters."
+msgstr "No entries match the selected filters."
+
+msgid "Send To SpreadSheet"
+msgstr "Send To SpreadSheet"
+
+msgid "Select bulk action"
+msgstr "Select bulk action"
+
+msgid "Bulk Actions"
+msgstr "Bulk Actions"
+
+msgid "Spread Sheet"
+msgstr "Spread Sheet"
+
+msgid "Export CSV"
+msgstr "Export CSV"
+
+msgid "Want to send entries to Google Sheets?"
+msgstr "Want to send entries to Google Sheets?"
+
+msgid ""
+"Export and sync your form submissions directly to Google Sheets to easily "
+"organize, filter, and manage your data in one place. Unlock this feature to "
+"simplify your workflow and access your entries anytime."
+msgstr ""
+"Export and sync your form submissions directly to Google Sheets to easily "
+"organise, filter, and manage your data in one place. Unlock this feature to "
+"simplify your workflow and access your entries anytime."
+
+msgid "Want to download your form entries?"
+msgstr "Want to download your form entries?"
+
+msgid ""
+"Export your form entries as a CSV file and use them in Sheets. You can sort, "
+"filter, and manage everything more easily."
+msgstr ""
+"Export your form entries as a CSV file and use them in Sheets. You can sort, "
+"filter, and manage everything more easily."
+
+msgid "This view requires a specific form."
+msgstr "This view requires a specific form."
+
+msgid "Invalid bulk action."
+msgstr "Invalid bulk action."
+
+msgid "No entries selected."
+msgstr "No entries selected."
+
+msgid "There’s something wrong with your code…"
+msgstr "There’s something wrong with your code…"
+
+msgid "%s item"
+msgstr "%s item"
+
+msgid "Contact Forms (CF7) connected with Google Sheets."
+msgstr "Contact Forms (CF7) connected with Google Sheets."
+
+msgid "Not valid contact form"
+msgstr "Not valid contact form"
+
+msgid "Back to Forms"
+msgstr "Back to Forms"
+
+msgid "Move Fields box down"
+msgstr "Move Fields box down"
+
+msgid "Toggle panel: Fields"
+msgstr "Toggle panel: Fields"
+
+msgid "Sending entries to Google Sheets in bulk is available in the Pro version."
+msgstr "Sending entries to Google Sheets in bulk is available in the Pro version."
+
+msgid "Single Sheet connection Sync Error:"
+msgstr "Single Sheet connection Sync Error:"
+
+msgid "Data synced successfully for Single Sheet Connection."
+msgstr "Data synced successfully for Single Sheet Connection."
+
+msgid "Unknown response from Google Sheets API for Single Sheet Connection."
+msgstr "Unknown response from Google Sheets API for Single Sheet Connection."
+
+msgid "Multi Sheet connection Sync Error:"
+msgstr "Multi Sheet connection Sync Error:"
+
+msgid "Data synced successfully for Multi Sheet Connection."
+msgstr "Data synced successfully for Multi Sheet Connection."
+
+msgid "Unknown response from Google Sheets API for Multi Sheet Connection."
+msgstr "Unknown response from Google Sheets API for Multi Sheet Connection."
+
+msgid "Count"
+msgstr "Count"
+
+msgid ""
+"Sync Contact Form 7 data with Google Sheets in real-time effortlessly and "
+"accurately."
+msgstr ""
+"Sync Contact Form 7 data with Google Sheets in real-time effortlessly and "
+"accurately."
+
+msgid "Integration of Contact Form with Google Sheet"
+msgstr "Integration of Contact Form with Google Sheet"
+
+msgid "How to Save Uploaded Files to Google Drive"
+msgstr "How to Save Uploaded Files to Google Drive"
+
+msgid "Plugin Settings – PRO Version"
+msgstr "Plugin Settings – PRO Version"
+
+msgid "CF7 Database – PRO Version"
+msgstr "CF7 Database – PRO Version"
+
+msgid "CF7 Conditional Logic – PRO Version"
+msgstr "CF7 Conditional Logic – PRO Version"
+
+msgid ""
+"Track how your Contact Form 7 submissions are coming in and which ones still need "
+"attention."
+msgstr ""
+"Track how your Contact Form 7 submissions are coming in and which ones still need "
+"attention."
+
+msgid "All Forms"
+msgstr "All Forms"
+
+msgid "Entries Over Time (Last 30 Days)"
+msgstr "Entries Over Time (Last 30 Days)"
+
+msgid "The requested package is not from a trusted source."
+msgstr "The requested package is not from a trusted source."
+
+msgid ""
+"You`re using CF7 Google Sheet Connector Lite. To unlock more features consider "
+msgstr ""
+"You’re using CF7 Google Sheet Connector Lite. To unlock more features consider "
+
+msgid "Unlock Advance Features of CF7 Google Sheet Connector Pro"
+msgstr "Unlock Advance Features of CF7 Google Sheet Connector Pro"
+
+msgid "CF7 Database"
+msgstr "CF7 Database"
+
+msgid "Plugin preferences updated successfully"
+msgstr "Plugin preferences updated successfully"
+
+msgid "Submissions"
+msgstr "Submissions"
+
+msgid "Unread Only"
+msgstr "Unread Only"
+
+msgid "Read Only"
+msgstr "Read Only"
+
+msgid ""
+"Browse, filter, and manage every Contact Form 7 submission stored in your database."
+msgstr ""
+"Browse, filter, and manage every Contact Form 7 submission stored in your database."
+
+msgid "%d / Page"
+msgstr "%d / Page"
+
+msgid "Previous page"
+msgstr "Previous page"
+
+msgid "Next page"
+msgstr "Next page"
+
+msgid "Go to"
+msgstr "Go to"
+
+msgid "CF7 Database Manager"
+msgstr "CF7 Database Manager"
+
+msgid ""
+"Store and manage Contact Form 7 submissions securely inside your WordPress "
+"dashboard. Enable database storage to keep a backup of all form entries."
+msgstr ""
+"Store and manage Contact Form 7 submissions securely inside your WordPress "
+"dashboard. Enable database storage to keep a backup of all form entries."
+
+msgid "Save data successfully"
+msgstr "Save data successfully"
+
+msgid "Recent Entries"
+msgstr "Recent Entries"
+
+msgid "No entries have been recorded yet."
+msgstr "No entries have been recorded yet."
+
+msgid "Field List - "
+msgstr "Field List - "
+
+msgid ""
+"Map mail tags with custom header name and save automatically to google sheet. "
+msgstr ""
+"Map mail tags with custom header name and save automatically to Google Sheet."
+
+msgid "Click Here Demo"
+msgstr "Click Here Demo"
+
+msgid "Sheet URL (Click Here to view Sheet with submitted data.)"
+msgstr "Sheet URL (Click Here to view Sheet with submitted data.)"
+
+msgid "CF7 Google Sheet Connector PRO Features"
+msgstr "CF7 Google Sheet Connector PRO Features"
+
+msgid "Google sheets API (Up-to date )"
+msgstr "Google sheets API (Up-to date )"
+
+msgid "Support WordPress multisite"
+msgstr "Support WordPress multisite"
+
+msgid "Add Special Mail Tags"
+msgstr "Add Special Mail Tags"
+
+msgid "10-day, Money-back Guarantee"
+msgstr "10-day, Money-back Guarantee"
+
+msgid "Custom tags can be Add"
+msgstr "Custom tags can be added"
+
+msgid "Buy Now - $39.00"
+msgstr "Buy Now - £39.00"
+
+msgid "Why isn’t the data send to spreadsheet? CF7 Submit is just Spinning."
+msgstr "Why isn’t the data sent to the spreadsheet? CF7 Submit is just spinning."
+
+msgid "Wrong access code ( Check debug log )"
+msgstr "Wrong access code ( Check debug log )"
+
+msgid ""
+"Wrong Column name mapping( Column names are the contact form mail-tags. It cannot "
+"have underscore or any special characters )"
+msgstr ""
+"Wrong Column name mapping ( Column names are the contact form mail-tags. It cannot "
+"have underscores or any special characters )"
+
+msgid "How to configure your Spreadsheet with CF7 to Spreadsheet plugin?"
+msgstr "How to configure your Spreadsheet with CF7 to Spreadsheet plugin?"
+
+msgid "Go to the Current Working Contact Form7 and edit it."
+msgstr "Go to the Current Working Contact Form 7 and edit it."
+
+msgid "Then click on the Google Sheet tab."
+msgstr "Then click on the Google Sheet tab."
+
+msgid ""
+"Enter Google Sheet name and Google Sheet tab name inside the Google Sheet tab."
+msgstr ""
+"Enter Google Sheet name and Google Sheet tab name inside the Google Sheet tab."
+
+msgid ""
+"1) Enable debug by adding&nbsp;following in your wp-config.php file before /* "
+"That’s all, stop editing! Happy blogging."
+msgstr ""
+"1) Enable debug by adding&nbsp;the following in your wp-config.php file before /* "
+"That’s all, stop editing! Happy blogging."
+
+msgid ""
+"define(‘WP_DEBUG’, true); define(‘WP_DEBUG_LOG’, true); define(‘SCRIPT_DEBUG’, "
+"true); define(‘SAVEQUERIES’, true);"
+msgstr ""
+"define(‘WP_DEBUG’, true); define(‘WP_DEBUG_LOG’, true); define(‘SCRIPT_DEBUG’, "
+"true); define(‘SAVEQUERIES’, true);"
+
+msgid ""
+"And then try to activate the plugin again. This will create a debug.log under wp-"
+"content folder.&nbsp;Check for cf7 google sheet connector error if so send us the "
+"file at support@westerndeal.com"
+msgstr ""
+"And then try to activate the plugin again. This will create a debug.log under wp-"
+"content folder.&nbsp;Check for cf7 google sheet connector error; if so send us the "
+"file at support@westerndeal.com"
+
+msgid ""
+"2) Check the log that is created by CF7 google sheet. For that click “View” from "
+"goggle sheet integration page. Let us know if there is any error we will assist "
+"you."
+msgstr ""
+"2) Check the log that is created by CF7 google sheet. For that click “View” from "
+"Google Sheet integration page. Let us know if there is any error; we will assist "
+"you."
+
+msgid ""
+"3) Check what other CF7 extension you are using. Deactivate one by one and check "
+"if there is any conflict."
+msgstr ""
+"3) Check what other CF7 extensions you are using. Deactivate one by one and check "
+"if there is any conflict."
+
+msgid ""
+"On the&nbsp;<code>Admin Panel &gt; Contact form 7 &gt; Google Sheets</"
+"code>&nbsp;screen, click the “Get Code” button."
+msgstr ""
+"On the&nbsp;<code>Admin Panel &gt; Contact form 7 &gt; Google Sheets</"
+"code>&nbsp;screen, click the “Get Code” button."
+
+msgid ""
+"Now you can paste this code back on the&nbsp;<code>Admin Panel &gt; Contact form 7 "
+"&gt; Google Sheets</code>&nbsp;screen."
+msgstr ""
+"Now you can paste this code back on the&nbsp;<code>Admin Panel &gt; Contact form 7 "
+"&gt; Google Sheets</code>&nbsp;screen."
+
+msgid "Value is not Saving in Google Sheet and Email Works."
+msgstr "Value is not Saving in Google Sheet and Email Works."
+
+msgid ""
+"Wrong Column name mapping ( Column names are the contact form mail-tags. It cannot "
+"have underscore or any special characters )"
+msgstr ""
+"Wrong Column name mapping ( Column names are the contact form mail-tags. It cannot "
+"have underscores or any special characters )"
+
+msgid ""
+"This is the place to go to reference different aspects of the theme. Our online "
+"documentaiton is an incredible resource for learning the ins and outs."
+msgstr ""
+"This is the place to go to reference different aspects of the theme. Our online "
+"documentation is an incredible resource for learning the ins and outs."
+
+msgid "Google Sheets Integration for CF7"
+msgstr "Google Sheets Integration for CF7"
+
+msgid "Select how CF7 should authenticate with Google Sheets."
+msgstr "Select how CF7 should authenticate with Google Sheets."
+
+msgid ""
+"Sign in with your Google account to connect Contact Form 7 with Google Sheets. "
+"Once connected, your data syncs based on your settings. Learn more in the "
+"documentation"
+msgstr ""
+"Sign in with your Google account to connect Contact Form 7 with Google Sheets. "
+"Once connected, your data syncs based on your settings. Learn more in the "
+"documentation."
+
+msgid ""
+"<p class=\"fw-400 text-dark\"><strong>Google Drive</strong> and <strong>Google "
+"Sheets</strong> permissions were not granted during authentication with Google.</"
+"p>\n"
+"\n"
+"                                        <p class=\"fw-400 text-"
+"dark\"><strong>Refer to Step 4 in the Connection Guide shown alongside.</"
+"strong><br> Then, deactivate the connection and re-authorize it, ensuring both "
+"Google Drive and Google Sheets permissions are enabled.</p>"
+msgstr ""
+"<p class=\"fw-400 text-dark\"><strong>Google Drive</strong> and <strong>Google "
+"Sheets</strong> permissions were not granted during authentication with Google.</"
+"p>\n"
+"\n"
+"                                        <p class=\"fw-400 text-"
+"dark\"><strong>Refer to Step 4 in the Connection Guide shown alongside.</"
+"strong><br> Then, deactivate the connection and re-authorise it, ensuring both "
+"Google Drive and Google Sheets permissions are enabled.</p>"
+
+msgid ""
+"Updated Google API credentials are available. Reconnecting your Google account "
+"will apply them."
+msgstr ""
+"Updated Google API credentials are available. Reconnecting your Google account "
+"will apply them."
+
+msgid "Sign in with Google again"
+msgstr "Sign in with Google again"
+
+msgid ""
+"Connect CF7 to Google Sheets using your own Google Cloud project.\n"
+"\n"
+"                        Ideal for advanced users who need full API control, custom "
+"OAuth setup,\n"
+"\n"
+"                        and independent credential management."
+msgstr ""
+"Connect CF7 to Google Sheets using your own Google Cloud project.\n"
+"\n"
+"                        Ideal for advanced users who need full API control, custom "
+"OAuth setup,\n"
+"\n"
+"                        and independent credential management."
+
+msgid ""
+"Securely connect CF7 to Google Sheets using a Google Cloud Service Account JSON "
+"key. Ideal for automated server-to-server syncing without requiring manual Google "
+"login."
+msgstr ""
+"Securely connect CF7 to Google Sheets using a Google Cloud Service Account JSON "
+"key. Ideal for automated server-to-server syncing without requiring manual Google "
+"login."
+
+msgid ""
+"Are you sure you want to deactivate Google Sheets integration?\n"
+"\n"
+"            This will stop syncing your form entries."
+msgstr ""
+"Are you sure you want to deactivate Google Sheets integration?\n"
+"\n"
+"            This will stop syncing your form entries."
+
+msgid ""
+"Display a notice below Contact Form 7 forms connected to Google Sheets through "
+"GSheetConnector."
+msgstr ""
+"Display a notice below Contact Form 7 forms connected to Google Sheets through "
+"GSheetConnector."
+
+msgid "Show a small credit link below your Contact Form 7 forms."
+msgstr "Show a small credit link below your Contact Form 7 forms."
+
+msgid "Shown automatically on your site’s designated Privacy Policy page:"
+msgstr "Shown automatically on your site’s designated Privacy Policy page:"
+
+msgid ""
+"Customize this message to match your website`s data practices. The notice is "
+"displayed according to the setting selected above."
+msgstr ""
+"Customise this message to match your website’s data practices. The notice is "
+"displayed according to the setting selected above."
+
+msgid "No Contact Form 7 forms found."
+msgstr "No Contact Form 7 forms found."
+
+msgid "Save Settings sucessfull."
+msgstr "Save Settings successfully."
+
+msgid ""
+"Plugin Access controls main plugin settings, while Form Permissions controls "
+"access inside Contact Form 7 forms."
+msgstr ""
+"Plugin Access controls main plugin settings, while Form Permissions controls "
+"access inside Contact Form 7 forms."
+
+msgid "Editor"
+msgstr "Editor"
+
+msgid "Contributor"
+msgstr "Contributor"
+
+msgid ""
+"Control who can configure Google Sheets integration inside Contact Form 7 forms."
+msgstr ""
+"Control who can configure Google Sheets integration inside Contact Form 7 forms."
+
+msgid ""
+"Control which user roles can access Google Sheet settings inside Contact Form 7"
+msgstr ""
+"Control which user roles can access Google Sheet settings inside Contact Form 7"
+
+msgid "Manage access to \"Google Sheet Pro\" tab in CF7 form editor"
+msgstr "Manage access to \"Google Sheet Pro\" tab in CF7 form editor"
+
+msgid ""
+"Connect CF7 to Google Sheets using a secure service account. Upload your JSON "
+"credentials and share your spreadsheet with the service account email to enable "
+"syncing."
+msgstr ""
+"Connect CF7 to Google Sheets using a secure service account. Upload your JSON "
+"credentials and share your spreadsheet with the service account email to enable "
+"syncing."
+
+msgid ""
+"Follow these step-by-step instructions to create and configure your Google service "
+"account and securely connect it with CF7."
+msgstr ""
+"Follow these step-by-step instructions to create and configure your Google service "
+"account and securely connect it with CF7."
+
+msgid ""
+"Click Create Service Account and enter a meaningful name like ex.CF7 Forms GSheet."
+msgstr ""
+"Click Create Service Account and enter a meaningful name like ex.CF7 Forms GSheet."
+
+msgid "Step-6 Upload JSON Key in CF7"
+msgstr "Step-6 Upload JSON Key in CF7"
+
+msgid ""
+"Enter feed name to start syncing form submissions with Google Sheets in real time."
+msgstr ""
+"Enter feed name to start syncing form submissions with Google Sheets in real time."
+
+msgid "cf7 test"
+msgstr "cf7 test"
+
+msgid "contact 4"
+msgstr "contact 4"
+
+msgid "May 9, 2026 7:38 pm (Asia/Kolkata)"
+msgstr "May 9, 2026 7:38 pm (Asia/Kolkata)"
+
+msgid "The spreadsheet returned no worksheets."
+msgstr "The spreadsheet returned no worksheets."
+
+msgid "Unexpected response from the Google Sheets API."
+msgstr "Unexpected response from the Google Sheets API."
+
+msgid "The configured worksheet tab could not be found in the spreadsheet."
+msgstr "The configured worksheet tab could not be found in the spreadsheet."
+
+msgid ""
+"The worksheet has no header row, so submitted fields cannot be mapped to columns."
+msgstr ""
+"The worksheet has no header row, so submitted fields cannot be mapped to columns."
+
+msgid ""
+"The row was appended starting at column %1$s instead of column A (%2$s); "
+"realigning it under the header row."
+msgstr ""
+"The row was appended starting at column %1$s instead of column A (%2$s); "
+"realigning it under the header row."
+
+msgid "https://wordpress.org/plugins/cf7-google-sheets-connector/"
+msgstr "https://wordpress.org/plugins/cf7-google-sheets-connector/"
+
+msgid ""
+"Connect Contact Form 7 to Google Sheets and send form submissions to Google Sheets "
+"in a Real-Time"
+msgstr ""
+"Connect Contact Form 7 to Google Sheets and send form submissions to Google Sheets "
+"in Real-Time."
+
+msgid "Settings"
+msgstr "Settings"
+
+msgid "View Documentation"
+msgstr "View Documentation"
+
+msgid "Docs"
+msgstr "Docs"
+
+msgid "Get Support"
+msgstr "Get Support"
+
+msgid "Support"
+msgstr "Support"
+
+msgid "Google Sheets"
+msgstr "Google Sheets"
+
+msgid "Date"
+msgstr "Date"
+
+msgid "Form Name"
+msgstr "Form Name"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Actions"
+msgstr "Actions"
+
+msgid "Select All"
+msgstr "Select All"
+
+msgid "Upgrade to Pro"
+msgstr "Upgrade to Pro"
+
+msgid "Permission denied."
+msgstr "Permission denied."
+
+msgid "Invalid form ID."
+msgstr "Invalid form ID."
+
+msgid ""
+"Your form submission will be securely sent to and stored in Google Sheets to help "
+"us process your request and respond to your inquiry."
+msgstr ""
+"Your form submission will be securely sent to and stored in Google Sheets to help "
+"us process your request and respond to your inquiry."
+
+msgid "Powered by"
+msgstr "Powered by"
+
+msgid "Privacy Policy"
+msgstr "Privacy Policy"
+
+msgid "GSheetConnector Privacy Policy"
+msgstr "GSheetConnector Privacy Policy"
+
+msgid "Contact Form Submissions and Google Sheets Integration"
+msgstr "Contact Form Submissions and Google Sheets Integration"
+
+msgid ""
+"When you submit an inquiry through our website's contact forms, we collect the "
+"personal information you provide, such as your name, email address, phone number, "
+"and message details, for the purpose of processing your submission, responding to "
+"your inquiry, and providing relevant support."
+msgstr ""
+"When you submit an inquiry through our website's contact forms, we collect the "
+"personal information you provide, such as your name, email address, phone number, "
+"and message details, for the purpose of processing your submission, responding to "
+"your inquiry, and providing relevant support."
+
+msgid "Use of Third-Party Services"
+msgstr "Use of Third-Party Services"
+
+msgid ""
+"To manage and process form submissions, we may use the following third-party "
+"services:"
+msgstr ""
+"To manage and process form submissions, we may use the following third-party "
+"services:"
+
+msgid "Google Sheets (Google LLC):"
+msgstr "Google Sheets (Google LLC):"
+
+msgid ""
+"When a form is connected to Google Sheets, the submitted information may be "
+"transmitted to and stored in the connected Google spreadsheet. This allows us to "
+"organize submissions, manage inquiries, and follow up on requests. Google's "
+"handling of personal information is described in its"
+msgstr ""
+"When a form is connected to Google Sheets, the submitted information may be "
+"transmitted to and stored in the connected Google spreadsheet. This allows us to "
+"organise submissions, manage inquiries, and follow up on requests. Google's "
+"handling of personal information is described in its"
+
+msgid "GSheetConnector:"
+msgstr "GSheetConnector:"
+
+msgid ""
+"We use GSheetConnector to integrate supported website forms with Google Sheets. "
+"The integration facilitates the transfer of form submission data between the "
+"website and the connected Google services. For more information about "
+"GSheetConnector's data handling practices, please review the"
+msgstr ""
+"We use GSheetConnector to integrate supported website forms with Google Sheets. "
+"The integration facilitates the transfer of form submission data between the "
+"website and the connected Google services. For more information about "
+"GSheetConnector's data handling practices, please review the"
+
+msgid "Data Sharing and Retention"
+msgstr "Data Sharing and Retention"
+
+msgid ""
+"We do not sell personal information collected through our contact forms. Access to "
+"submitted information is limited to authorized personnel and service providers as "
+"necessary for the purposes described in this policy."
+msgstr ""
+"We do not sell personal information collected through our contact forms. Access to "
+"submitted information is limited to authorised personnel and service providers as "
+"necessary for the purposes described in this policy."
+
+msgid ""
+"We retain personal information only for as long as reasonably necessary to fulfill "
+"the purpose for which it was collected, provide support, maintain relevant "
+"records, or comply with applicable legal obligations. When the information is no "
+"longer required, we take appropriate steps to delete it, subject to applicable "
+"retention requirements."
+msgstr ""
+"We retain personal information only for as long as reasonably necessary to fulfil "
+"the purpose for which it was collected, provide support, maintain relevant "
+"records, or comply with applicable legal obligations. When the information is no "
+"longer required, we take appropriate steps to delete it, subject to applicable "
+"retention requirements."
+
+msgid "Your Privacy Rights"
+msgstr "Your Privacy Rights"
+
+msgid ""
+"Depending on your location and applicable data protection laws, you may have the "
+"right to request access to, correction of, or deletion of your personal "
+"information, or to object to or restrict certain processing activities. To "
+"exercise applicable rights or ask questions about how your information is handled, "
+"please contact us using the contact details provided on this website."
+msgstr ""
+"Depending on your location and applicable data protection laws, you may have the "
+"right to request access to, correction of, or deletion of your personal "
+"information, or to object to or restrict certain processing activities. To "
+"exercise applicable rights or ask questions about how your information is handled, "
+"please contact us using the contact details provided on this website."
+
+msgid "Privacy, GDPR & Branding settings saved successfully."
+msgstr "Privacy, GDPR & Branding settings saved successfully."
+
+msgid "Your uploaded JSON key is invalid."
+msgstr "Your uploaded JSON key is invalid."
+
+msgid "Feed Name"
+msgstr "Feed Name"
+
+msgid "Sheet URL"
+msgstr "Sheet URL"
+
+msgid "Not connected"
+msgstr "Not connected"
+
+msgid "Authenticated Using Existing Method"
+msgstr "Authenticated Using Existing Method"
+
+msgid ".htaccess Rules"
+msgstr ".htaccess Rules"
+
+msgid "The main WordPress directory"
+msgstr "The main WordPress directory"
+
+msgid "The wp-content directory"
+msgstr "The wp-content directory"
+
+msgid "The uploads directory"
+msgstr "The uploads directory"
+
+msgid "The plugins directory"
+msgstr "The plugins directory"
+
+msgid "The themes directory"
+msgstr "The themes directory"
+
+msgid "Existing"
+msgstr "Existing"
+
+msgid "Service"
+msgstr "Service"
+
+msgid "Existing Client / Secret Key (Auto Setup)."
+msgstr "Existing Client / Secret Key (Auto Setup)."
+
+msgid "Google Sheets Setup Required"
+msgstr "Google Sheets Setup Required"
+
+msgid "your selected Method is : "
+msgstr "your selected Method is : "
+
+msgid ""
+"To start sending form entries to Google Sheets, please connect your Google account "
+"first."
+msgstr ""
+"To start sending form entries to Google Sheets, please connect your Google account "
+"first."
+
+msgid "✔ Click on the Sign in with Google button"
+msgstr "✔ Click on the Sign in with Google button"
+
+msgid "✔ Log in using your Google account"
+msgstr "✔ Log in using your Google account"
+
+msgid "✔ Select the Google account where your Sheets are stored"
+msgstr "✔ Select the Google account where your Sheets are stored"
+
+msgid "✔ Grant access to: Google Drive & Google Sheets"
+msgstr "✔ Grant access to: Google Drive & Google Sheets"
+
+msgid "✔ Save the authentication code if prompted"
+msgstr "✔ Save the authentication code if prompted"
+
+msgid "Go to Integration Setup"
+msgstr "Go to Integration Setup"
+
+msgid "Service Account (Recommended)."
+msgstr "Service Account (Recommended)."
+
+msgid "To connect Google Sheets using Service Account:"
+msgstr "To connect Google Sheets using Service Account:"
+
+msgid "✔ Go to Google Cloud Console"
+msgstr "✔ Go to Google Cloud Console"
+
+msgid "✔ Create or select a project"
+msgstr "✔ Create or select a project"
+
+msgid "✔ Enable Google Sheets & Drive APIs"
+msgstr "✔ Enable Google Sheets & Drive APIs"
+
+msgid "✔ Create a Service Account"
+msgstr "✔ Create a Service Account"
+
+msgid "✔ Generate and download the JSON key"
+msgstr "✔ Generate and download the JSON key"
+
+msgid "✔ Upload the JSON file here"
+msgstr "✔ Upload the JSON file here"
+
+msgid "✔ Share your Google Sheet with the Service Account email"
+msgstr "✔ Share your Google Sheet with the Service Account email"
+
+msgid "Pro"
+msgstr "Pro"
+
+msgid "Google Account Connection"
+msgstr "Google Account Connection"
+
+msgid " Connected"
+msgstr " Connected"
+
+msgid "Google Spreadsheet Name"
+msgstr "Google Spreadsheet Name"
+
+msgid "Enter the exact name of your Google Spreadsheet (as shown in Google Sheets)."
+msgstr "Enter the exact name of your Google Spreadsheet (as shown in Google Sheets)."
+
+msgid "Please fill out this field"
+msgstr "Please fill out this field"
+
+msgid "Google Spreadsheet ID"
+msgstr "Google Spreadsheet ID"
+
+msgid "Paste the Spreadsheet ID from your Google Sheet URL. (Example: "
+msgstr "Paste the Spreadsheet ID from your Google Sheet URL. (Example: "
+
+msgid "Google Spreadsheet Tab Name"
+msgstr "Google Spreadsheet Tab Name"
+
+msgid ""
+"Enter the exact sheet tab name (e.g., Sheet1) from the bottom of your Google "
+"Spreadsheet."
+msgstr ""
+"Enter the exact sheet tab name (e.g., Sheet1) from the bottom of your Google "
+"Spreadsheet."
+
+msgid "Google Spreadsheet Tab ID"
+msgstr "Google Spreadsheet Tab ID"
+
+msgid "Get the Tab ID from your sheet URL after gid=."
+msgstr "Get the Tab ID from your sheet URL after gid=."
+
+msgid "View Spreadsheet"
+msgstr "View Spreadsheet"
+
+msgid "Google Sheets Connection"
+msgstr "Google Sheets Connection"
+
+msgid ""
+"Your Google Spreadsheet is securely connected and ready to receive form "
+"submissions in real time."
+msgstr ""
+"Your Google Spreadsheet is securely connected and ready to receive form "
+"submissions in real time."
+
+msgid "Connected Successfully"
+msgstr "Connected Successfully"
+
+msgid "Green status means the spreadsheet access is configured correctly."
+msgstr "Green status means the spreadsheet access is configured correctly."
+
+msgid "Sharing Required"
+msgstr "Sharing Required"
+
+msgid ""
+"Please share your Google Spreadsheet with the following service account to enable "
+"automatic syncing."
+msgstr ""
+"Please share your Google Spreadsheet with the following service account to enable "
+"automatic syncing."
+
+msgid "Copy"
+msgstr "Copy"
+
+msgid "Copied successfully!"
+msgstr "Copied successfully!"
+
+msgid "Green email indicates the spreadsheet is shared successfully."
+msgstr "Green email indicates the spreadsheet is shared successfully."
+
+msgid "Red email indicates access is missing. Please grant permission."
+msgstr "Red email indicates access is missing. Please grant permission."
+
+msgid "Unlock Advanced Features with Form Feeds"
+msgstr "Unlock Advanced Features with Form Feeds"
+
+msgid "Advanced options are available in PRO"
+msgstr "Advanced options are available in PRO"
+
+msgid "Get Advanced Features"
+msgstr "Get Advanced Features"
+
+msgid "Automatic Google Sheets Configuration"
+msgstr "Automatic Google Sheets Configuration"
+
+msgid "Auto fetch Google Sheets list"
+msgstr "Auto fetch Google Sheets list"
+
+msgid "Auto detect sheet tabs"
+msgstr "Auto detect sheet tabs"
+
+msgid "Real-time entry sync"
+msgstr "Real-time entry sync"
+
+msgid "Select Fields to Sync"
+msgstr "Select Fields to Sync"
+
+msgid "Drag & drop field reordering"
+msgstr "Drag & drop field reordering"
+
+msgid "Rename column headers"
+msgstr "Rename column headers"
+
+msgid "Select specific fields to sync"
+msgstr "Select specific fields to sync"
+
+msgid "Conditional Logic"
+msgstr "Conditional Logic"
+
+msgid "Apply rules based on form values"
+msgstr "Apply rules based on form values"
+
+msgid "Sync data only when conditions match"
+msgstr "Sync data only when conditions match"
+
+msgid "Header Settings"
+msgstr "Header Settings"
+
+msgid "Freeze header row"
+msgstr "Freeze header row"
+
+msgid "Custom font styling"
+msgstr "Custom font styling"
+
+msgid "Header & row color control"
+msgstr "Header & row colour control"
+
+msgid "Download spreadsheet as file"
+msgstr "Download spreadsheet as file"
+
+msgid ""
+"Automatic configure your Google Sheet and start syncing form submissions in real "
+"time."
+msgstr ""
+"Automatically configure your Google Sheet and start syncing form submissions in "
+"real time."
+
+msgid "Select"
+msgstr "Select"
+
+msgid "Create New"
+msgstr "Create New"
+
+msgid ""
+"Enable the fields you want to send to Google Sheets and rename columns if needed."
+msgstr ""
+"Enable the fields you want to send to Google Sheets and rename columns if needed."
+
+msgid "Field List"
+msgstr "Field List"
+
+msgid "Special Mail Tags"
+msgstr "Special Mail Tags"
+
+msgid "Process this feed if"
+msgstr "Process this feed if"
+
+msgid "All"
+msgstr "All"
+
+msgid "Any"
+msgstr "Any"
+
+msgid "of the following match:"
+msgstr "of the following match:"
+
+msgid "is"
+msgstr "is"
+
+msgid "is not"
+msgstr "is not"
+
+msgid "greater than"
+msgstr "greater than"
+
+msgid "less than"
+msgstr "less than"
+
+msgid "contains"
+msgstr "contains"
+
+msgid "starts with"
+msgstr "starts with"
+
+msgid "ends with"
+msgstr "ends with"
+
+msgid ""
+"Customize the appearance and behavior of your sheet headers and rows for better "
+"readability and organization."
+msgstr ""
+"Customise the appearance and behaviour of your sheet headers and rows for better "
+"readability and organisation."
+
+msgid "Header Behavior"
+msgstr "Header Behaviour"
+
+msgid "Freeze Header"
+msgstr "Freeze Header"
+
+msgid "Sheet Sorting"
+msgstr "Sheet Sorting"
+
+msgid "Sort Column"
+msgstr "Sort Column"
+
+msgid "Sort Order"
+msgstr "Sort Order"
+
+msgid "Ascending"
+msgstr "Ascending"
+
+msgid "Descending"
+msgstr "Descending"
+
+msgid "Header Style"
+msgstr "Header Style"
+
+msgid "Header Appearance"
+msgstr "Header Appearance"
+
+msgid "Font Style"
+msgstr "Font Style"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Italic"
+msgstr "Italic"
+
+msgid "Bold"
+msgstr "Bold"
+
+msgid "Font Size"
+msgstr "Font Size"
+
+msgid "Select size"
+msgstr "Select size"
+
+msgid "Font Color"
+msgstr "Font Colour"
+
+msgid "Row Style"
+msgstr "Row Style"
+
+msgid "Color Appearance"
+msgstr "Colour Appearance"
+
+msgid "Header Background"
+msgstr "Header Background"
+
+msgid "Odd Row Color"
+msgstr "Odd Row Colour"
+
+msgid "Even Row Color"
+msgstr "Even Row Colour"
+
+msgid "Row Appearance"
+msgstr "Row Appearance"
+
+msgid "Spreadsheet Download"
+msgstr "Spreadsheet Download"
+
+msgid "Download"
+msgstr "Download"
+
+msgid "Read"
+msgstr "Read"
+
+msgid "Unread"
+msgstr "Unread"
+
+msgid "View"
+msgstr "View"
+
+msgid "Delete"
+msgstr "Delete"
+
+msgid "Apply"
+msgstr "Apply"
+
+msgid "Upgrade to Unlock"
+msgstr "Upgrade to Unlock"
+
+msgid "Error Log"
+msgstr "Error Log"
+
+msgid ""
+"Error logs are saved in the database. Please clear them regularly to avoid "
+"increasing the database size."
+msgstr ""
+"Error logs are saved in the database. Please clear them regularly to avoid "
+"increasing the database size."
+
+msgid "Clear Logs"
+msgstr "Clear Logs"
+
+msgid "Download CSV"
+msgstr "Download CSV"
+
+msgid "Copy Logs"
+msgstr "Copy Logs"
+
+msgid "Error ID"
+msgstr "Error ID"
+
+msgid "Code"
+msgstr "Code"
+
+msgid "Message"
+msgstr "Message"
+
+msgid "Details"
+msgstr "Details"
+
+msgid "No error logs found."
+msgstr "No error logs found."
+
+msgid "Please rate"
+msgstr "Please rate"
+
+msgid "CF7 Google Sheet Connector"
+msgstr "CF7 Google Sheet Connector"
+
+msgid "on"
+msgstr "on"
+
+msgid "WordPress.org"
+msgstr "WordPress.org"
+
+msgid "to help us spread the word."
+msgstr "to help us spread the word."
+
+msgid "Version:"
+msgstr "Version:"
+
+msgid "Plugins"
+msgstr "Plugins"
+
+msgid "Fields"
+msgstr "Fields"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Welcome To GSheetConnector"
+msgstr "Welcome To GSheetConnector"
+
+msgid ""
+"GSheetConnector is a powerful automation plugin that syncs WordPress data with "
+"Google Sheets in real time. It supports WooCommerce, Easy Digital Downloads, and "
+"popular form plugins such as Contact Form 7, Gravity Forms, Elementor Forms, along "
+"with 10+ additional WordPress integrations for efficient data management."
+msgstr ""
+"GSheetConnector is a powerful automation plugin that syncs WordPress data with "
+"Google Sheets in real time. It supports WooCommerce, Easy Digital Downloads, and "
+"popular form plugins such as Contact Form 7, Gravity Forms, Elementor Forms, along "
+"with 10+ additional WordPress integrations for efficient data management."
+
+msgid "Existing Client / Secret Key (Auto Setup)"
+msgstr "Existing Client / Secret Key (Auto Setup)"
+
+msgid "Service Account (Recommended)"
+msgstr "Service Account (Recommended)"
+
+msgid "Auth Required"
+msgstr "Auth Required"
+
+msgid "Let's Connect"
+msgstr "Let's Connect"
+
+msgid "Setup Guide & Troubleshooting"
+msgstr "Setup Guide & Troubleshooting"
+
+msgid "Getting Started"
+msgstr "Getting Started"
+
+msgid "Installation Process"
+msgstr "Installation Process"
+
+msgid "Integration with Google (Existing Method)"
+msgstr "Integration with Google (Existing Method)"
+
+msgid "Integration with Google (Service Method)"
+msgstr "Integration with Google (Service Method)"
+
+msgid "Docs & Troubleshooting"
+msgstr "Docs & Troubleshooting"
+
+msgid "How to Enable Debugging in WordPress"
+msgstr "How to Enable Debugging in WordPress"
+
+msgid "Invalid OAuth2 token"
+msgstr "Invalid OAuth2 token"
+
+msgid "Change Date/Time Format and Time Zone in Google Sheets"
+msgstr "Change Date/Time Format and Time Zone in Google Sheets"
+
+msgid "Additional Resources"
+msgstr "Additional Resources"
+
+msgid "Integration with Google (Manual Method)"
+msgstr "Integration with Google (Manual Method)"
+
+msgid "Role Settings – PRO Version"
+msgstr "Role Settings – PRO Version"
+
+msgid "Plugins by Category"
+msgstr "Plugins by Category"
+
+msgid "Find the perfect connector for your WordPress workflow."
+msgstr "Find the perfect connector for your WordPress workflow."
+
+msgid "Contact Form Connectors"
+msgstr "Contact Form Connectors"
+
+msgid "6 plugins available"
+msgstr "6 plugins available"
+
+msgid "eCommerce Connectors"
+msgstr "eCommerce Connectors"
+
+msgid "2 plugins available"
+msgstr "2 plugins available"
+
+msgid "Page Builder Forms"
+msgstr "Page Builder Forms"
+
+msgid "3 plugins available"
+msgstr "3 plugins available"
+
+msgid "WP Core Connector"
+msgstr "WP Core Connector"
+
+msgid "1 plugin available"
+msgstr "1 plugin available"
+
+msgid "Free Plugins"
+msgstr "Free Plugins"
+
+msgid "12 plugins available"
+msgstr "12 plugins available"
+
+msgid "Need more support? We're here to help."
+msgstr "Need more support? We’re here to help."
+
+msgid "Submit a Support Ticket"
+msgstr "Submit a Support Ticket"
+
+msgid "Our fast and friendly support team is always happy to help!"
+msgstr "Our fast and friendly support team is always happy to help!"
+
+msgid "Entries Dashboard"
+msgstr "Entries Dashboard"
+
+msgid "Form"
+msgstr "Form"
+
+msgid "Total Entries"
+msgstr "Total Entries"
+
+msgid "New Today"
+msgstr "New Today"
+
+msgid "Entries by Status"
+msgstr "Entries by Status"
+
+msgid "View All Entries"
+msgstr "View All Entries"
+
+msgid "Entries"
+msgstr "Entries"
+
+msgid "Amazing Key Features"
+msgstr "Amazing Key Features"
+
+msgid "Everything You Need to Sync Data"
+msgstr "Everything You Need to Sync Data"
+
+msgid ""
+"Common features shared across every GSheetConnector Pro add-on built for "
+"reliability, flexibility, and scale."
+msgstr ""
+"Common features shared across every GSheetConnector Pro add-on built for "
+"reliability, flexibility, and scale."
+
+msgid "Google Sheets API v4"
+msgstr "Google Sheets API v4"
+
+msgid "One-Click Authentication"
+msgstr "One-Click Authentication"
+
+msgid "Authenticated Email Display"
+msgstr "Authenticated Email Display"
+
+msgid "Click & Fetch Automation"
+msgstr "Click & Fetch Automation"
+
+msgid "Create New Spreadsheet"
+msgstr "Create New Spreadsheet"
+
+msgid "Manual Sheet / Tab Name"
+msgstr "Manual Sheet / Tab Name"
+
+msgid "Automated Sheet & Tab"
+msgstr "Automated Sheet & Tab"
+
+msgid "Multiple Feeds to Sheets"
+msgstr "Multiple Feeds to Sheets"
+
+msgid "Drag-and-Drop Column Order"
+msgstr "Drag-and-Drop Column Order"
+
+msgid "Headers On / Off + Rename"
+msgstr "Headers On / Off + Rename"
+
+msgid "Image / PDF Attachment Link"
+msgstr "Image / PDF Attachment Link"
+
+msgid "Freeze & Color Headers"
+msgstr "Freeze & Colour Headers"
+
+msgid "Sync Past Entries"
+msgstr "Sync Past Entries"
+
+msgid "Role Management"
+msgstr "Role Management"
+
+msgid "Quick Configuration"
+msgstr "Quick Configuration"
+
+msgid "Multi-Language Support"
+msgstr "Multi-Language Support"
+
+msgid "Multi-Site Support"
+msgstr "Multi-Site Support"
+
+msgid "Latest WP & PHP Support"
+msgstr "Latest WP & PHP Support"
+
+msgid "View Full Features"
+msgstr "View Full Features"
+
+msgid "Processing"
+msgstr "Processing"
+
+msgid "Sheet"
+msgstr "Sheet"
+
+msgid "Instant"
+msgstr "Instant"
+
+msgid "Real-time updates"
+msgstr "Real-time updates"
+
+msgid "100%"
+msgstr "100%"
+
+msgid "Accuracy"
+msgstr "Accuracy"
+
+msgid "Flexible"
+msgstr "Flexible"
+
+msgid "Custom mapping"
+msgstr "Custom mapping"
+
+msgid "Video Tutorials"
+msgstr "Video Tutorials"
+
+msgid "You do not have permission to install plugin"
+msgstr "You do not have permission to install plugin"
+
+msgid "Missing required parameters"
+msgstr "Missing required parameters"
+
+msgid "Installation failed: "
+msgstr "Installation failed: "
+
+msgid "Plugin installed successfully"
+msgstr "Plugin installed successfully"
+
+msgid "Invalid security token"
+msgstr "Invalid security token"
+
+msgid "You do not have permission to activate plugin"
+msgstr "You do not have permission to activate plugin"
+
+msgid "Plugin slug is missing"
+msgstr "Plugin slug is missing"
+
+msgid "Plugin is already activated"
+msgstr "Plugin is already activated"
+
+msgid "Plugin activated successfully"
+msgstr "Plugin activated successfully"
+
+msgid "About GSheetConnector"
+msgstr "About GSheetConnector"
+
+msgid "Built by Experts. Trusted by Thousands."
+msgstr "Built by Experts. Trusted by Thousands."
+
+msgid ""
+"Led by experienced developers and powered by a passionate team, GSheetConnector "
+"helps WordPress users automate their workflows with confidence."
+msgstr ""
+"Led by experienced developers and powered by a passionate team, GSheetConnector "
+"helps WordPress users automate their workflows with confidence."
+
+msgid ""
+"We focus on building tools that are fast, secure, and easy to use - so you can "
+"spend less time managing data."
+msgstr ""
+"We focus on building tools that are fast, secure, and easy to use - so you can "
+"spend less time managing data."
+
+msgid "Meet Our Core Team"
+msgstr "Meet Our Core Team"
+
+msgid "Our Mission"
+msgstr "Our Mission"
+
+msgid ""
+"Our mission is to make form automation simple, secure, and reliable for every "
+"WordPress user - from beginners to enterprise teams."
+msgstr ""
+"Our mission is to make form automation simple, secure, and reliable for every "
+"WordPress user - from beginners to enterprise teams."
+
+msgid "Fast & Reliable Data Sync"
+msgstr "Fast & Reliable Data Sync"
+
+msgid "100% Secure Authentication"
+msgstr "100% Secure Authentication"
+
+msgid "Real-Time Google Sheets Updates"
+msgstr "Real-Time Google Sheets Updates"
+
+msgid "Easy Setup & Configuration"
+msgstr "Easy Setup & Configuration"
+
+msgid "Dedicated Support Team"
+msgstr "Dedicated Support Team"
+
+msgid "Forms Successfully Synced"
+msgstr "Forms Successfully Synced"
+
+msgid "Trusted by Active Users"
+msgstr "Trusted by Active Users"
+
+msgid "Reliable Uptime"
+msgstr "Reliable Uptime"
+
+msgid "Dedicated Support"
+msgstr "Dedicated Support"
+
+msgid "Add-ons & Extensions"
+msgstr "Add-ons & Extensions"
+
+msgid ""
+"Extend your Google Sheets integration with powerful add-ons. Install, manage, and "
+"activate extensions to unlock advanced features."
+msgstr ""
+"Extend your Google Sheets integration with powerful add-ons. Install, manage, and "
+"activate extensions to unlock advanced features."
+
+msgid ""
+"Easily connect Contact Form 7 to Google Sheets and automatically sync form "
+"submissions in real-time. Every entry is instantly added to your selected "
+"spreadsheet, helping you manage leads, inquiries, and customer data efficiently "
+"without manual export."
+msgstr ""
+"Easily connect Contact Form 7 to Google Sheets and automatically sync form "
+"submissions in real-time. Every entry is instantly added to your selected "
+"spreadsheet, helping you manage leads, inquiries, and customer data efficiently "
+"without manual export."
+
+msgid "Install"
+msgstr "Install"
+
+msgid "PRO"
+msgstr "PRO"
+
+msgid "WPForms Google Sheet Connector"
+msgstr "WPForms Google Sheet Connector"
+
+msgid ""
+"Integrate WPForms with Google Sheets and send form entries directly to your "
+"spreadsheet automatically. Track leads, manage customer data, and streamline "
+"reporting with seamless Google Sheets integration and real-time sync."
+msgstr ""
+"Integrate WPForms with Google Sheets and send form entries directly to your "
+"spreadsheet automatically. Track leads, manage customer data, and streamline "
+"reporting with seamless Google Sheets integration and real-time sync."
+
+msgid "Gravity Forms Google Sheet Connector"
+msgstr "Gravity Forms Google Sheet Connector"
+
+msgid ""
+"Connect Gravity Forms to Google Sheets and automatically push form submissions to "
+"your spreadsheet. Simplify data management, improve workflow automation, and keep "
+"all entries organized in one secure location."
+msgstr ""
+"Connect Gravity Forms to Google Sheets and automatically push form submissions to "
+"your spreadsheet. Simplify data management, improve workflow automation, and keep "
+"all entries organised in one secure location."
+
+msgid "Ninja Forms Google Sheet Connector"
+msgstr "Ninja Forms Google Sheet Connector"
+
+msgid ""
+"Automatically sync Ninja Forms submissions to Google Sheets with one-click "
+"integration. Capture leads, monitor responses, and manage data efficiently with "
+"instant spreadsheet updates and easy reporting."
+msgstr ""
+"Automatically sync Ninja Forms submissions to Google Sheets with one-click "
+"integration. Capture leads, monitor responses, and manage data efficiently with "
+"instant spreadsheet updates and easy reporting."
+
+msgid "Forminator Forms Google Sheet Connector"
+msgstr "Forminator Forms Google Sheet Connector"
+
+msgid ""
+"Integrate Forminator Forms with Google Sheets to automatically store form entries "
+"in your spreadsheet. Eliminate manual data entry and ensure accurate, real-time "
+"syncing for better data tracking and analysis."
+msgstr ""
+"Integrate Forminator Forms with Google Sheets to automatically store form entries "
+"in your spreadsheet. Eliminate manual data entry and ensure accurate, real-time "
+"syncing for better data tracking and analysis."
+
+msgid "Free"
+msgstr "Free"
+
+msgid "Formidable Forms Google Sheet Connector"
+msgstr "Formidable Forms Google Sheet Connector"
+
+msgid ""
+"Automatically sync Formidable Forms entries to Google Sheets. Manage leads, track "
+"submissions, and simplify data reporting with real-time integration."
+msgstr ""
+"Automatically sync Formidable Forms entries to Google Sheets. Manage leads, track "
+"submissions, and simplify data reporting with real-time integration."
+
+msgid "Fluent Forms Google Sheet Connector"
+msgstr "Fluent Forms Google Sheet Connector"
+
+msgid ""
+"Automatically sync Fluent Forms submissions to Google Sheets in real-time. Every "
+"form entry is instantly added to your selected spreadsheet, helping you manage "
+"leads, customer inquiries, and business data without manual export. Streamline "
+"your workflow, improve reporting accuracy, and keep all submissions organized with "
+"seamless Google Sheets integration."
+msgstr ""
+"Automatically sync Fluent Forms submissions to Google Sheets in real-time. Every "
+"form entry is instantly added to your selected spreadsheet, helping you manage "
+"leads, customer inquiries, and business data without manual export. Streamline "
+"your workflow, improve reporting accuracy, and keep all submissions organised with "
+"seamless Google Sheets integration."
+
+msgid "Elementor Forms Google Sheet Connector"
+msgstr "Elementor Forms Google Sheet Connector"
+
+msgid ""
+"Sync Elementor Forms with Google Sheets instantly. Automatically add new form "
+"submissions to your spreadsheet, manage leads efficiently, and simplify reporting "
+"with real-time data synchronization."
+msgstr ""
+"Sync Elementor Forms with Google Sheets instantly. Automatically add new form "
+"submissions to your spreadsheet, manage leads efficiently, and simplify reporting "
+"with real-time data synchronisation."
+
+msgid "Avada Forms Google Sheet Connector"
+msgstr "Avada Forms Google Sheet Connector"
+
+msgid ""
+"Connect Avada Forms to Google Sheets and automatically transfer form entries to "
+"your spreadsheet. Streamline lead management, automate data collection, and "
+"improve business reporting with seamless integration."
+msgstr ""
+"Connect Avada Forms to Google Sheets and automatically transfer form entries to "
+"your spreadsheet. Streamline lead management, automate data collection, and "
+"improve business reporting with seamless integration."
+
+msgid "Get Pro"
+msgstr "Get Pro"
+
+msgid "Available PRO Version"
+msgstr "Available PRO Version"
+
+msgid "Divi Forms Google Sheet Connector"
+msgstr "Divi Forms Google Sheet Connector"
+
+msgid ""
+"Integrate Divi Forms with Google Sheets and automatically sync submissions in real-"
+"time. Store customer data securely, track inquiries efficiently, and eliminate "
+"manual spreadsheet updates."
+msgstr ""
+"Integrate Divi Forms with Google Sheets and automatically sync submissions in real-"
+"time. Store customer data securely, track inquiries efficiently, and eliminate "
+"manual spreadsheet updates."
+
+msgid "WP Core Google Sheet Connector"
+msgstr "WP Core Google Sheet Connector"
+
+msgid ""
+"Automatically send WordPress core data (like comments or custom submissions) to "
+"Google Sheets. Simplify website data tracking, automate record keeping, and "
+"centralize important information in one organized spreadsheet."
+msgstr ""
+"Automatically send WordPress core data (like comments or custom submissions) to "
+"Google Sheets. Simplify website data tracking, automate record keeping, and "
+"centralise important information in one organised spreadsheet."
+
+msgid "WooCommerce Google Sheet Connector"
+msgstr "WooCommerce Google Sheet Connector"
+
+msgid ""
+"Sync WooCommerce orders with Google Sheets automatically. Store order details, "
+"customer information, and transaction data in real-time for easy reporting, "
+"accounting, and business analysis."
+msgstr ""
+"Sync WooCommerce orders with Google Sheets automatically. Store order details, "
+"customer information, and transaction data in real-time for easy reporting, "
+"accounting, and business analysis."
+
+msgid "Easy Digital Downloads Google Sheet Connector"
+msgstr "Easy Digital Downloads Google Sheet Connector"
+
+msgid ""
+"Automatically send Easy Digital Downloads (EDD) order details to Google Sheets. "
+"Track digital product sales, monitor transactions, and manage customer data "
+"effortlessly with real-time spreadsheet integration."
+msgstr ""
+"Automatically send Easy Digital Downloads (EDD) order details to Google Sheets. "
+"Track digital product sales, monitor transactions, and manage customer data "
+"effortlessly with real-time spreadsheet integration."
+
+msgid "Installed & Active Plugins"
+msgstr "Installed & Active Plugins"
+
+msgid ""
+"View and manage all currently installed and active connectors on your site. You "
+"can activate, deactivate, or upgrade plugins from here."
+msgstr ""
+"View and manage all currently installed and active connectors on your site. You "
+"can activate, deactivate, or upgrade plugins from here."
+
+msgid "View Docs"
+msgstr "View Docs"
+
+msgid "Deactivate"
+msgstr "Deactivate"
+
+msgid "Recommended Plugins"
+msgstr "Recommended Plugins"
+
+msgid ""
+"Discover recommended plugins that enhance your workflow and help you get more "
+"value from your Google Sheets integration."
+msgstr ""
+"Discover recommended plugins that enhance your workflow and help you get more "
+"value from your Google Sheets integration."
+
+msgid "Activate"
+msgstr "Activate"
+
+msgid "Explore More Plugins"
+msgstr "Explore More Plugins"
+
+msgid "Discover the right connector for your workflow and automate data syncing."
+msgstr "Discover the right connector for your workflow and automate data syncing."
+
+msgid "Forms"
+msgstr "Forms"
+
+msgid "Page Builders"
+msgstr "Page Builders"
+
+msgid "eCommerce"
+msgstr "eCommerce"
+
+msgid "View Demo"
+msgstr "View Demo"
+
+msgid "Deactivate plugin"
+msgstr "Deactivate plugin"
+
+msgid " Are you sure you want to deactivate this plugin?"
+msgstr " Are you sure you want to deactivate this plugin?"
+
+msgid "Cancel"
+msgstr "Cancel"
+
+msgid "upgrading to Pro"
+msgstr "upgrading to Pro"
+
+msgid "Authenticate with Your Google Account"
+msgstr "Authenticate with Your Google Account"
+
+msgid "Your connection has expired or hasn’t been set up yet."
+msgstr "Your connection has expired or hasn’t been set up yet."
+
+msgid ""
+"Your Google connection is missing or expired. Please authenticate to continue "
+"syncing data without interruptions."
+msgstr ""
+"Your Google connection is missing or expired. Please authenticate to continue "
+"syncing data without interruptions."
+
+msgid "Authenticate Now"
+msgstr "Authenticate Now"
+
+msgid "Learn How"
+msgstr "Learn How"
+
+msgid "Enjoying the Plugin?"
+msgstr "Enjoying the Plugin?"
+
+msgid ""
+"If you are enjoying the plugin, please consider leaving a 5-star review. Your "
+"support helps us improve and grow."
+msgstr ""
+"If you are enjoying the plugin, please consider leaving a 5-star review. Your "
+"support helps us improve and grow."
+
+msgid "Ok, you deserve it!"
+msgstr "Ok, you deserve it!"
+
+msgid "I already did"
+msgstr "I already did"
+
+msgid "I need help"
+msgstr "I need help"
+
+msgid "Maybe Later"
+msgstr "Maybe Later"
+
+msgid "Enhance Your Setup"
+msgstr "Enhance Your Setup"
+
+msgid "Extend your workflow with our add-ons."
+msgstr "Extend your workflow with our add-ons."
+
+msgid "Discover tools that integrate seamlessly and help you get more done."
+msgstr "Discover tools that integrate seamlessly and help you get more done."
+
+msgid "Explore Add-ons"
+msgstr "Explore Add-ons"
+
+msgid "View Details"
+msgstr "View Details"
+
+msgid ""
+"Use advanced features like Manual Authentication and automatic field mapping, no "
+"need to create columns in Google Sheets manually. Choose only the fields you need "
+"with simple toggles, use advanced tags, sync past form entries, and get priority "
+"support."
+msgstr ""
+"Use advanced features like Manual Authentication and automatic field mapping, no "
+"need to create columns in Google Sheets manually. Choose only the fields you need "
+"with simple toggles, use advanced tags, sync past form entries, and get priority "
+"support."
+
+msgid "View License Types"
+msgstr "View License Types"
+
+msgid "Compare Features"
+msgstr "Compare Features"
+
+msgid "v"
+msgstr "v"
+
+msgid "Google Sheet"
+msgstr "Google Sheet"
+
+msgid "Dashboard"
+msgstr "Dashboard"
+
+msgid "Integration"
+msgstr "Integration"
+
+msgid "System Status"
+msgstr "System Status"
+
+msgid "GDPR & Privacy Policy"
+msgstr "GDPR & Privacy Policy"
+
+msgid "Extensions"
+msgstr "Extensions"
+
+msgid "Advanced Tools for Easy Spreadsheet Control"
+msgstr "Advanced Tools for Easy Spreadsheet Control"
+
+msgid ""
+"Improve your sheet management with smart automation and flexible customization "
+"features."
+msgstr ""
+"Improve your sheet management with smart automation and flexible customisation "
+"features."
+
+msgid "Unlock Beta Version Control"
+msgstr "Unlock Beta Version Control"
+
+msgid "Test upcoming features before official release"
+msgstr "Test upcoming features before official release"
+
+msgid "Early Access"
+msgstr "Early Access"
+
+msgid "Get updates before public release"
+msgstr "Get updates before public release"
+
+msgid "Test new features in advance"
+msgstr "Test new features in advance"
+
+msgid "Try improvements early"
+msgstr "Try improvements early"
+
+msgid "Stay ahead with new changes"
+msgstr "Stay ahead with new changes"
+
+msgid "Testing Purpose"
+msgstr "Testing Purpose"
+
+msgid "Features may still be under testing"
+msgstr "Features may still be under testing"
+
+msgid "Some options may change later"
+msgstr "Some options may change later"
+
+msgid "Minor issues may occur"
+msgstr "Minor issues may occur"
+
+msgid "Used for feedback and improvements"
+msgstr "Used for feedback and improvements"
+
+msgid "Safety Notice"
+msgstr "Safety Notice"
+
+msgid "Recommended for staging sites"
+msgstr "Recommended for staging sites"
+
+msgid "Avoid enabling on live websites"
+msgstr "Avoid enabling on live websites"
+
+msgid "Take backup before testing"
+msgstr "Take backup before testing"
+
+msgid "Disable anytime if needed"
+msgstr "Disable anytime if needed"
+
+msgid "Update Control"
+msgstr "Update Control"
+
+msgid "Receive beta notifications"
+msgstr "Receive beta notifications"
+
+msgid "Updates are not installed automatically"
+msgstr "Updates are not installed automatically"
+
+msgid "You control when to update"
+msgstr "You control when to update"
+
+msgid "Switch on/off anytime"
+msgstr "Switch on/off anytime"
+
+msgid "Beta Program Access"
+msgstr "Beta Program Access"
+
+msgid ""
+"Get early access to upcoming features and improvements before they are officially "
+"released. Beta versions may include experimental updates and should be used for "
+"testing purposes only."
+msgstr ""
+"Get early access to upcoming features and improvements before they are officially "
+"released. Beta versions may include experimental updates and should be used for "
+"testing purposes only."
+
+msgid "Enable Beta Updates"
+msgstr "Enable Beta Updates"
+
+msgid ""
+"Receive notifications and access to beta releases. Updates will not be installed "
+"automatically."
+msgstr ""
+"Receive notifications and access to beta releases. Updates will not be installed "
+"automatically."
+
+msgid "Beta Usage Notice"
+msgstr "Beta Usage Notice"
+
+msgid "Beta versions may include unfinished or experimental features"
+msgstr "Beta versions may include unfinished or experimental features"
+
+msgid "Some features may change or be removed in future updates"
+msgstr "Some features may change or be removed in future updates"
+
+msgid "Minor bugs or performance issues may occur"
+msgstr "Minor bugs or performance issues may occur"
+
+msgid "We recommend enabling beta only on test or staging sites"
+msgstr "We recommend enabling beta only on test or staging sites"
+
+msgid ""
+"Beta versions are intended for testing purposes. Do not enable on live production "
+"websites without proper backups."
+msgstr ""
+"Beta versions are intended for testing purposes. Do not enable on live production "
+"websites without proper backups."
+
+msgid "Save Settings"
+msgstr "Save Settings"
+
+msgid "Plugin Preferences"
+msgstr "Plugin Preferences"
+
+msgid ""
+"Manage how plugin settings and data are handled when the plugin is uninstalled."
+msgstr ""
+"Manage how plugin settings and data are handled when the plugin is uninstalled."
+
+msgid "Delete Plugin Data on Uninstall"
+msgstr "Delete Plugin Data on Uninstall"
+
+msgid "Removes all plugin data (options, metadata) when the plugin is deleted."
+msgstr "Removes all plugin data (options, metadata) when the plugin is deleted."
+
+msgid "Uninstall Data Notice"
+msgstr "Uninstall Data Notice"
+
+msgid "Enable this option only if you want a complete cleanup"
+msgstr "Enable this option only if you want a complete cleanup"
+
+msgid "All plugin settings and data will be permanently removed"
+msgstr "All plugin settings and data will be permanently removed"
+
+msgid "Incorrect settings can delete all sensitive form and user data"
+msgstr "Incorrect settings can delete all sensitive form and user data"
+
+msgid "Confirm Data Deletion"
+msgstr "Confirm Data Deletion"
+
+msgid ""
+"Enabling this option will permanently delete all plugin data, including settings "
+"and integrations, when the plugin is uninstalled."
+msgstr ""
+"Enabling this option will permanently delete all plugin data, including settings "
+"and integrations, when the plugin is uninstalled."
+
+msgid ""
+"If you plan to upgrade from Free to Pro, you may lose your existing configuration "
+"data."
+msgstr ""
+"If you plan to upgrade from Free to Pro, you may lose your existing configuration "
+"data."
+
+msgid "Proceed only if you want a complete cleanup. This action cannot be undone."
+msgstr "Proceed only if you want a complete cleanup. This action cannot be undone."
+
+msgid "Enable Deletion"
+msgstr "Enable Deletion"
+
+msgid "General Settings"
+msgstr "General Settings"
+
+msgid "Role Permissions"
+msgstr "Role Permissions"
+
+msgid "Version Control"
+msgstr "Version Control"
+
+msgid "Total"
+msgstr "Total"
+
+msgid "Enable Database Storage"
+msgstr "Enable Database Storage"
+
+msgid "Automatically save all form submissions to your WordPress database."
+msgstr "Automatically save all form submissions to your WordPress database."
+
+msgid "Data Management Guidelines"
+msgstr "Data Management Guidelines"
+
+msgid "Enable storage before launching live forms"
+msgstr "Enable storage before launching live forms"
+
+msgid "Regularly remove spam entries to maintain performance"
+msgstr "Regularly remove spam entries to maintain performance"
+
+msgid "Delete unused form data to reduce database load"
+msgstr "Delete unused form data to reduce database load"
+
+msgid "One Click Authentication"
+msgstr "One Click Authentication"
+
+msgid "Click & Fetch Sheet Automated"
+msgstr "Click & Fetch Sheet Automated"
+
+msgid "Automated Sheet Name & Tab Name"
+msgstr "Automated Sheet Name & Tab Name"
+
+msgid "Manually Adding Sheet Name & Tab Name"
+msgstr "Manually Adding Sheet Name & Tab Name"
+
+msgid "Latest WordPress & PHP Support"
+msgstr "Latest WordPress & PHP Support"
+
+msgid "Multiple Forms to Sheets"
+msgstr "Multiple Forms to Sheets"
+
+msgid "Automatic Updates"
+msgstr "Automatic Updates"
+
+msgid "Custom Ordering"
+msgstr "Custom Ordering"
+
+msgid "Excellent Priority Support"
+msgstr "Excellent Priority Support"
+
+msgid "Buy Now"
+msgstr "Buy Now"
+
+msgid ""
+"Sometimes it can take a while of spinning before it goes through. But if the "
+"entries never show up in your Sheet then one of these things might be the reason:"
+msgstr ""
+"Sometimes it can take a while for the entries to go through. But if the entries "
+"never show up in your Sheet, then one of these things might be the reason:"
+
+msgid "Wrong Sheet name or tab name"
+msgstr "Wrong Sheet name or tab name"
+
+msgid ""
+"Please double-check those items and hopefully getting them right will fix the "
+"issue."
+msgstr ""
+"Please double-check those items and hopefully correcting them will fix the issue."
+
+msgid "Why I am Getting Error 500 After Installing Plugin."
+msgstr "Why am I getting Error 500 after installing the plugin?"
+
+msgid "Following are few of the points which will help to debug the issue."
+msgstr "Following are a few points which will help to debug the issue."
+
+msgid "How do I get the Google Access Code required in step 3 of Installation?"
+msgstr "How do I get the Google Access Code required in step 3 of installation?"
+
+msgid ""
+"In a popup Google will ask you to authorize the plugin to connect to your Google "
+"Sheets. Authorize it – you may have to log in to your Google account if you aren’t "
+"already logged in."
+msgstr ""
+"In a popup, Google will ask you to authorise the plugin to connect to your Google "
+"Sheets. Authorise it – you may have to log in to your Google account if you aren’t "
+"already logged in."
+
+msgid "On the next screen, you should receive the Access Code. Copy it."
+msgstr "On the next screen, you should receive the Access Code. Copy it."
+
+msgid "System Information"
+msgstr "System Information"
+
+msgid ""
+"View detailed information about your plugin, server, and WordPress setup for "
+"troubleshooting and support."
+msgstr ""
+"View detailed information about your plugin, server, and WordPress setup for "
+"troubleshooting and support."
+
+msgid "Copy System Info"
+msgstr "Copy System Info"
+
+msgid "Copied successfully"
+msgstr "Copied successfully"
+
+msgid "Debug Log"
+msgstr "Debug Log"
+
+msgid "Submit A Ticket"
+msgstr "Submit A Ticket"
+
+msgid ""
+"We offer excellent support through our advanced ticket system. Make sure to "
+"register your purchase first to access our support services and other resources."
+msgstr ""
+"We offer excellent support through our advanced ticket system. Make sure to "
+"register your purchase first to access our support services and other resources."
+
+msgid "Submit a ticket"
+msgstr "Submit a ticket"
+
+msgid "Documentation"
+msgstr "Documentation"
+
+msgid "Choose Google API Setting"
+msgstr "Choose Google API Setting"
+
+msgid "Manual Client/Secret Key (Use Your Google API Configuration)"
+msgstr "Manual Client/Secret Key (Use Your Google API Configuration)"
+
+msgid "Auto Setup"
+msgstr "Auto Setup"
+
+msgid "click here"
+msgstr "click here"
+
+msgid "Click on the <strong>Sign in with Google</strong> button."
+msgstr "Click on the <strong>Sign in with Google</strong> button."
+
+msgid "Log in using your Google account."
+msgstr "Log in using your Google account."
+
+msgid "Select the Google account where your Sheets are stored."
+msgstr "Select the Google account where your Sheets are stored."
+
+msgid "Grant access to:"
+msgstr "Grant access to:"
+
+msgid "Google Drive"
+msgstr "Google Drive"
+
+msgid "Click <strong>Allow</strong> to finish authorization."
+msgstr "Click <strong>Allow</strong> to finish authorisation."
+
+msgid "Save the authentication code if prompted."
+msgstr "Save the authentication code if prompted."
+
+msgid "This allows the plugin to securely sync your form data with Google Sheets."
+msgstr "This allows the plugin to securely sync your form data with Google Sheets."
+
+msgid "Connected"
+msgstr "Connected"
+
+msgid ""
+"Authentication failed. Your Google access token may be expired or invalid. Please "
+"re-authenticate your account with the required permissions."
+msgstr ""
+"Authentication failed. Your Google access token may be expired or invalid. Please "
+"re-authenticate your account with the required permissions."
+
+msgid "Connect Your Google Account"
+msgstr "Connect Your Google Account"
+
+msgid ""
+"Securely link your Google account to start syncing form entries automatically."
+msgstr ""
+"Securely link your Google account to start syncing form entries automatically."
+
+msgid "Sign in with Google"
+msgstr "Sign in with Google"
+
+msgid "Client Token"
+msgstr "Client Token"
+
+msgid "Save Client Token"
+msgstr "Save Client Token"
+
+msgid ""
+"We do not store any of the data from your Google account on our servers, "
+"everything is processed & stored on your server. We take your privacy extremely "
+"seriously and ensure it is never misused. Learn more in the documentation"
+msgstr ""
+"We do not store any of the data from your Google account on our servers; "
+"everything is processed & stored on your server. We take your privacy extremely "
+"seriously and ensure it is never misused. Learn more in the documentation"
+
+msgid "click here."
+msgstr "click here."
+
+msgid "Connection Status & Next Steps"
+msgstr "Connection Status & Next Steps"
+
+msgid ""
+"Your Google account has been successfully connected. You are now ready to sync "
+"your form submissions with Google Sheets securely and automatically."
+msgstr ""
+"Your Google account has been successfully connected. You are now ready to sync "
+"your form submissions with Google Sheets securely and automatically."
+
+msgid "Create New Feed"
+msgstr "Create New Feed"
+
+msgid "Select Google Spreadsheet"
+msgstr "Select Google Spreadsheet"
+
+msgid "Add Labels in Sheet Headers Manually"
+msgstr "Add Labels in Sheet Headers Manually"
+
+msgid "Enable Fields to Sync"
+msgstr "Enable Fields to Sync"
+
+msgid "Customize the Headers Appearance"
+msgstr "Customise the Headers Appearance"
+
+msgid "Use Sync Settings (Past Entries)"
+msgstr "Use Sync Settings (Past Entries)"
+
+msgid "Upgrade to unlock"
+msgstr "Upgrade to unlock"
+
+msgid "Connection Guide"
+msgstr "Connection Guide"
+
+msgid "Step-by-Step"
+msgstr "Step-by-Step"
+
+msgid ""
+"Follow these steps to connect your Google account and start syncing your form data "
+"with Google Sheets."
+msgstr ""
+"Follow these steps to connect your Google account and start syncing your form data "
+"with Google Sheets."
+
+msgid "Step-1 Connect Your Google Account"
+msgstr "Step-1 Connect Your Google Account"
+
+msgid ""
+"Sign in with your Google account to start the automatic Google Sheets integration."
+msgstr ""
+"Sign in with your Google account to start the automatic Google Sheets integration."
+
+msgid "Step-2 Choose Google Account"
+msgstr "Step-2 Choose Google Account"
+
+msgid "Choose the Google account where your Sheets are stored."
+msgstr "Choose the Google account where your Sheets are stored."
+
+msgid "check our detailed guideline"
+msgstr "check our detailed guideline"
+
+msgid "Step-3 Review Access Information"
+msgstr "Step-3 Review Access Information"
+
+msgid "Google will show what information the plugin can access."
+msgstr "Google will show what information the plugin can access."
+
+msgid "Step-4 Grant Required Permissions"
+msgstr "Step-4 Grant Required Permissions"
+
+msgid "Allow required permissions for Google Sheets and Drive access."
+msgstr "Allow required permissions for Google Sheets and Drive access."
+
+msgid "Step-5 Save Authentication Code"
+msgstr "Step-5 Save Authentication Code"
+
+msgid "Save the authentication code to complete the Google account connection."
+msgstr "Save the authentication code to complete the Google account connection."
+
+msgid "Step-6 Integration Completed"
+msgstr "Step-6 Integration Completed"
+
+msgid "Your Google account is now successfully connected."
+msgstr "Your Google account is now successfully connected."
+
+msgid "Manual Google Sheets Integration"
+msgstr "Manual Google Sheets Integration"
+
+msgid "Custom API Credentials"
+msgstr "Custom API Credentials"
+
+msgid ""
+"Connect using your own Google Cloud Client ID and Client Secret for full "
+"authentication control."
+msgstr ""
+"Connect using your own Google Cloud Client ID and Client Secret for full "
+"authentication control."
+
+msgid "Secure Authentication"
+msgstr "Secure Authentication"
+
+msgid ""
+"Authenticate directly with Google using a secure Authentication flow without third-"
+"party dependency."
+msgstr ""
+"Authenticate directly with Google using a secure authentication flow without third-"
+"party dependency."
+
+msgid "Advanced Configuration"
+msgstr "Advanced Configuration"
+
+msgid ""
+"Set custom Redirect URIs, manage scopes, and configure API settings based on your "
+"project needs."
+msgstr ""
+"Set custom Redirect URIs, manage scopes, and configure API settings based on your "
+"project needs."
+
+msgid "Priority Technical Support"
+msgstr "Priority Technical Support"
+
+msgid ""
+"Get fast assistance from our expert team for setup, troubleshooting, and "
+"optimization."
+msgstr ""
+"Get fast assistance from our expert team for setup, troubleshooting, and "
+"optimisation."
+
+msgid "View Pro Features"
+msgstr "View Pro Features"
+
+msgid "Service Account Google Sheets Integration"
+msgstr "Service Account Google Sheets Integration"
+
+msgid "Secure JSON Authentication"
+msgstr "Secure JSON Authentication"
+
+msgid ""
+"Authenticate using a secure Google Cloud JSON key file for direct and encrypted "
+"communication with Google Sheets."
+msgstr ""
+"Authenticate using a secure Google Cloud JSON key file for direct and encrypted "
+"communication with Google Sheets."
+
+msgid "No Authentication Login Required"
+msgstr "No Authentication Login Required"
+
+msgid ""
+"Enable automatic background syncing without requiring Google account sign-in "
+"during setup."
+msgstr ""
+"Enable automatic background syncing without requiring Google account sign-in "
+"during setup."
+
+msgid "Direct Spreadsheet Access"
+msgstr "Direct Spreadsheet Access"
+
+msgid ""
+"Share your Google Sheet with the service account email to enable automatic data "
+"transfer."
+msgstr ""
+"Share your Google Sheet with the service account email to enable automatic data "
+"transfer."
+
+msgid "Production-Ready & Reliable"
+msgstr "Production-Ready & Reliable"
+
+msgid ""
+"Built for stable, uninterrupted syncing in professional and high-traffic "
+"environments."
+msgstr ""
+"Built for stable, uninterrupted syncing in professional and high-traffic "
+"environments."
+
+msgid "Deactivate Integration"
+msgstr "Deactivate Integration"
+
+msgid ""
+"Manage the notices displayed on your connected forms and your website’s Privacy "
+"Policy page. Customize the messages to explain how submitted information may be "
+"used and stored."
+msgstr ""
+"Manage the notices displayed on your connected forms and your website’s Privacy "
+"Policy page. Customise the messages to explain how submitted information may be "
+"used and stored."
+
+msgid "Enable GDPR Notice"
+msgstr "Enable GDPR Notice"
+
+msgid ""
+"You can customize this message using the text editor below. The notice is "
+"displayed only when this setting is enabled."
+msgstr ""
+"You can customise this message using the text editor below. The notice is "
+"displayed only when this setting is enabled."
+
+msgid "Enable “Powered by GSheetConnector” credit"
+msgstr "Enable “Powered by GSheetConnector” credit"
+
+msgid "Preview of the branding credit"
+msgstr "Preview of the branding credit"
+
+msgid "Display"
+msgstr "Display"
+
+msgid "Visible beneath the form notice"
+msgstr "Visible beneath the form notice"
+
+msgid "Hidden"
+msgstr "Hidden"
+
+msgid "Add rel=\"nofollow\" to the branding link"
+msgstr "Add rel=\"nofollow\" to the branding link"
+
+msgid "Enable Privacy Policy Notice"
+msgstr "Enable Privacy Policy Notice"
+
+msgid ""
+"Choose where to display a privacy notice on your website’s designated Privacy "
+"Policy page."
+msgstr ""
+"Choose where to display a privacy notice on your website’s designated Privacy "
+"Policy page."
+
+msgid "Display On"
+msgstr "Display On"
+
+msgid "View Privacy Policy Page"
+msgstr "View Privacy Policy Page"
+
+msgid ""
+"No Privacy Policy page has been selected. Please configure one in Settings → "
+"Privacy."
+msgstr ""
+"No Privacy Policy page has been selected. Please configure one in Settings → "
+"Privacy."
+
+msgid "GDPR Notices"
+msgstr "GDPR Notices"
+
+msgid "Form Preview"
+msgstr "Form Preview"
+
+msgid "Unlock Role-Based Access Control"
+msgstr "Unlock Role-Based Access Control"
+
+msgid "Allow specific WordPress roles"
+msgstr "Allow specific WordPress roles"
+
+msgid "Enable/disable integration access"
+msgstr "Enable/disable integration access"
+
+msgid "Control form feed visibility"
+msgstr "Control form feed visibility"
+
+msgid "Restrict settings management"
+msgstr "Restrict settings management"
+
+msgid "Security Control"
+msgstr "Security Control"
+
+msgid "Prevent unauthorized changes"
+msgstr "Prevent unauthorized changes"
+
+msgid "Secure Google Sheet credentials"
+msgstr "Secure Google Sheet credentials"
+
+msgid "Role-based configuration control"
+msgstr "Role-based configuration control"
+
+msgid "Protect integration settings"
+msgstr "Protect integration settings"
+
+msgid "Management Benefits"
+msgstr "Management Benefits"
+
+msgid "Grant access to trusted editors"
+msgstr "Grant access to trusted editors"
+
+msgid "Hide settings from subscribers"
+msgstr "Hide settings from subscribers"
+
+msgid "Team-based permission structure"
+msgstr "Team-based permission structure"
+
+msgid "Improved dashboard security"
+msgstr "Improved dashboard security"
+
+msgid "Audit & Monitoring"
+msgstr "Audit & Monitoring"
+
+msgid "Track role-based changes"
+msgstr "Track role-based changes"
+
+msgid "Monitor integration access"
+msgstr "Monitor integration access"
+
+msgid "Review permission updates"
+msgstr "Review permission updates"
+
+msgid "Maintain admin accountability"
+msgstr "Maintain admin accountability"
+
+msgid "Access Management"
+msgstr "Access Management"
+
+msgid "Plugin Access Control"
+msgstr "Plugin Access Control"
+
+msgid "Control who can access and manage the GSheetConnector plugin settings."
+msgstr "Control who can access and manage the GSheetConnector plugin settings."
+
+msgid "Administrator"
+msgstr "Administrator"
+
+msgid "Author"
+msgstr "Author"
+
+msgid "Permission Guidelines"
+msgstr "Permission Guidelines"
+
+msgid "Control which user roles can access the GSheetConnector plugin"
+msgstr "Control which user roles can access the GSheetConnector plugin"
+
+msgid "Allow selected users to manage Google Sheets integration settings"
+msgstr "Allow selected users to manage Google Sheets integration settings"
+
+msgid "Restrict access to sensitive features like feeds, logs, and configurations"
+msgstr "Restrict access to sensitive features like feeds, logs, and configurations"
+
+msgid "Only enabled roles will see the plugin menu in the admin panel"
+msgstr "Only enabled roles will see the plugin menu in the admin panel"
+
+msgid "Recommended: Allow only Administrators and trusted Editors"
+msgstr "Recommended: Allow only Administrators and trusted Editors"
+
+msgid "Form Permissions"
+msgstr "Form Permissions"
+
+msgid "Allow users to configure sheet connections in individual forms"
+msgstr "Allow users to configure sheet connections in individual forms"
+
+msgid "Prevent unauthorized users from modifying form integrations"
+msgstr "Prevent unauthorised users from modifying form integrations"
+
+msgid "Google Sheets Integration"
+msgstr "Google Sheets Integration"
+
+msgid "Service Account"
+msgstr "Service Account"
+
+msgid "Upload or paste your JSON credentials"
+msgstr "Upload or paste your JSON credentials"
+
+msgid "Service Account JSON File"
+msgstr "Service Account JSON File"
+
+msgid "Paste your service account JSON credentials here..."
+msgstr "Paste your service account JSON credentials here..."
+
+msgid "This JSON file is used for authentication and is stored securely."
+msgstr "This JSON file is used for authentication and is stored securely."
+
+msgid "Upload JSON File"
+msgstr "Upload JSON File"
+
+msgid "Click to select your .json file"
+msgstr "Click to select your .json file"
+
+msgid ""
+"Choose your service account JSON file. Its contents will be auto-filled above."
+msgstr ""
+"Choose your service account JSON file. Its contents will be auto-filled above."
+
+msgid "Save"
+msgstr "Save"
+
+msgid ""
+"To enable syncing, share your Google Sheet with the service account email "
+"connected to this plugin and grant Editor access."
+msgstr ""
+"To enable syncing, share your Google Sheet with the service account email "
+"connected to this plugin and grant Editor access."
+
+msgid "Service Account Email"
+msgstr "Service Account Email"
+
+msgid ""
+"Your Google Sheet must be shared with this service account email and granted "
+"Editor access to enable data synchronization."
+msgstr ""
+"Your Google Sheet must be shared with this service account email and granted "
+"Editor access to enable data synchronisation."
+
+msgid "Copied sucessfully"
+msgstr "Copied sucessfully"
+
+msgid "Share sheet for sync"
+msgstr "Share sheet for sync"
+
+msgid ""
+"Are you sure you want to deactivate Google Sheets integration? This will stop "
+"syncing your form entries."
+msgstr ""
+"Are you sure you want to deactivate Google Sheets integration? This will stop "
+"synchronising your form entries."
+
+msgid "Step-1 Open Google Cloud > Service Accounts"
+msgstr "Step-1 Open Google Cloud > Service Accounts"
+
+msgid ""
+"Open your Google Cloud project and go to IAM & Admin > Service Accounts to manage "
+"service identities."
+msgstr ""
+"Open your Google Cloud project and go to IAM & Admin > Service Accounts to manage "
+"service identities."
+
+msgid "Navigate to Service Accounts"
+msgstr "Navigate to Service Accounts"
+
+msgid "Step-2 Create a New Service Account"
+msgstr "Step-2 Create a New Service Account"
+
+msgid "Create a Service Account"
+msgstr "Create a Service Account"
+
+msgid "Step-3 Fill Service Account Details"
+msgstr "Step-3 Fill Service Account Details"
+
+msgid "Add Service Account Name & ID"
+msgstr "Add Service Account Name & ID"
+
+msgid "Google Console"
+msgstr "Google Console"
+
+msgid "Step-4 Open Service Account Keys Section"
+msgstr "Step-4 Open Service Account Keys Section"
+
+msgid ""
+"Open the created service account and switch to the Keys tab to generate "
+"credentials."
+msgstr ""
+"Open the created service account and switch to the Keys tab to generate "
+"credentials."
+
+msgid "Go to Service Account → Keys"
+msgstr "Go to Service Account → Keys"
+
+msgid "Step-5 Download JSON Key File"
+msgstr "Step-5 Download JSON Key File"
+
+msgid "Select JSON format and download the key file securely to your computer."
+msgstr "Select JSON format and download the key file securely to your computer."
+
+msgid "Download JSON Key File"
+msgstr "Download JSON Key File"
+
+msgid "Check our detailed guideline"
+msgstr "Check our detailed guideline"
+
+msgid "How to Connect Google Sheets"
+msgstr "How to Connect Google Sheets"
+
+msgid ""
+"This guide shows how to share your Google Sheet with the connected service account "
+"and grant editor access for seamless synchronization."
+msgstr ""
+"This guide shows how to share your Google Sheet with the connected service account "
+"and grant editor access for seamless synchronisation."
+
+msgid "Sheet Sync Feeds"
+msgstr "Sheet Sync Feeds"
+
+msgid ""
+"Create, connect, manage, and monitor how your form submissions are automatically "
+"synced to Google Sheets in real time."
+msgstr ""
+"Create, connect, manage, and monitor how your form submissions are automatically "
+"synced to Google Sheets in real time."
+
+msgid "+ Add Form Feed"
+msgstr "+ Add Form Feed"
+
+msgid "- Close Form Feed"
+msgstr "- Close Form Feed"
+
+msgid "Create Sheet Sync Feeds"
+msgstr "Create Sheet Sync Feeds"
+
+msgid "Submit"
+msgstr "Submit"
+
+msgid "Form ID"
+msgstr "Form ID"
+
+msgid "Timestamp"
+msgstr "Timestamp"
+
+msgid "Connected Sheet"
+msgstr "Connected Sheet"
+
+msgid "No spreadsheet connected"
+msgstr "No spreadsheet connected"
+
+msgid "Feed Details"
+msgstr "Feed Details"
+
+msgid ""
+"Displays the form and feed information used for Google Sheets synchronization."
+msgstr ""
+"Displays the form and feed information used for Google Sheets synchronisation."
+
+msgid "Enable Manual Google Sheets Configuration"
+msgstr "Enable Manual Google Sheets Configuration"
+
+msgid ""
+"If you prefer to connect using your existing Google Sheet details, enable this "
+"option and enter the required sheet details to configure, Refer step-by-step in "
+"documentation"
+msgstr ""
+"If you prefer to connect using your existing Google Sheet details, enable this "
+"option and enter the required sheet details to configure, Refer step-by-step in "
+"documentation"
+
+msgid ""
+"Automatic configure your Google Sheets and start syncing form submissions in real "
+"time."
+msgstr ""
+"Automatically configure your Google Sheets and start syncing form submissions in "
+"real time."
+
+msgid "Create Spreadsheet"
+msgstr "Create Spreadsheet"
+
+msgid "Fetch Sheets"
+msgstr "Fetch Sheets"
+
+msgid "Click here"
+msgstr "Click here"
+
+msgid ""
+"to retrieve all accessible Google Sheets and update the dropdown in Form Feed "
+"settings. Use this after creating a new sheet or renaming a spreadsheet or tab."
+msgstr ""
+"to retrieve all accessible Google Sheets and update the dropdown in Form Feed "
+"settings. Use this after creating a new sheet or renaming a spreadsheet or tab."
+
+msgid "Sheet Name"
+msgstr "Sheet Name"
+
+msgid "Sheet ID"
+msgstr "Sheet ID"
+
+msgid ""
+"Paste the Spreadsheet ID from your Google Sheet URL. (Example: https://"
+"docs.google.com/spreadsheets/d/**SPREADSHEET_ID**/edit)"
+msgstr ""
+"Paste the Spreadsheet ID from your Google Sheet URL. (Example: https://"
+"docs.google.com/spreadsheets/d/**SPREADSHEET_ID**/edit)"
+
+msgid "Sheet Tab Name"
+msgstr "Sheet Tab Name"
+
+msgid "Tab ID"
+msgstr "Tab ID"
+
+msgid "Select All Fields"
+msgstr "Select All Fields"
+
+msgid "Enter a value"
+msgstr "Enter a value"
+
+msgid "GSheetConnector"
+msgstr "GSheetConnector"
+
+msgid "https://www.gsheetconnector.com/"
+msgstr "https://www.gsheetconnector.com/"
